@@ -1,0 +1,327 @@
+{
+  "date": "2026-11-21",
+  "generated_at_utc": "2026-11-21T17:47:16Z",
+  "query_successful_count": 37,
+  "query_count": 37,
+  "shortlist_candidate_count": 69,
+  "unique_nonfork_repo_count": 226,
+  "transport_notes": [
+    "GitHub API used authenticated token from local environment or gh auth",
+    "GitHub HTTP 404 for https://api.github.com/repos/bt404-prog/cli_wavetable_synth/readme: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-a-repository-readme\",\"status\":\"404\"}",
+    "GitHub HTTP 404 for https://api.github.com/repos/holaefrain/DOOF/readme: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-a-repository-readme\",\"status\":\"404\"}",
+    "GitHub HTTP 404 for https://api.github.com/repos/synonms/synth0nms/readme: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-a-repository-readme\",\"status\":\"404\"}",
+    "GitHub HTTP 409 for https://api.github.com/repos/Williamsnancy07815/faust-synth-audiograph-75904/git/trees/main?recursive=1: {\"message\":\"Git Repository is empty.\",\"documentation_url\":\"https://docs.github.com/rest/git/trees#get-a-tree\",\"status\":\"409\"}",
+    "Source-reviewed carry restored 13 repositories outside updated-first search windows",
+    "curl GitHub message: Git Repository is empty.",
+    "curl GitHub message: Not Found"
+  ],
+  "previous_digest_file": "2026-11-14 - Weekly Portable Audio DSP GitHub Digest.md",
+  "top_repos": [
+    {
+      "rank": 1,
+      "full_name": "dimtass/DSP-Cpp-filters",
+      "html_url": "https://github.com/dimtass/DSP-Cpp-filters",
+      "stars": 188,
+      "forks": 40,
+      "last_push": "2026-10-17",
+      "topic": "Filters",
+      "score": 606,
+      "portability_class": "Direct",
+      "portability_reason": "The filter families are header-only sample processors and the repository documents a real-time Cortex-M4 test, leaving only callback and parameter plumbing.",
+      "value_reason": "Header-only biquads cover all-pass, shelving, Linkwitz-Riley, Butterworth, band-stop, and constant-Q EQ forms already exercised on a Cortex-M4.",
+      "port_idea": "Lift the header-only coefficient and sample functions into a fixed Daisy/Teensy block, recalculate only on parameter changes, and flush denormals.",
+      "license": "MIT",
+      "note": "Returning - Header-only biquads cover all-pass, shelving, Linkwitz-Riley, Butterworth, band-stop, and constant-Q EQ forms already exercised on a Cortex-M4.",
+      "rotation_status": "Returning",
+      "summary": "DSP C++ audio filters",
+      "evidence": {
+        "source_file_count": 48,
+        "dsp_file_count": 7,
+        "host_file_count": 0,
+        "heavy_file_count": 0,
+        "sample_dsp_paths": [
+          "lib/biquad.h",
+          "lib/biquad_modified.h",
+          "lib/filter_common.h",
+          "lib/filter_config.h",
+          "lib/filter_includes.h",
+          "tests/filter_regression_test.cpp",
+          "tests/include_order_biquad.cpp"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "full_name": "jpcima/stone-phaser",
+      "html_url": "https://github.com/jpcima/stone-phaser",
+      "stars": 51,
+      "forks": 5,
+      "last_push": "2022-04-14",
+      "topic": "Faust effect",
+      "score": 227,
+      "portability_class": "Direct",
+      "portability_reason": "DSP evidence is already visible in portable source paths with little host/UI coupling.",
+      "value_reason": "The Faust core models a Small-Stone-style four-all-pass phaser with color-dependent sweep ranges, feedback bass cut, and a stereo LFO phase offset.",
+      "port_idea": "Generate the mono Faust kernel first, keep the four all-pass stages and feedback HPF, then add the stereo phase-offset path only after profiling.",
+      "license": "BSL-1.0",
+      "note": "Returning - The Faust core models a Small-Stone-style four-all-pass phaser with color-dependent sweep ranges, feedback bass cut, and a stereo LFO phase offset.",
+      "rotation_status": "Returning",
+      "summary": "A classic analog phaser effect, made with DPF and Faust",
+      "evidence": {
+        "source_file_count": 42,
+        "dsp_file_count": 42,
+        "host_file_count": 36,
+        "heavy_file_count": 0,
+        "sample_dsp_paths": [
+          "dsp/stone_phaser.dsp",
+          "dsp/stone_phaser_stereo.dsp",
+          "tools/chirpsynth/chirpsynth.dsp"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "full_name": "CristianMoresi/DSPark",
+      "html_url": "https://github.com/CristianMoresi/DSPark",
+      "stars": 21,
+      "forks": 1,
+      "last_push": "2026-11-21",
+      "topic": "DSP library",
+      "score": 195,
+      "portability_class": "Refactor",
+      "portability_reason": "Individual header models keep allocation in prepare(), but C++20, dynamic setup storage, calibration work, and optional heavyweight processors require a deliberately small firmware subset.",
+      "value_reason": "The MIT, header-only C++20 library exposes setup-thread-allocated tape, Koren triode/tone-stack, and Jiles-Atherton transformer models and ships an exceptions-free embedded profile.",
+      "port_idea": "Port one TransformerModel or TubePreamp block, preallocate its channel state, start at 1x oversampling, and leave convolution, phase-vocoder, and 64-grain processors out of the firmware build.",
+      "license": "MIT",
+      "note": "Re-entry: updated - The MIT, header-only C++20 library exposes setup-thread-allocated tape, Koren triode/tone-stack, and Jiles-Atherton transformer models and ships an exceptions-free embedded profile.",
+      "rotation_status": "Re-entry: updated",
+      "summary": "Header-only C++20 audio DSP for real-time and offline processing. Filters, effects, analog circuit models, automatic dynamics, stereo tools, analysis and EBU R128 metering. Dependency-free DSP core with optional VST3, CLAP and Audio Unit adapters.",
+      "evidence": {
+        "source_file_count": 329,
+        "dsp_file_count": 80,
+        "host_file_count": 93,
+        "heavy_file_count": 4,
+        "sample_dsp_paths": [
+          "Effects/TapeMachine.h",
+          "Effects/TubePreamp.h",
+          "Effects/TransformerModel.h",
+          "Core/AudioBuffer.h"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "full_name": "jatinchowdhury18/CrossroadsEffects",
+      "html_url": "https://github.com/jatinchowdhury18/CrossroadsEffects",
+      "stars": 34,
+      "forks": 0,
+      "last_push": "2020-04-08",
+      "topic": "Faust effect",
+      "score": 168,
+      "portability_class": "Direct",
+      "portability_reason": "DSP evidence is already visible in portable source paths with little host/UI coupling.",
+      "value_reason": "Crossroads evolves gain-and-delay effect topologies offline and emits Faust, making it a useful source of generated comb, FIR, soft-clip, and delay structures rather than a runtime dependency.",
+      "port_idea": "Run the genetic search on a computer, keep only the emitted Faust topology, then compile that fixed kernel for the MCU and bound every evolved delay.",
+      "license": "LGPL-3.0",
+      "note": "Returning - Crossroads evolves gain-and-delay effect topologies offline and emits Faust, making it a useful source of generated comb, FIR, soft-clip, and delay structures rather than a runtime dependency.",
+      "rotation_status": "Returning",
+      "summary": "At the crossroads of programming your own audio effects, and letting your audio effects be programmed for you.",
+      "evidence": {
+        "source_file_count": 11,
+        "dsp_file_count": 11,
+        "host_file_count": 11,
+        "heavy_file_count": 0,
+        "sample_dsp_paths": [
+          "faust_scripts/Two-pole-test.dsp",
+          "faust_scripts/bench.dsp",
+          "faust_scripts/evolve_struct.dsp",
+          "faust_scripts/evolve_struct_FIR_filter.dsp",
+          "faust_scripts/evolve_struct_Soft-clip.dsp",
+          "faust_scripts/evolve_struct_delay.dsp",
+          "faust_scripts/evolve_struct_gain.dsp",
+          "faust_scripts/param_est.dsp"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "full_name": "synthalorian/open-synth",
+      "html_url": "https://github.com/synthalorian/open-synth",
+      "stars": 5,
+      "forks": 0,
+      "last_push": "2026-11-16",
+      "topic": "VST3 synth",
+      "score": 160,
+      "portability_class": "Refactor",
+      "portability_reason": "The procedural drum and delay sources are separable from JUCE and the sample ROMpler, but their voice count and per-sample transcendental math need an MCU-specific pass.",
+      "value_reason": "Its Apache-licensed DSP folder includes a fixed-pool procedural drum engine covering 16 percussion types plus a stereo fixed-array analog delay, independent of the optional sample ROMpler.",
+      "port_idea": "Extract the procedural drum pool and one stereo delay, cap simultaneous voices, replace per-sample exp/pow calls with tables or recurrences, and omit the filesystem-backed sample layer.",
+      "license": "Apache-2.0",
+      "note": "Returning - Its Apache-licensed DSP folder includes a fixed-pool procedural drum engine covering 16 percussion types plus a stereo fixed-array analog delay, independent of the optional sample ROMpler.",
+      "rotation_status": "Returning",
+      "summary": "\ud83c\udfb9 Open-source synthesizer \u2014 JUCE 8/C++20 engine, sample ROMpler, 5,600 presets. Standalone + VST3 + CLAP. This is the wave.",
+      "evidence": {
+        "source_file_count": 199,
+        "dsp_file_count": 127,
+        "host_file_count": 9,
+        "heavy_file_count": 0,
+        "sample_dsp_paths": [
+          "dsp/drum_synth.cpp",
+          "dsp/fx_analog_delay.cpp"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "full_name": "jpcima/fverb",
+      "html_url": "https://github.com/jpcima/fverb",
+      "stars": 18,
+      "forks": 3,
+      "last_push": "2022-01-10",
+      "topic": "Faust effect",
+      "score": 155,
+      "portability_class": "Direct",
+      "portability_reason": "DSP evidence is already visible in portable source paths with little host/UI coupling.",
+      "value_reason": "Its single Faust file implements a Dattorro-style stereo reverb with staged diffusion, modulated feedback delays, damping, and left/right decorrelation.",
+      "port_idea": "Generate static C++, budget the predelay and eight diffusion/tank delays at 48 kHz, then reduce maximum predelay or modulation interpolation if SRAM or cycles are tight.",
+      "license": "BSD-2-Clause",
+      "note": "Returning - Its single Faust file implements a Dattorro-style stereo reverb with staged diffusion, modulated feedback delays, damping, and left/right decorrelation.",
+      "rotation_status": "Returning",
+      "summary": "Plugin version of reverb effect to include in sfizz",
+      "evidence": {
+        "source_file_count": 10,
+        "dsp_file_count": 3,
+        "host_file_count": 5,
+        "heavy_file_count": 0,
+        "sample_dsp_paths": [
+          "fverb.dsp"
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "full_name": "Zamyk/ZamykAudio",
+      "html_url": "https://github.com/Zamyk/ZamykAudio",
+      "stars": 1,
+      "forks": 0,
+      "last_push": "2026-11-21",
+      "topic": "DSP library",
+      "score": 152,
+      "portability_class": "Refactor",
+      "portability_reason": "The DSP modules are separate from PortAudio, SDL and file-I/O adapters, but core effects use dynamic CircularBuffer and unique_ptr ownership that must become bounded caller-owned storage.",
+      "value_reason": "The MIT C++ core combines scalar filters and LFOs with ducking, reverse and ping-pong delays, phase-vocoder pitch effects, tube preamp, phaser and chorus modules behind span-based effect interfaces.",
+      "port_idea": "Port AnalogFilter plus one delay or modulation effect, replace CircularBuffer and effect ownership with caller-provided fixed storage, and omit PortAudio, SDL, file codecs and phase-vocoder paths initially.",
+      "license": "MIT",
+      "note": "Returning - The MIT C++ core combines scalar filters and LFOs with ducking, reverse and ping-pong delays, phase-vocoder pitch effects, tube preamp, phaser and chorus modules behind span-based effect interfaces.",
+      "rotation_status": "Returning",
+      "summary": "c++ realtime audio processing library",
+      "evidence": {
+        "source_file_count": 139,
+        "dsp_file_count": 128,
+        "host_file_count": 128,
+        "heavy_file_count": 2,
+        "sample_dsp_paths": [
+          "ZamykAudio/include/ZAudio/AnalogFilter.h",
+          "ZamykAudio/include/ZAudio/AudioDelay.h",
+          "ZamykAudio/include/ZAudio/PitchShiftEffect.h",
+          "ZamykAudio/include/ZAudio/TubePreampEffect.h"
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "full_name": "jdjforecast/prismatic-forge-oss",
+      "html_url": "https://github.com/jdjforecast/prismatic-forge-oss",
+      "stars": 0,
+      "forks": 0,
+      "last_push": "2026-11-18",
+      "topic": "JUCE synth",
+      "score": 150,
+      "portability_class": "Stretch",
+      "portability_reason": "The DSP folder is separable from the plugin UI, but the complete engine combines 14-lane unison, large mipmapped wavetables, oversampled FM, samples and granular effects; only a reduced voice is credible on Cortex-M7.",
+      "value_reason": "The wavetable voice implements mip/frame interpolation, phase modulation, sub-sample hard-sync resets and up to 14 unison lanes, alongside separate granular, drum and effect modules.",
+      "port_idea": "Extract one oscillator and envelope with one or two unison lanes, freeze a small mipmapped table set in flash, remove juce_core calls, and omit sampling, granular effects and engine-wide oversampling.",
+      "license": "MIT",
+      "note": "New - The wavetable voice implements mip/frame interpolation, phase modulation, sub-sample hard-sync resets and up to 14 unison lanes, alongside separate granular, drum and effect modules.",
+      "rotation_status": "New",
+      "summary": "Prismatic Forge: a free, open-source AI-assisted synth plug-in (VST3 / AU, macOS, JUCE)",
+      "evidence": {
+        "source_file_count": 245,
+        "dsp_file_count": 46,
+        "host_file_count": 46,
+        "heavy_file_count": 1,
+        "sample_dsp_paths": [
+          "Source/dsp/Oscillator.h",
+          "Source/dsp/Wavetables.h",
+          "Source/dsp/Voice.cpp",
+          "Source/dsp/fx/GranularFx.h"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "full_name": "YSYourSoftware/YourSound",
+      "html_url": "https://github.com/YSYourSoftware/YourSound",
+      "stars": 0,
+      "forks": 0,
+      "last_push": "2026-11-17",
+      "topic": "VST3 synth",
+      "score": 150,
+      "portability_class": "Refactor",
+      "portability_reason": "Reusable DSP is present, but JUCE, VST, Android, or plugin wrappers need separating before firmware use.",
+      "value_reason": "The engine separates a morphable stored wavetable player, polyphony controller, ADSR state, and block renderer from its plugin and ImGui layers.",
+      "port_idea": "Extract BinPlayerWavetable with a fixed voice cap, move its tables into bounded flash or external RAM, and replace GUI parameter calls with control-rate messages.",
+      "license": "MIT",
+      "note": "Returning - The engine separates a morphable stored wavetable player, polyphony controller, ADSR state, and block renderer from its plugin and ImGui layers.",
+      "rotation_status": "Returning",
+      "summary": "F.O.S.S. C++ Sound Engine",
+      "evidence": {
+        "source_file_count": 79,
+        "dsp_file_count": 13,
+        "host_file_count": 25,
+        "heavy_file_count": 0,
+        "sample_dsp_paths": [
+          "core/include/YourSound/IntegratedLoaders/BinLoaderSArcCompression.hpp",
+          "core/include/YourSound/IntegratedPlayers/BasicOSCPlayer.hpp",
+          "core/include/YourSound/IntegratedPlayers/ModLFO.hpp",
+          "core/src/AudioFileEXT.c",
+          "core/src/IntegratedLoaders/BinLoaderSArcCompression.cpp",
+          "core/src/IntegratedPlayers/BasicOSCPlayer.cpp",
+          "core/src/IntegratedPlayers/ModLFO.cpp",
+          "factory/binary/include/BinPlayerFM.hpp"
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "full_name": "alanmarcero/openSausage",
+      "html_url": "https://github.com/alanmarcero/openSausage",
+      "stars": 1,
+      "forks": 0,
+      "last_push": "2026-11-20",
+      "topic": "JUCE effect",
+      "score": 112,
+      "portability_class": "Refactor",
+      "portability_reason": "Waveshaper is a host-independent fixed-state header, but its C++20 ranges/numbers use and double-precision exp, log, atan, sin and cos operations need a Cortex-M7-specific implementation and cycle check.",
+      "value_reason": "Its standalone MIT waveshaper implements first- and second-order ADAA variants plus asymmetric bias and hysteresis state, providing a more distinctive saturation kernel than a plain tanh clipper.",
+      "port_idea": "Extract Waveshaper only, replace C++20 ranges/numbers helpers and double-precision transcendental calls with measured float approximations or tables, then benchmark one mono path before adding the rack effects.",
+      "license": "MIT",
+      "note": "New - Its standalone MIT waveshaper implements first- and second-order ADAA variants plus asymmetric bias and hysteresis state, providing a more distinctive saturation kernel than a plain tanh clipper.",
+      "rotation_status": "New",
+      "summary": "Four-effect audio plugin: saturation, reverb, rising pitch and stereo width. JUCE VST3/AU with reactive sausage graphics.",
+      "evidence": {
+        "source_file_count": 24,
+        "dsp_file_count": 3,
+        "host_file_count": 20,
+        "heavy_file_count": 0,
+        "sample_dsp_paths": [
+          "Source/Core/Waveshaper.h",
+          "Source/Core/SausageCore.cpp",
+          "Source/Core/SausageCore.h",
+          "Source/Core/SauceRack.cpp",
+          "Source/Core/SauceRack.h"
+        ]
+      }
+    }
+  ]
+}

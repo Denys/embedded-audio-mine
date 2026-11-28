@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-28",
+  "added": [
+    "cycfi/q",
+    "madrona-labs/madronalib",
+    "Signalsmith-Audio/dsp",
+    "hasenbanck/resampler",
+    "CuteDSP/RSCuteDSP",
+    "Ion3rik/JonssonicDSP",
+    "SpotlightKid/adt",
+    "tpt-solutions/tpt-dsp",
+    "khenderson20/sonic-forge-dsp"
+  ],
+  "removed": [
+    "dimtass/DSP-Cpp-filters",
+    "jpcima/stone-phaser",
+    "jatinchowdhury18/CrossroadsEffects",
+    "synthalorian/open-synth",
+    "jpcima/fverb",
+    "Zamyk/ZamykAudio",
+    "jdjforecast/prismatic-forge-oss",
+    "YSYourSoftware/YourSound",
+    "alanmarcero/openSausage"
+  ],
+  "changed": [
+    "CristianMoresi/DSPark"
+  ]
+}
