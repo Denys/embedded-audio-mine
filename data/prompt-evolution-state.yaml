@@ -350,33 +350,48 @@ daisy_teensy_watch:
 
 weekly_analog:
   active_focus: open_source_analog_and_mixed_signal_audio_hardware
-  latest_digest_date: 2026-11-23
-  source_review_completed: 2026-11-23
-  last_successful_scan: 2026-11-23
+  latest_digest_date: 2026-11-30
+  source_review_completed: 2026-11-30
+  last_successful_scan: 2026-11-30
   explicit_questionnaire_answers: {}
   selected_this_run:
-    - project: trope-oshw/anthracite
-      lane: STRONG_PASS
-      current_revision_evidence: measured_build
-      repeat_block_until: 2026-12-23
-    - project: HAGIWO/SSI2190-6Band-VC-Filter-Bank
+    - project: dilshan/6ch-af-preamplifier
       lane: PASS
       current_revision_evidence: functional_build
-      repeat_block_until: 2026-12-23
-    - project: dfourer/eHandPan
+      repeat_block_until: 2026-12-30
+    - project: mohoyt/output_mixer
       lane: PASS
-      current_revision_evidence: measured_build
-      repeat_block_until: 2026-12-23
-    - project: supersynthesis/eurorack
-      lane: REF_PASS
       current_revision_evidence: functional_build
-      repeat_block_until: 2026-12-23
+      repeat_block_until: 2026-12-30
+    - project: JordanAceto/Dual_2164_VCA
+      lane: PASS
+      current_revision_evidence: functional_build
+      repeat_block_until: 2026-12-30
+    - project: JordanAceto/SSM2164-SVF
+      lane: PASS
+      current_revision_evidence: functional_build
+      repeat_block_until: 2026-12-30
   preserve_scope:
     - eurorack_allowed
     - standalone_allowed
     - reusable_subassemblies_allowed
     - manufacturer_reference_designs_allowed_as_foundation_updates
   recheck_queue:
+    - project: dilshan/6ch-af-preamplifier
+      status: published_selected
+      blocker: wait until 2026-12-30 unless a current hardware revision PT2258 lifecycle resolution independent build or measured response noise THD crosstalk headroom or switching-transient result appears
+    - project: mohoyt/output_mixer
+      status: published_selected
+      blocker: wait until 2026-12-30 unless a hardware revision independent build or measured pan law output impedance load stability noise THD crosstalk thermal or current result appears
+    - project: JordanAceto/Dual_2164_VCA
+      status: published_selected
+      blocker: wait until 2026-12-30 unless a hardware revision or measured gain law offset noise THD feedthrough headroom channel matching or temperature result appears
+    - project: JordanAceto/SSM2164-SVF
+      status: published_selected
+      blocker: wait until 2026-12-30 unless a hardware revision or measured Bode tracking quadrature amplitude noise THD feedthrough or temperature result appears
+    - project: lonesoulsurfer/7_Channel_Mixer
+      status: hold
+      blocker: change the nominal rail to a device-compliant supply or op amp and correct or justify the input coupling capacitor polarity and README schematic mismatch before promotion
     - project: trope-oshw/anthracite
       status: published_selected
       blocker: wait until 2026-12-23 unless a hardware revision independent measurement environmental leakage result or major analog or switching architecture delta appears
@@ -501,3 +516,7 @@ feedback:
     - "weekly analog: search university labs and self-hosted repositories for digitally calibrated analog VCO or VCF hardware with DAC trim firmware multi-temperature tracking data and fabrication files"
     - "weekly analog: test whether the Super Synthesis PDF circuits exactly match current Puget Audio production and reconcile conflicting TVCA current-draw figures before elevating beyond REF_PASS"
     - "weekly analog: seek an independently replicated eHandPan build and quantify mux settling adjacent-pad crosstalk end-to-end latency ESD behavior and radio or LED supply coupling"
+    - "weekly analog: recheck lonesoulsurfer 7_Channel_Mixer only after the NE5532 supply minimum input capacitor polarity and documentation-to-schematic mismatch are corrected or explicitly justified"
+    - "weekly analog: qualify the PT2258 lifecycle or find a current six-channel analog volume replacement with mute-safe preset transitions and measured multichannel performance"
+    - "weekly analog: measure mohoyt output_mixer pan law headphone output impedance load stability noise THD crosstalk current and BD139 or BD140 thermal spread"
+    - "weekly analog: add DAC recall and automated gain feedthrough Bode tracking quadrature and temperature tests to the selected SSI2164 VCA and SVF reference paths"
