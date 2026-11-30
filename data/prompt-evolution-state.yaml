@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 
 shared:
   anti_repeat_window_days: 30
@@ -125,18 +125,22 @@ codex_weekly:
     feedback: no explicit answers; existing runner proposals remain unimplemented
 
 daisy_teensy_watch:
-  latest_digest_date: 2026-11-29
-  source_review_completed: 2026-11-29
-  last_successful_scan: 2026-11-29
-  overlap_start: 2026-11-27
-  anti_repeat_cutoff: 2026-10-30
-  last_main_sha: 63f11675ebec94466c8a9336967292870f0a7c1c
+  latest_digest_date: 2026-11-30
+  source_review_completed: 2026-11-30
+  last_successful_scan: 2026-11-30
+  overlap_start: 2026-11-29
+  anti_repeat_cutoff: 2026-10-31
+  last_main_sha: 688fabe5f2ee118168f6010fab0c1bc4b76215a1
   explicit_questionnaire_answers: {}
   selected_this_run:
-    - project: SandroGrassia/Lilla_Audio_Sampler
+    - project: dotrodeo/rodeo
       lane: PASS
-      reason: material_repeat_v7_4_0_to_v7_4_3_sliding_loop_dsp_midi_ui_and_corrected_toolchain_release
-      repeat_block_until: 2026-12-29
+      reason: material_repeat_real_daisysp_stability_gain_regression_rodeo_phone_and_board_confirmed_usb_recovery_with_new_instrument_license_scope_caveat
+      repeat_block_until: 2026-12-30
+    - project: Peteranthony1st/PZD-Daisy-Pod-Groovebox
+      lane: PASS
+      reason: material_repeat_v4_0_8_midi_clock_transport_phase_trim_and_persistent_midi_learn
+      repeat_block_until: 2026-12-30
   recheck_queue:
     - project: tone-3000/t3k-diy-pedal
       status: published_selected
@@ -232,8 +236,8 @@ daisy_teensy_watch:
       status: published_material_repeat
       blocker: wait until 2026-12-14 unless a new hardware target release-level DSP architecture independent timing measurement or Field build appears
     - project: dotrodeo/rodeo
-      status: published
-      blocker: wait until 2026-12-06 unless Rev B hardware bring-up measurements a release new target or another material audio-I/O or DSP architecture change appears
+      status: published_material_repeat
+      blocker: wait until 2026-12-30 unless a tagged release new hardware revision independent audio measurement Field target or another major DSP audio-I/O or recovery architecture delta appears
     - project: luigismith/ichosynth
       status: published
       blocker: wait until 2026-12-06 unless the corrected case is physically validated a new hardware revision ships or firmware/audio architecture changes materially
@@ -245,7 +249,7 @@ daisy_teensy_watch:
       blocker: wait until 2026-12-02 unless a new hardware target release-level DSP architecture independent hardware measurement or material resolution of the bundled-sample rights boundary appears
     - project: Peteranthony1st/PZD-Daisy-Pod-Groovebox
       status: published_material_repeat
-      blocker: wait until 2026-12-23 unless a Field target independent measurement new hardware target or another major DSP storage audio-graph or real-time architecture delta appears after v4.0.7
+      blocker: wait until 2026-12-30 unless a new release hardware target Field build independent hardware timing jitter or late-block measurement or another major DSP audio-graph storage or control architecture delta appears after v4.0.8
     - project: nzimas/bigorna
       status: published_material_repeat
       blocker: wait until 2026-12-01 unless a tagged release new DSP engine hardware timing measurement or another major sequencer/storage/audio-state architecture delta appears
