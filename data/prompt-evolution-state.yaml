@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 
 shared:
   anti_repeat_window_days: 30
@@ -61,8 +61,8 @@ daily:
   note: all candidates are research state only; none are publication evidence until canonical trackers/digests say so
 
 codex_weekly:
-  latest_digest_date: 2026-11-25
-  source_review_completed: 2026-11-25
+  latest_digest_date: 2026-12-01
+  source_review_completed: 2026-12-01
   explicit_questionnaire_answers: {}
   next_run_rule_change:
     date: 2026-10-20
@@ -79,7 +79,7 @@ codex_weekly:
     - recheck Momentum PZD and the Tessera Andamento family only after 2026-12-16 unless their explicit material-delta blockers resolve
     - keep vocal-fx-processor on HOLD until it has a root license audio-capable Daisy firmware and hardware callback evidence
     - keep jpwarwick92-maker/Synth on HOLD until license and physical hardware validation appear
-    - expand SSI2190 mixer and filter-bank circuit leads beyond GitHub repository metadata
+    - extend chip-in-source discovery from reviewed Zoxnoxious Pole Dancer to other SSI2190 mixers and filter banks
     - recheck aesuf only after circuit annotations and PCB completion
     - recheck FAREKIND only after circuit sources accompany the panel assets
   recheck_evidence_2026_10_20:
@@ -92,7 +92,7 @@ codex_weekly:
     - project: reneweller-coding/Totality
       status: related_recent
       blocker: FDN source copied from recently featured Ephemeris; establish distinct embedded value
-  note: 21 required plus six bare SSI searches; pinned source review; no inferred feedback or candidate builds; runner rule proposals remain unimplemented
+  note: 21 required plus six bare SSI and one targeted query; pinned chip-in-source review; no inferred feedback or target builds; runner proposals remain unimplemented
   last_run_review_2026_10_28:
     queries_required: 21
     queries_supplementary_ssi: 6
@@ -121,6 +121,17 @@ codex_weekly:
     ssi_hardware_ranked: sazuma0219-sudo/pan and sazuma0219-sudo/mix-vca
     held_example: Destroy FX macOS API-only delta; aesuf empty PCB; recent under-three-appearance entries
     repeat_review: Faust sample-rate adapter filter resets and regression source inspected
+    build_and_hardware: not_run
+    feedback: no explicit answers; existing runner proposals remain unimplemented
+  last_run_review_2026_12_01:
+    queries_required: 21
+    queries_supplementary_ssi: 6
+    queries_targeted: 1
+    discoveries_nonfork: 273
+    ranked: 10
+    ssi_hardware_ranked: JordanAceto SSI2130 VCO and Zoxnoxious SSI2140 SSI2190 Pole Dancer
+    held_example: Animatek editor-only code; aesuf empty PCB; STM32 DMA input overwrite
+    repeat_review: Faust shared-expression display-tail compiler fix and regression inspected
     build_and_hardware: not_run
     feedback: no explicit answers; existing runner proposals remain unimplemented
 

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "added": [
+    "Cuppaxx/VoxDeck",
+    "JordanAceto/SSI2130_VCO",
+    "MrDesjardins/audiorouter",
+    "branzhu/chime-dsp-audio",
+    "brer-rabbit/zoxnoxious",
+    "mishan/thinksynth",
+    "palmerr23/control_TLV320AIC3104",
+    "pauloedspinho20/OpenAxe",
+    "sophiapoirier/destroyfx"
+  ],
+  "removed": [
+    "algomusic/M16",
+    "amsynth/amsynth",
+    "aquanodemusic/aquanode-modular",
+    "lucioaraujo/rasgo-modular",
+    "orth4x0r/ilanaSynth",
+    "sazuma0219-sudo/mix-vca",
+    "sazuma0219-sudo/pan",
+    "sigprolabs/RadioSonic-Firmware-Core",
+    "sourcebox/mi-plaits-dsp-rs"
+  ],
+  "changed": [
+    "grame-cncm/faust"
+  ]
+}

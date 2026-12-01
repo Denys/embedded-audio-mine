@@ -1,64 +1,64 @@
 {
-  "date": "2026-11-25",
-  "previous_digest_date": "2026-11-04",
+  "date": "2026-12-01",
+  "previous_digest_date": "2026-11-25",
   "queries_successful": 21,
-  "evaluated_unique_nonfork_repos": 152,
+  "evaluated_unique_nonfork_repos": 153,
   "selected": [
     {
       "rank": 1,
       "full_name": "grame-cncm/faust",
       "html_url": "https://github.com/grame-cncm/faust",
-      "stars": 3221,
-      "forks": 442,
-      "pushed_at": "2026-11-25",
+      "stars": 3225,
+      "forks": 445,
+      "pushed_at": "2026-12-01",
       "topic": "Computer-first DSP",
       "description": "Functional programming language for signal processing and sound synthesis",
       "matched_ic_query": false,
-      "score": 7818,
+      "score": 7835,
       "status_tag": "RE-ENTRY: updated",
       "content_value": "strong",
-      "content_summary": "Daisy callback integration and Teensy AudioStream adapters accompany a sample-rate adapter that now clears its input/output filters on lifecycle resets; a new float/double reset regression is present.",
+      "content_summary": "Daisy and Teensy callback adapters accompany an inspected compiler change that caches shared expressions in a bargraph's block-rate tail, with a new generated-code regression test.",
       "representative_files": [
         "architecture/daisy/ex_faust.cpp",
         "architecture/faust/audio/teensy-dsp.h",
-        "COPYING.txt",
         "architecture/faust/dsp/dsp-adapter.h",
-        "tests/architecture-tests/sr-adapter-reset.cpp"
+        "compiler/generator/compile_scal.cpp",
+        "tests/compile-tests/display-tail-sharing.py"
       ],
       "portability_value": "high",
-      "portability_summary": "Existing Daisy and Teensy adapters provide a direct starting point; generated DSP still needs per-program RAM, sample-format and callback timing checks.",
-      "reuse_idea": "Exercise repeated init/clear on an oversampled Daisy effect and verify that zero input cannot retain the previous filter tail.",
-      "license_note": "Architecture files use LGPL with an unmodified-architecture linking exception; inspect the generated program and included library licenses separately.",
-      "source_revision": "0e81f47efb2f35977a9278c1badc751219d4313c",
+      "portability_summary": "Existing board adapters are a direct starting point; generated code still needs memory, sample-format and callback timing checks on each target.",
+      "reuse_idea": "Use a shared-expression meter graph to check generated code size and callback cost before adding visual meters to a Daisy effect.",
+      "license_note": "Faust architecture files use LGPL with an exception for unmodified architecture sections; inspect generated-program and library terms separately.",
+      "source_revision": "ba7873735a7168ae2a7492f3a75312c6cbccd917",
       "content_evidence": [
         {
           "path": "architecture/daisy/ex_faust.cpp",
           "local": "source-grame-cncm--faust--0.txt",
-          "url": "https://github.com/grame-cncm/faust/blob/0e81f47efb2f35977a9278c1badc751219d4313c/architecture/daisy/ex_faust.cpp"
+          "url": "https://github.com/grame-cncm/faust/blob/ba7873735a7168ae2a7492f3a75312c6cbccd917/architecture/daisy/ex_faust.cpp"
         },
         {
           "path": "architecture/faust/audio/teensy-dsp.h",
           "local": "source-grame-cncm--faust--1.txt",
-          "url": "https://github.com/grame-cncm/faust/blob/0e81f47efb2f35977a9278c1badc751219d4313c/architecture/faust/audio/teensy-dsp.h"
-        },
-        {
-          "path": "COPYING.txt",
-          "local": "source-grame-cncm--faust--2.txt",
-          "url": "https://github.com/grame-cncm/faust/blob/0e81f47efb2f35977a9278c1badc751219d4313c/COPYING.txt"
+          "url": "https://github.com/grame-cncm/faust/blob/ba7873735a7168ae2a7492f3a75312c6cbccd917/architecture/faust/audio/teensy-dsp.h"
         },
         {
           "path": "architecture/faust/dsp/dsp-adapter.h",
-          "local": "source-grame-cncm--faust--3.txt",
-          "url": "https://github.com/grame-cncm/faust/blob/0e81f47efb2f35977a9278c1badc751219d4313c/architecture/faust/dsp/dsp-adapter.h"
+          "local": "source-grame-cncm--faust--2.txt",
+          "url": "https://github.com/grame-cncm/faust/blob/ba7873735a7168ae2a7492f3a75312c6cbccd917/architecture/faust/dsp/dsp-adapter.h"
         },
         {
-          "path": "tests/architecture-tests/sr-adapter-reset.cpp",
+          "path": "compiler/generator/compile_scal.cpp",
+          "local": "source-grame-cncm--faust--3.txt",
+          "url": "https://github.com/grame-cncm/faust/blob/ba7873735a7168ae2a7492f3a75312c6cbccd917/compiler/generator/compile_scal.cpp"
+        },
+        {
+          "path": "tests/compile-tests/display-tail-sharing.py",
           "local": "source-grame-cncm--faust--4.txt",
-          "url": "https://github.com/grame-cncm/faust/blob/0e81f47efb2f35977a9278c1badc751219d4313c/tests/architecture-tests/sr-adapter-reset.cpp"
+          "url": "https://github.com/grame-cncm/faust/blob/ba7873735a7168ae2a7492f3a75312c6cbccd917/tests/compile-tests/display-tail-sharing.py"
         }
       ],
       "fork": false,
-      "source_file_count": 2066,
+      "source_file_count": 2074,
       "hardware_design_file_count": 0,
       "build_files": [
         ".github/llvm/smoke/CMakeLists.txt",
@@ -77,243 +77,293 @@
       "build_file_count": 85,
       "build_verification": "NOT_RUN",
       "hardware_verification": "NOT_RUN",
-      "meaningful_repeat_evidence": "The November 25 patch resets resampling-filter state in instanceClear, instanceInit and init, with an explicit zero-input regression across filter types and ratios.",
+      "meaningful_repeat_evidence": "The inspected compiler patch binds multiply-used display-tail expressions to temporaries instead of expanding the expression tree repeatedly; a regression checks generated calls and bargraph values.",
       "repeat_commit_sources": [
         {
-          "sha": "0e81f47efb2f35977a9278c1badc751219d4313c",
-          "url": "https://github.com/grame-cncm/faust/commit/0e81f47efb2f35977a9278c1badc751219d4313c"
+          "sha": "fb490ac9bb7c608e97f461414f62c9c248a5101d",
+          "url": "https://github.com/grame-cncm/faust/commit/fb490ac9bb7c608e97f461414f62c9c248a5101d"
         }
       ]
     },
     {
       "rank": 2,
-      "full_name": "amsynth/amsynth",
-      "html_url": "https://github.com/amsynth/amsynth",
-      "stars": 508,
-      "forks": 60,
+      "full_name": "sophiapoirier/destroyfx",
+      "html_url": "https://github.com/sophiapoirier/destroyfx",
+      "stars": 276,
+      "forks": 15,
       "pushed_at": "2026-11-21",
-      "topic": "Computer-first synth",
-      "description": "Simple software synthesizer for Linux",
+      "topic": "Computer-first effects",
+      "description": "Destroy FX is a music software project of Sophia Poirier and Tom Murphy 7.  Mostly we make audio effect plugins that destroy your sound.  Supported plugin APIs include Audio Unit and VST.  Includes the DfxPlugin and DFX GUI frameworks.",
       "matched_ic_query": false,
-      "score": 1246,
+      "score": 617,
       "status_tag": "RETURNING",
       "content_value": "strong",
-      "content_summary": "Oscillator.cpp, LowPassFilter.cpp and VoiceBoard.cpp implement a subtractive voice with waveform generation, sync, modulation, filter processing and smoothed amplitude control.",
+      "content_summary": "iirfilter.h/cpp contain reusable coefficient/state processing, while bufferoverrideprocess.cpp implements variable-buffer interruption and modulation rather than only plugin UI.",
       "representative_files": [
-        "src/core/synth/Oscillator.cpp",
-        "src/core/synth/LowPassFilter.cpp",
-        "src/core/synth/VoiceBoard.cpp",
+        "dfx-library/iirfilter.h",
+        "dfx-library/iirfilter.cpp",
+        "bufferoverride/bufferoverrideprocess.cpp",
         "COPYING"
       ],
       "portability_value": "medium",
-      "portability_summary": "The C++ voice math can be separated from Linux/JUCE UI and device services; use fixed voice buffers and profile trigonometry and polyphony on Cortex-M7.",
-      "reuse_idea": "Extract one oscillator/filter/envelope voice into a Teensy callback and compare aliasing and CPU load before adding polyphony.",
-      "license_note": "Inspected voice sources are GPL-2.0-or-later; redistribution of derived firmware must satisfy those terms. Returning reference last featured October 6, outside 30 days.",
-      "source_revision": "e9807829c59115f6df0bbacb41d5529aff0402dd",
+      "portability_summary": "Extract the filters or one buffer processor from the desktop framework; replace host tempo/parameter services, bound delay storage and check callback allocations.",
+      "reuse_idea": "Prototype a fixed-buffer Teensy stutter effect with explicit reset and parameter smoothing, then compare discontinuities under buffer-size changes.",
+      "license_note": "Inspected DSP library headers are GPL-2.0-or-later. This is a returning reference last featured October 28, outside 30 days; recent macOS API maintenance is not presented as new DSP.",
+      "source_revision": "ad1cf5a3fed3c1873a6c7ca0e16ec95362e40d69",
       "content_evidence": [
         {
-          "path": "src/core/synth/Oscillator.cpp",
-          "local": "source-amsynth--amsynth--0.txt",
-          "url": "https://github.com/amsynth/amsynth/blob/e9807829c59115f6df0bbacb41d5529aff0402dd/src/core/synth/Oscillator.cpp"
+          "path": "dfx-library/iirfilter.h",
+          "local": "source-sophiapoirier--destroyfx--0.txt",
+          "url": "https://github.com/sophiapoirier/destroyfx/blob/ad1cf5a3fed3c1873a6c7ca0e16ec95362e40d69/dfx-library/iirfilter.h"
         },
         {
-          "path": "src/core/synth/LowPassFilter.cpp",
-          "local": "source-amsynth--amsynth--1.txt",
-          "url": "https://github.com/amsynth/amsynth/blob/e9807829c59115f6df0bbacb41d5529aff0402dd/src/core/synth/LowPassFilter.cpp"
+          "path": "dfx-library/iirfilter.cpp",
+          "local": "source-sophiapoirier--destroyfx--1.txt",
+          "url": "https://github.com/sophiapoirier/destroyfx/blob/ad1cf5a3fed3c1873a6c7ca0e16ec95362e40d69/dfx-library/iirfilter.cpp"
         },
         {
-          "path": "src/core/synth/VoiceBoard.cpp",
-          "local": "source-amsynth--amsynth--2.txt",
-          "url": "https://github.com/amsynth/amsynth/blob/e9807829c59115f6df0bbacb41d5529aff0402dd/src/core/synth/VoiceBoard.cpp"
+          "path": "bufferoverride/bufferoverrideprocess.cpp",
+          "local": "source-sophiapoirier--destroyfx--2.txt",
+          "url": "https://github.com/sophiapoirier/destroyfx/blob/ad1cf5a3fed3c1873a6c7ca0e16ec95362e40d69/bufferoverride/bufferoverrideprocess.cpp"
         },
         {
           "path": "COPYING",
-          "local": "source-amsynth--amsynth--3.txt",
-          "url": "https://github.com/amsynth/amsynth/blob/e9807829c59115f6df0bbacb41d5529aff0402dd/COPYING"
+          "local": "source-sophiapoirier--destroyfx--3.txt",
+          "url": "https://github.com/sophiapoirier/destroyfx/blob/ad1cf5a3fed3c1873a6c7ca0e16ec95362e40d69/COPYING"
         }
       ],
       "fork": false,
-      "source_file_count": 78,
+      "source_file_count": 385,
       "hardware_design_file_count": 0,
-      "build_files": [],
-      "build_file_count": 0,
+      "build_files": [
+        "ann/MS_Win32/Makefile",
+        "ann/ann2fig/Makefile",
+        "ann/sample/Makefile",
+        "ann/src/Makefile",
+        "ann/test/Makefile"
+      ],
+      "build_file_count": 5,
       "build_verification": "NOT_RUN",
       "hardware_verification": "NOT_RUN"
     },
     {
       "rank": 3,
-      "full_name": "sourcebox/mi-plaits-dsp-rs",
-      "html_url": "https://github.com/sourcebox/mi-plaits-dsp-rs",
-      "stars": 70,
-      "forks": 9,
-      "pushed_at": "2026-11-19",
-      "topic": "Mutable Instruments",
-      "description": "Rust port of Mutable Instruments Plaits module DSP code.",
+      "full_name": "brer-rabbit/zoxnoxious",
+      "html_url": "https://github.com/brer-rabbit/zoxnoxious",
+      "stars": 69,
+      "forks": 4,
+      "pushed_at": "2026-12-01",
+      "topic": "Audio IC hardware",
+      "description": "Analog synth / software interface",
       "matched_ic_query": false,
-      "score": 217,
-      "status_tag": "RETURNING",
+      "score": 260,
+      "status_tag": "AUDIO-IC hardware",
       "content_value": "strong",
-      "content_summary": "The no_std Rust crate contains Plaits synthesis engines, slice-based render methods and engine tests; the inspected virtual-analog engine allocates its boxed scratch buffer at construction.",
+      "content_summary": "Pole Dancer has SSI2140/SSI2190 KiCad circuit sheets, a populated 2.56 MB PCB, assembly BOM and Gerbers; poledancer.c maps DAC controls and EEPROM calibration for dry and four pole levels.",
       "representative_files": [
-        "Cargo.toml",
-        "src/lib.rs",
-        "src/engine/virtual_analog_engine.rs",
-        "tests/all_engines.rs"
+        "kicad/poledancer/dac_2190.kicad_sch",
+        "kicad/poledancer/filter_ssi2140.kicad_sch",
+        "kicad/poledancer/assembly/poledancer-BOM.csv",
+        "raspberry_pi/lib/src/poledancer/poledancer.c",
+        "LICENSE",
+        "kicad/poledancer/poledancer.kicad_sch",
+        "kicad/poledancer/poledancer.kicad_pcb"
       ],
       "portability_value": "medium",
-      "portability_summary": "A Cortex-M Rust integration is plausible, but no_std still uses alloc, and board audio I/O, allocator initialization and engine memory budgets must be supplied.",
-      "reuse_idea": "Construct one virtual-analog engine before audio starts, feed fixed-size output/auxiliary slices from a Daisy callback and measure RAM and deadline margin.",
-      "license_note": "Cargo declares MIT and the inspected engine credits Emilie Gillet MIT code; this is a port of Plaits, not a newly invented synthesis family.",
-      "source_revision": "d615458aab7239eee544811de8d76ae7ac6b07db",
+      "portability_summary": "The analog pole-mixing card is the value; replace Raspberry Pi/Linux plugin and SPI/I2C services with target MCU drivers and adapt the card's electrical interface.",
+      "reuse_idea": "Use the SSI2190 control-reference and per-pole DAC calibration structure as a reference for a digitally controlled analog filter attached to a Daisy or Teensy carrier.",
+      "license_note": "Root LICENSE is GPL-3.0, while the inspected C driver carries Apache-2.0. Hardware-specific scope and per-card production completeness need review; populated EDA files do not prove measured hardware performance. This is a historical returning project, not a new discovery.",
+      "source_revision": "08befe683668d8270f365c13c07d4f36d3c1b6ed",
       "content_evidence": [
         {
-          "path": "Cargo.toml",
-          "local": "source-sourcebox--mi-plaits-dsp-rs--0.txt",
-          "url": "https://github.com/sourcebox/mi-plaits-dsp-rs/blob/d615458aab7239eee544811de8d76ae7ac6b07db/Cargo.toml"
+          "path": "kicad/poledancer/dac_2190.kicad_sch",
+          "local": "source-brer-rabbit--zoxnoxious--2.txt",
+          "url": "https://github.com/brer-rabbit/zoxnoxious/blob/08befe683668d8270f365c13c07d4f36d3c1b6ed/kicad/poledancer/dac_2190.kicad_sch"
         },
         {
-          "path": "src/lib.rs",
-          "local": "source-sourcebox--mi-plaits-dsp-rs--1.txt",
-          "url": "https://github.com/sourcebox/mi-plaits-dsp-rs/blob/d615458aab7239eee544811de8d76ae7ac6b07db/src/lib.rs"
+          "path": "kicad/poledancer/filter_ssi2140.kicad_sch",
+          "local": "source-brer-rabbit--zoxnoxious--3.txt",
+          "url": "https://github.com/brer-rabbit/zoxnoxious/blob/08befe683668d8270f365c13c07d4f36d3c1b6ed/kicad/poledancer/filter_ssi2140.kicad_sch"
         },
         {
-          "path": "src/engine/virtual_analog_engine.rs",
-          "local": "source-sourcebox--mi-plaits-dsp-rs--2.txt",
-          "url": "https://github.com/sourcebox/mi-plaits-dsp-rs/blob/d615458aab7239eee544811de8d76ae7ac6b07db/src/engine/virtual_analog_engine.rs"
+          "path": "kicad/poledancer/assembly/poledancer-BOM.csv",
+          "local": "source-brer-rabbit--zoxnoxious--4.txt",
+          "url": "https://github.com/brer-rabbit/zoxnoxious/blob/08befe683668d8270f365c13c07d4f36d3c1b6ed/kicad/poledancer/assembly/poledancer-BOM.csv"
         },
         {
-          "path": "tests/all_engines.rs",
-          "local": "source-sourcebox--mi-plaits-dsp-rs--3.txt",
-          "url": "https://github.com/sourcebox/mi-plaits-dsp-rs/blob/d615458aab7239eee544811de8d76ae7ac6b07db/tests/all_engines.rs"
-        }
-      ],
-      "fork": false,
-      "source_file_count": 136,
-      "hardware_design_file_count": 0,
-      "build_files": [
-        "Cargo.toml"
-      ],
-      "build_file_count": 1,
-      "build_verification": "NOT_RUN",
-      "hardware_verification": "NOT_RUN"
-    },
-    {
-      "rank": 4,
-      "full_name": "aquanodemusic/aquanode-modular",
-      "html_url": "https://github.com/aquanodemusic/aquanode-modular",
-      "stars": 18,
-      "forks": 2,
-      "pushed_at": "2026-11-24",
-      "topic": "Computer-first synth",
-      "description": "A comprehensive modular synthesizer written in JUCE/C++. Precompiled for Android and Windows, also as an effect plugin. 140+ modules (e.g. Spectral Processing, Physical Modelling), 25+ built-in modularizable plugins. Loads external VST3 Plugins. Supports MPE and Microtuning. Capable of Self-Feedback Routing. Random Patch Generation and Evolution. ",
-      "matched_ic_query": false,
-      "score": 112,
-      "status_tag": "NEW",
-      "content_value": "strong",
-      "content_summary": "The DuskTapeEcho subdirectory contains a framework-free C++ tape echo with three read heads, nonlinear feedback and dispersive spring-reverb code; delay storage is assigned during prepare.",
-      "representative_files": [
-        "Source/Modules/Effects/Delays/DuskTapeEcho/TapeEchoDSP.hpp",
-        "Source/Modules/Effects/Delays/DuskTapeEcho/TapeEchoDSP.cpp",
-        "Source/Modules/Effects/Resonators/ModalBodyModule.cpp",
-        "LICENSE"
-      ],
-      "portability_value": "medium",
-      "portability_summary": "The isolated C++ core avoids JUCE, but long tape buffers and the multi-spring allpass workload need SDRAM planning and reduced configurations on Daisy or Teensy.",
-      "reuse_idea": "Prototype the tape feedback and head interpolation without spring reverb first; measure memory and aliasing before enabling the complete effect.",
-      "license_note": "Repository LICENSE is AGPL-3.0; the inspected tape core explicitly credits dusk-audio-plugins under GPL-3.0-or-later. Preserve upstream attribution and file-specific terms.",
-      "source_revision": "dd8aa769a8b9191737e36d261051faefefa1d52c",
-      "content_evidence": [
-        {
-          "path": "Source/Modules/Effects/Delays/DuskTapeEcho/TapeEchoDSP.hpp",
-          "local": "source-aquanodemusic--aquanode-modular--0.txt",
-          "url": "https://github.com/aquanodemusic/aquanode-modular/blob/dd8aa769a8b9191737e36d261051faefefa1d52c/Source/Modules/Effects/Delays/DuskTapeEcho/TapeEchoDSP.hpp"
-        },
-        {
-          "path": "Source/Modules/Effects/Delays/DuskTapeEcho/TapeEchoDSP.cpp",
-          "local": "source-aquanodemusic--aquanode-modular--1.txt",
-          "url": "https://github.com/aquanodemusic/aquanode-modular/blob/dd8aa769a8b9191737e36d261051faefefa1d52c/Source/Modules/Effects/Delays/DuskTapeEcho/TapeEchoDSP.cpp"
-        },
-        {
-          "path": "Source/Modules/Effects/Resonators/ModalBodyModule.cpp",
-          "local": "source-aquanodemusic--aquanode-modular--2.txt",
-          "url": "https://github.com/aquanodemusic/aquanode-modular/blob/dd8aa769a8b9191737e36d261051faefefa1d52c/Source/Modules/Effects/Resonators/ModalBodyModule.cpp"
+          "path": "raspberry_pi/lib/src/poledancer/poledancer.c",
+          "local": "source-brer-rabbit--zoxnoxious--5.txt",
+          "url": "https://github.com/brer-rabbit/zoxnoxious/blob/08befe683668d8270f365c13c07d4f36d3c1b6ed/raspberry_pi/lib/src/poledancer/poledancer.c"
         },
         {
           "path": "LICENSE",
-          "local": "source-aquanodemusic--aquanode-modular--3.txt",
-          "url": "https://github.com/aquanodemusic/aquanode-modular/blob/dd8aa769a8b9191737e36d261051faefefa1d52c/LICENSE"
+          "local": "source-brer-rabbit--zoxnoxious--6.txt",
+          "url": "https://github.com/brer-rabbit/zoxnoxious/blob/08befe683668d8270f365c13c07d4f36d3c1b6ed/LICENSE"
+        },
+        {
+          "path": "kicad/poledancer/poledancer.kicad_sch",
+          "local": "source-brer-rabbit--zoxnoxious--7.txt",
+          "url": "https://github.com/brer-rabbit/zoxnoxious/blob/08befe683668d8270f365c13c07d4f36d3c1b6ed/kicad/poledancer/poledancer.kicad_sch"
+        },
+        {
+          "path": "kicad/poledancer/poledancer.kicad_pcb",
+          "local": "source-brer-rabbit--zoxnoxious--8.txt",
+          "url": "https://github.com/brer-rabbit/zoxnoxious/blob/08befe683668d8270f365c13c07d4f36d3c1b6ed/kicad/poledancer/poledancer.kicad_pcb"
         }
       ],
       "fork": false,
-      "source_file_count": 1480,
+      "source_file_count": 56,
+      "hardware_design_file_count": 38,
+      "build_files": [
+        "raspberry_pi/Makefile",
+        "raspberry_pi/lib/src/audio_io/Makefile",
+        "raspberry_pi/lib/src/audio_out/Makefile",
+        "raspberry_pi/lib/src/poledancer/Makefile",
+        "raspberry_pi/lib/src/z2203/Makefile",
+        "raspberry_pi/lib/src/z3340/Makefile",
+        "raspberry_pi/lib/src/z3372/Makefile",
+        "raspberry_pi/lib/src/z5524/Makefile",
+        "raspberry_pi/lib/src/zdk/Makefile",
+        "raspberry_pi/src/Makefile",
+        "vcv_rack/Makefile"
+      ],
+      "build_file_count": 11,
+      "build_verification": "NOT_RUN",
+      "hardware_verification": "NOT_RUN",
+      "discovery_source": "Supplemental web lead, then zoxnoxious repository query and pinned Pole Dancer circuit inspection",
+      "scoring_source_evidence": [
+        "kicad/poledancer/filter_ssi2140.kicad_sch",
+        "kicad/poledancer/poledancer.kicad_pcb"
+      ],
+      "source_verified_ssi_terms": [
+        "SSI2140",
+        "SSI2190"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "MrDesjardins/audiorouter",
+      "html_url": "https://github.com/MrDesjardins/audiorouter",
+      "stars": 72,
+      "forks": 5,
+      "pushed_at": "2026-12-01",
+      "topic": "Computer-first effects",
+      "description": "Free, open source visual audio router for Windows 11. Route, process and record your audio on a canvas: noise gate, EQ, compressor, VST plugins, per-app capture, two-PC streaming, Stream Deck, API and MCP.",
+      "matched_ic_query": false,
+      "score": 209,
+      "status_tag": "RETURNING",
+      "content_value": "strong",
+      "content_summary": "The Rust DSP crate contains fixed-block voice changing, a pitch/formant pipeline, filters and limiter state separately from the Windows routing engine; the inspected voice processor sizes its buffers during construction.",
+      "representative_files": [
+        "crates/dsp/Cargo.toml",
+        "crates/dsp/src/lib.rs",
+        "crates/dsp/src/voice_changer.rs",
+        "crates/dsp/src/pitch_shift.rs",
+        "LICENSE",
+        "crates/dsp/PITCH-LICENSE.txt"
+      ],
+      "portability_value": "medium",
+      "portability_summary": "Extract a small DSP subset, replace standard-library/platform assumptions and profile the fixed 48 kHz, 128-frame voice path and its memory footprint on Cortex-M7.",
+      "reuse_idea": "Start with the biquad/limiter stages, then compare the voice pitch/formant core against a reduced one-voice MCU budget before porting the Windows product.",
+      "license_note": "Root LICENSE is GPL-3.0; the inspected PITCH-LICENSE identifies pitch_shift as an MIT-licensed adaptation of Nathan Royer's pitch_shift 2.1.0. Source comments describe a 1024-sample voice delay, not a measurement made in this run.",
+      "source_revision": "c30c26b3fe9cd1b34825821cbbb7165db786b034",
+      "content_evidence": [
+        {
+          "path": "crates/dsp/Cargo.toml",
+          "local": "source-MrDesjardins--audiorouter--0.txt",
+          "url": "https://github.com/MrDesjardins/audiorouter/blob/c30c26b3fe9cd1b34825821cbbb7165db786b034/crates/dsp/Cargo.toml"
+        },
+        {
+          "path": "crates/dsp/src/lib.rs",
+          "local": "source-MrDesjardins--audiorouter--1.txt",
+          "url": "https://github.com/MrDesjardins/audiorouter/blob/c30c26b3fe9cd1b34825821cbbb7165db786b034/crates/dsp/src/lib.rs"
+        },
+        {
+          "path": "crates/dsp/src/voice_changer.rs",
+          "local": "source-MrDesjardins--audiorouter--2.txt",
+          "url": "https://github.com/MrDesjardins/audiorouter/blob/c30c26b3fe9cd1b34825821cbbb7165db786b034/crates/dsp/src/voice_changer.rs"
+        },
+        {
+          "path": "crates/dsp/src/pitch_shift.rs",
+          "local": "source-MrDesjardins--audiorouter--3.txt",
+          "url": "https://github.com/MrDesjardins/audiorouter/blob/c30c26b3fe9cd1b34825821cbbb7165db786b034/crates/dsp/src/pitch_shift.rs"
+        },
+        {
+          "path": "LICENSE",
+          "local": "source-MrDesjardins--audiorouter--4.txt",
+          "url": "https://github.com/MrDesjardins/audiorouter/blob/c30c26b3fe9cd1b34825821cbbb7165db786b034/LICENSE"
+        },
+        {
+          "path": "crates/dsp/PITCH-LICENSE.txt",
+          "local": "source-MrDesjardins--audiorouter--5.txt",
+          "url": "https://github.com/MrDesjardins/audiorouter/blob/c30c26b3fe9cd1b34825821cbbb7165db786b034/crates/dsp/PITCH-LICENSE.txt"
+        }
+      ],
+      "fork": false,
+      "source_file_count": 817,
       "hardware_design_file_count": 0,
-      "build_files": [],
-      "build_file_count": 0,
+      "build_files": [
+        "Cargo.toml",
+        "contracts/package.json",
+        "crates/cli/Cargo.toml",
+        "crates/control/Cargo.toml",
+        "crates/domain/Cargo.toml",
+        "crates/driver-helper/Cargo.toml",
+        "crates/dsp/Cargo.toml",
+        "crates/engine/Cargo.toml",
+        "crates/plugin-host/Cargo.toml",
+        "crates/protocol/Cargo.toml",
+        "crates/recording/Cargo.toml",
+        "crates/storage/Cargo.toml"
+      ],
+      "build_file_count": 22,
       "build_verification": "NOT_RUN",
       "hardware_verification": "NOT_RUN"
     },
     {
       "rank": 5,
-      "full_name": "sazuma0219-sudo/pan",
-      "html_url": "https://github.com/sazuma0219-sudo/pan",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-11-22",
+      "full_name": "JordanAceto/SSI2130_VCO",
+      "html_url": "https://github.com/JordanAceto/SSI2130_VCO",
+      "stars": 22,
+      "forks": 3,
+      "pushed_at": "2022-06-04",
       "topic": "Audio IC hardware",
-      "description": "2-input stereo panning mixer module for AE Modular (SSI2164 + CH32V003): schematic, firmware and specification",
+      "description": "VCO core built around the SSI2130 chip",
       "matched_ic_query": true,
-      "score": 110,
-      "status_tag": "NEW",
+      "score": 113,
+      "status_tag": "AUDIO-IC hardware",
       "content_value": "strong",
-      "content_summary": "MIT CH32V003 firmware reads six ADC controls and drives four 10-bit PWM control voltages from a constant-power lookup table; the circuit export and BOM identify an SSI2164 and output/control op amps.",
+      "content_summary": "VCO_core.kicad_sch and the populated main PCB expose a concrete SSI2130 oscillator circuit, with the wider tree containing PWM/CV, power, level-shift and through-zero FM conditioning sheets.",
       "representative_files": [
-        "firmware/pan/pan.c",
-        "firmware/pan/build.sh",
-        "hardware/PAN_BOM.csv",
-        "hardware/PAN_schematic_p1.svg",
-        "hardware/LICENSE",
-        "firmware/LICENSE"
+        "kicad_6_docs/VCO_core.kicad_sch",
+        "kicad_6_docs/SSI2130_VCO.kicad_pcb",
+        "LICENSE"
       ],
       "portability_value": "medium",
-      "portability_summary": "Reuse is primarily the analog VCA control path: replace CH32 register access with Daisy/Teensy ADC and DAC/PWM services, and adapt the 0-5 V AE Modular interface.",
-      "reuse_idea": "Reuse the startup-mute sequencing, filtered CV acquisition and pan table for an SSI2164 stereo output stage; measure control ripple and gain law on the target hardware.",
-      "license_note": "Firmware is MIT; hardware is CERN-OHL-P-2.0. Board operation is author-reported; no build, electrical measurement or hardware validation was performed here.",
-      "source_revision": "6a2d9170c1673ad38bb5ee314df0dce2221979f0",
+      "portability_summary": "This is an analog VCO reference rather than MCU audio DSP; add suitable DAC/CV conditioning and safe codec-level adaptation when integrating it with Daisy or Teensy.",
+      "reuse_idea": "Study the oscillator core and through-zero conditioning, then plan DAC trim and thermal/tuning measurements before designing an MCU-controlled voice.",
+      "license_note": "Root LICENSE is CC-BY-4.0. This unchanged 2022 hardware is explicitly a historical returning reference after the October 28 feature aged beyond 30 days.",
+      "source_revision": "5ac175b64d7ddfbd419d93b2bf38d88f6371d16c",
       "content_evidence": [
         {
-          "path": "firmware/pan/pan.c",
-          "local": "source-sazuma0219-sudo--pan--0.txt",
-          "url": "https://github.com/sazuma0219-sudo/pan/blob/6a2d9170c1673ad38bb5ee314df0dce2221979f0/firmware/pan/pan.c"
+          "path": "kicad_6_docs/VCO_core.kicad_sch",
+          "local": "source-JordanAceto--SSI2130_VCO--0.txt",
+          "url": "https://github.com/JordanAceto/SSI2130_VCO/blob/5ac175b64d7ddfbd419d93b2bf38d88f6371d16c/kicad_6_docs/VCO_core.kicad_sch"
         },
         {
-          "path": "firmware/pan/build.sh",
-          "local": "source-sazuma0219-sudo--pan--1.txt",
-          "url": "https://github.com/sazuma0219-sudo/pan/blob/6a2d9170c1673ad38bb5ee314df0dce2221979f0/firmware/pan/build.sh"
+          "path": "kicad_6_docs/SSI2130_VCO.kicad_pcb",
+          "local": "source-JordanAceto--SSI2130_VCO--1.txt",
+          "url": "https://github.com/JordanAceto/SSI2130_VCO/blob/5ac175b64d7ddfbd419d93b2bf38d88f6371d16c/kicad_6_docs/SSI2130_VCO.kicad_pcb"
         },
         {
-          "path": "hardware/PAN_BOM.csv",
-          "local": "source-sazuma0219-sudo--pan--2.txt",
-          "url": "https://github.com/sazuma0219-sudo/pan/blob/6a2d9170c1673ad38bb5ee314df0dce2221979f0/hardware/PAN_BOM.csv"
-        },
-        {
-          "path": "hardware/PAN_schematic_p1.svg",
-          "local": "source-sazuma0219-sudo--pan--3.txt",
-          "url": "https://github.com/sazuma0219-sudo/pan/blob/6a2d9170c1673ad38bb5ee314df0dce2221979f0/hardware/PAN_schematic_p1.svg"
-        },
-        {
-          "path": "hardware/LICENSE",
-          "local": "source-sazuma0219-sudo--pan--4.txt",
-          "url": "https://github.com/sazuma0219-sudo/pan/blob/6a2d9170c1673ad38bb5ee314df0dce2221979f0/hardware/LICENSE"
-        },
-        {
-          "path": "firmware/LICENSE",
-          "local": "source-sazuma0219-sudo--pan--5.txt",
-          "url": "https://github.com/sazuma0219-sudo/pan/blob/6a2d9170c1673ad38bb5ee314df0dce2221979f0/firmware/LICENSE"
+          "path": "LICENSE",
+          "local": "source-JordanAceto--SSI2130_VCO--2.txt",
+          "url": "https://github.com/JordanAceto/SSI2130_VCO/blob/5ac175b64d7ddfbd419d93b2bf38d88f6371d16c/LICENSE"
         }
       ],
       "fork": false,
-      "source_file_count": 3,
-      "hardware_design_file_count": 1,
+      "source_file_count": 0,
+      "hardware_design_file_count": 7,
       "build_files": [],
       "build_file_count": 0,
       "build_verification": "NOT_RUN",
@@ -321,59 +371,53 @@
     },
     {
       "rank": 6,
-      "full_name": "algomusic/M16",
-      "html_url": "https://github.com/algomusic/M16",
-      "stars": 39,
-      "forks": 1,
-      "pushed_at": "2026-11-17",
+      "full_name": "palmerr23/control_TLV320AIC3104",
+      "html_url": "https://github.com/palmerr23/control_TLV320AIC3104",
+      "stars": 13,
+      "forks": 4,
+      "pushed_at": "2026-11-02",
       "topic": "Teensy audio",
-      "description": "Arduino Audio Synthesis Library for ESP8266, ESP32, Pi Pico and Teensy 4",
+      "description": "A Teensy Audio Library driver for the TLV320AIC3104 CODEC",
       "matched_ic_query": false,
-      "score": 101,
+      "score": 78,
       "status_tag": "RETURNING",
       "content_value": "strong",
-      "content_summary": "M16.h has explicit IMXRT1062/Teensy I/O and memory paths; BBD.h and Phys.h implement delay and physical-model processing, and BBDelay.ino connects a real oscillator/envelope/delay audioUpdate path.",
+      "content_summary": "The Teensy AudioControl implementation configures one or more TLV320AIC3104 codecs, I2C mux/reset and clock/slot settings; inspected headers expose codec filter coefficients and register communication.",
       "representative_files": [
-        "M16.h",
-        "BBD.h",
-        "Phys.h",
-        "examples/BBDelay/BBDelay.ino",
-        "library.properties"
+        "src/control_tlv320aic3104.cpp",
+        "src/tlv320aic3104_filters.h",
+        "src/tlv320aic3104_comms.h",
+        "LICENSE"
       ],
       "portability_value": "high",
-      "portability_summary": "Teensy 4 support is explicit in source; Daisy requires replacing Arduino/I2S scheduling while retaining the sample-level DSP and allocating delay storage before processing.",
-      "reuse_idea": "Run the BBD example on Teensy, then isolate delay scan-rate, feedback and interpolation behavior for a Daisy multitap experiment.",
-      "license_note": "Inspected headers specify CC-BY-NC-SA-4.0: noncommercial reuse restriction matters for product work; this is not a permissively licensed code library.",
-      "source_revision": "da67dd4e46a9d7d2b028afdbb88a00a6c448a549",
+      "portability_summary": "The Teensy control interface is explicit in source; Daisy requires different I2C/clock/reset and audio-DMA integration. Control configuration and PCM transport remain separate concerns.",
+      "reuse_idea": "Use the register/filter setup as a reference for a multichannel Teensy codec carrier, validating clock ratios and TDM slot assignment before expanding channel count.",
+      "license_note": "Source headers claim MIT while root LICENSE contains GPL-3.0. This unresolved scope conflict prevents treating the whole repository as unambiguously MIT. No codec bring-up was performed.",
+      "source_revision": "4b61e37b57da0ee955a1aecdb949e9dd99f946e0",
       "content_evidence": [
         {
-          "path": "M16.h",
-          "local": "source-algomusic--M16--0.txt",
-          "url": "https://github.com/algomusic/M16/blob/da67dd4e46a9d7d2b028afdbb88a00a6c448a549/M16.h"
+          "path": "src/control_tlv320aic3104.cpp",
+          "local": "source-palmerr23--control_TLV320AIC3104--0.txt",
+          "url": "https://github.com/palmerr23/control_TLV320AIC3104/blob/4b61e37b57da0ee955a1aecdb949e9dd99f946e0/src/control_tlv320aic3104.cpp"
         },
         {
-          "path": "BBD.h",
-          "local": "source-algomusic--M16--1.txt",
-          "url": "https://github.com/algomusic/M16/blob/da67dd4e46a9d7d2b028afdbb88a00a6c448a549/BBD.h"
+          "path": "src/tlv320aic3104_filters.h",
+          "local": "source-palmerr23--control_TLV320AIC3104--1.txt",
+          "url": "https://github.com/palmerr23/control_TLV320AIC3104/blob/4b61e37b57da0ee955a1aecdb949e9dd99f946e0/src/tlv320aic3104_filters.h"
         },
         {
-          "path": "Phys.h",
-          "local": "source-algomusic--M16--2.txt",
-          "url": "https://github.com/algomusic/M16/blob/da67dd4e46a9d7d2b028afdbb88a00a6c448a549/Phys.h"
+          "path": "src/tlv320aic3104_comms.h",
+          "local": "source-palmerr23--control_TLV320AIC3104--2.txt",
+          "url": "https://github.com/palmerr23/control_TLV320AIC3104/blob/4b61e37b57da0ee955a1aecdb949e9dd99f946e0/src/tlv320aic3104_comms.h"
         },
         {
-          "path": "examples/BBDelay/BBDelay.ino",
-          "local": "source-algomusic--M16--3.txt",
-          "url": "https://github.com/algomusic/M16/blob/da67dd4e46a9d7d2b028afdbb88a00a6c448a549/examples/BBDelay/BBDelay.ino"
-        },
-        {
-          "path": "library.properties",
-          "local": "source-algomusic--M16--4.txt",
-          "url": "https://github.com/algomusic/M16/blob/da67dd4e46a9d7d2b028afdbb88a00a6c448a549/library.properties"
+          "path": "LICENSE",
+          "local": "source-palmerr23--control_TLV320AIC3104--3.txt",
+          "url": "https://github.com/palmerr23/control_TLV320AIC3104/blob/4b61e37b57da0ee955a1aecdb949e9dd99f946e0/LICENSE"
         }
       ],
       "fork": false,
-      "source_file_count": 72,
+      "source_file_count": 31,
       "hardware_design_file_count": 0,
       "build_files": [],
       "build_file_count": 0,
@@ -382,312 +426,378 @@
     },
     {
       "rank": 7,
-      "full_name": "lucioaraujo/rasgo-modular",
-      "html_url": "https://github.com/lucioaraujo/rasgo-modular",
-      "stars": 8,
-      "forks": 1,
-      "pushed_at": "2026-11-24",
+      "full_name": "mishan/thinksynth",
+      "html_url": "https://github.com/mishan/thinksynth",
+      "stars": 3,
+      "forks": 0,
+      "pushed_at": "2026-12-01",
       "topic": "Computer-first synth",
-      "description": "Rasgo Modular \u2014 a RASGO instrument: a generative modular synthesizer where the cable is an object with state (C++/JUCE, AGPL-3.0)",
+      "description": "Modular software synthesizer and algorithmic composition engine in one graph language. C++/GTK4 desktop, WebAssembly in the browser",
       "matched_ic_query": false,
-      "score": 89,
-      "status_tag": "NEW",
+      "score": 76,
+      "status_tag": "RETURNING",
       "content_value": "strong",
-      "content_summary": "Filter.hpp implements a trapezoidal state-variable filter with three related outputs; Oscillator.hpp, a typed signal graph and test_filter.cpp provide actual DSP and regression cases.",
+      "content_summary": "filter.dsp defines a stereo SVF graph with low/band/high morphing; thDspParser.cpp and thNode.cpp provide its own graph language/parser and node infrastructure.",
       "representative_files": [
-        "src/dsp/Filter.hpp",
-        "src/dsp/Oscillator.hpp",
-        "src/core/SignalGraph.hpp",
-        "tests/test_filter.cpp",
-        "LICENSE"
+        "dsp/fx/filter.dsp",
+        "libthink/thDspParser.cpp",
+        "libthink/thNode.cpp",
+        "COPYING",
+        "libthink/thSynth.cpp",
+        "libthink/thCompiled.cpp"
       ],
       "portability_value": "medium",
-      "portability_summary": "The DSP is visible separately from the desktop apps, but vector-backed graph interfaces, UI metadata and dynamic routing need a bounded embedded wrapper.",
-      "reuse_idea": "Extract the three-output filter into a fixed-buffer Teensy/Daisy unit and port its response tests before adding spread and drive modulation.",
-      "license_note": "Root LICENSE is AGPL-3.0; the filter source attributes the public Simper/Cytomic integration method. No measured stability or performance is asserted here.",
-      "source_revision": "514674e8d60c4b6883c4b5419ed24a1b77d4cd1d",
+      "portability_summary": "The .dsp files are Thinksynth's own syntax, not Faust. Port a graph's underlying node math or implement a small bounded interpreter instead of importing the desktop UI/runtime.",
+      "reuse_idea": "Recreate the channel SVF morph as a fixed-buffer Daisy block, checking parameter units and response at low, band and high endpoints.",
+      "license_note": "COPYING contains GPL-2.0. A graph definition and parser do not establish a target-ready generated firmware path.",
+      "source_revision": "020c2564880462c9539c038cc70571aba288b255",
       "content_evidence": [
         {
-          "path": "src/dsp/Filter.hpp",
-          "local": "source-lucioaraujo--rasgo-modular--0.txt",
-          "url": "https://github.com/lucioaraujo/rasgo-modular/blob/514674e8d60c4b6883c4b5419ed24a1b77d4cd1d/src/dsp/Filter.hpp"
+          "path": "dsp/fx/filter.dsp",
+          "local": "source-mishan--thinksynth--0.txt",
+          "url": "https://github.com/mishan/thinksynth/blob/020c2564880462c9539c038cc70571aba288b255/dsp/fx/filter.dsp"
         },
         {
-          "path": "src/dsp/Oscillator.hpp",
-          "local": "source-lucioaraujo--rasgo-modular--1.txt",
-          "url": "https://github.com/lucioaraujo/rasgo-modular/blob/514674e8d60c4b6883c4b5419ed24a1b77d4cd1d/src/dsp/Oscillator.hpp"
+          "path": "libthink/thDspParser.cpp",
+          "local": "source-mishan--thinksynth--1.txt",
+          "url": "https://github.com/mishan/thinksynth/blob/020c2564880462c9539c038cc70571aba288b255/libthink/thDspParser.cpp"
         },
         {
-          "path": "src/core/SignalGraph.hpp",
-          "local": "source-lucioaraujo--rasgo-modular--2.txt",
-          "url": "https://github.com/lucioaraujo/rasgo-modular/blob/514674e8d60c4b6883c4b5419ed24a1b77d4cd1d/src/core/SignalGraph.hpp"
+          "path": "libthink/thNode.cpp",
+          "local": "source-mishan--thinksynth--2.txt",
+          "url": "https://github.com/mishan/thinksynth/blob/020c2564880462c9539c038cc70571aba288b255/libthink/thNode.cpp"
         },
         {
-          "path": "tests/test_filter.cpp",
-          "local": "source-lucioaraujo--rasgo-modular--3.txt",
-          "url": "https://github.com/lucioaraujo/rasgo-modular/blob/514674e8d60c4b6883c4b5419ed24a1b77d4cd1d/tests/test_filter.cpp"
+          "path": "COPYING",
+          "local": "source-mishan--thinksynth--3.txt",
+          "url": "https://github.com/mishan/thinksynth/blob/020c2564880462c9539c038cc70571aba288b255/COPYING"
         },
         {
-          "path": "LICENSE",
-          "local": "source-lucioaraujo--rasgo-modular--4.txt",
-          "url": "https://github.com/lucioaraujo/rasgo-modular/blob/514674e8d60c4b6883c4b5419ed24a1b77d4cd1d/LICENSE"
+          "path": "libthink/thSynth.cpp",
+          "local": "source-mishan--thinksynth--4.txt",
+          "url": "https://github.com/mishan/thinksynth/blob/020c2564880462c9539c038cc70571aba288b255/libthink/thSynth.cpp"
+        },
+        {
+          "path": "libthink/thCompiled.cpp",
+          "local": "source-mishan--thinksynth--5.txt",
+          "url": "https://github.com/mishan/thinksynth/blob/020c2564880462c9539c038cc70571aba288b255/libthink/thCompiled.cpp"
         }
       ],
       "fork": false,
-      "source_file_count": 329,
+      "source_file_count": 916,
       "hardware_design_file_count": 0,
       "build_files": [
         "CMakeLists.txt",
-        "apps/juce/CMakeLists.txt"
+        "camera/CMakeLists.txt",
+        "esp32/box/CMakeLists.txt",
+        "esp32/box/main/CMakeLists.txt",
+        "esp32/box/main/idf_component.yml",
+        "hid/CMakeLists.txt",
+        "libthink/CMakeLists.txt",
+        "mcp/package.json",
+        "package.json",
+        "plugin/CMakeLists.txt",
+        "plugins/CMakeLists.txt",
+        "relay/package.json"
       ],
-      "build_file_count": 2,
+      "build_file_count": 17,
       "build_verification": "NOT_RUN",
       "hardware_verification": "NOT_RUN"
     },
     {
       "rank": 8,
-      "full_name": "orth4x0r/ilanaSynth",
-      "html_url": "https://github.com/orth4x0r/ilanaSynth",
-      "stars": 4,
-      "forks": 2,
-      "pushed_at": "2026-11-25",
-      "topic": "Computer-first synth",
-      "description": "A physical-hybrid synthesizer: strings, bows, hammers and pianos you can break, plus wavetable, FM / DX7, granular and sample engines, 39 filters and a 41-type FX rack. VST3 / CLAP / AU. JUCE C++.",
+      "full_name": "pauloedspinho20/OpenAxe",
+      "html_url": "https://github.com/pauloedspinho20/OpenAxe",
+      "stars": 3,
+      "forks": 0,
+      "pushed_at": "2026-12-01",
+      "topic": "Computer-first effects",
+      "description": "Guitar/Bass digital processor pedalboard using Neural Amp Modeler. Web App, Desktop Apps, VST Plugin.",
       "matched_ic_query": false,
-      "score": 84,
-      "status_tag": "RETURNING",
-      "content_value": "strong",
-      "content_summary": "KarplusStrong.h and ResonatorBank.h contain physical-model and resonant delay processing; ResonatorBank preallocates its three delay buffers in prepare and updates pitch-dependent periods separately.",
+      "score": 76,
+      "status_tag": "NEW",
+      "content_value": "medium",
+      "content_summary": "The inspected chorus wrapper corrects DaisySP depth/delay units and extracts the wet signal; compressor.cpp wraps DSPark, and graph_rig.cpp exposes graph-based composition.",
       "representative_files": [
-        "src/dsp/KarplusStrong.h",
-        "src/dsp/ResonatorBank.h",
-        "cmake/engine/CMakeLists.txt"
+        "packages/core/src/dsp/chorus.cpp",
+        "packages/core/src/dsp/compressor.cpp",
+        "packages/core/include/openaxe/dsp/convolver.h",
+        "packages/core/src/graph_rig.cpp",
+        "LICENSE"
       ],
       "portability_value": "medium",
-      "portability_summary": "Extract a single voice rather than the desktop engine; replace small JUCE utilities, bound vector storage and profile the physical model on Cortex-M7.",
-      "reuse_idea": "Start with the three-line resonator bank and test tuning, decay and reset behavior before considering the much larger Karplus-Strong voice.",
-      "license_note": "No repository-wide reuse license was found in the pinned root tree. A license under .claude/skills applies to that skill, not the synth DSP; copying for distribution needs clarification.",
-      "source_revision": "bd68e82691ba198201e99fd16790d866ac973220",
+      "portability_summary": "The useful addition is integration and parameter semantics around borrowed kernels, not a new compressor or chorus algorithm. Remove desktop/WebAssembly/host layers and use fixed graph storage for MCU work.",
+      "reuse_idea": "Reuse the chorus depth-in-milliseconds conversion and dry/wet gain correction as regression cases for a Daisy effect control layer.",
+      "license_note": "Root LICENSE is GPL-3.0; DaisySP, DSPark and other dependencies retain their own terms. DSPark was featured in the portable lane on November 28; this entry is justified by distinct DaisySP wrapper behavior rather than reranking that library.",
+      "source_revision": "0bd158b822a4895f4e927ee7740f51081b069f89",
       "content_evidence": [
         {
-          "path": "src/dsp/KarplusStrong.h",
-          "local": "source-orth4x0r--ilanaSynth--0.txt",
-          "url": "https://github.com/orth4x0r/ilanaSynth/blob/bd68e82691ba198201e99fd16790d866ac973220/src/dsp/KarplusStrong.h"
+          "path": "packages/core/src/dsp/chorus.cpp",
+          "local": "source-pauloedspinho20--OpenAxe--0.txt",
+          "url": "https://github.com/pauloedspinho20/OpenAxe/blob/0bd158b822a4895f4e927ee7740f51081b069f89/packages/core/src/dsp/chorus.cpp"
         },
         {
-          "path": "src/dsp/ResonatorBank.h",
-          "local": "source-orth4x0r--ilanaSynth--1.txt",
-          "url": "https://github.com/orth4x0r/ilanaSynth/blob/bd68e82691ba198201e99fd16790d866ac973220/src/dsp/ResonatorBank.h"
+          "path": "packages/core/src/dsp/compressor.cpp",
+          "local": "source-pauloedspinho20--OpenAxe--1.txt",
+          "url": "https://github.com/pauloedspinho20/OpenAxe/blob/0bd158b822a4895f4e927ee7740f51081b069f89/packages/core/src/dsp/compressor.cpp"
         },
         {
-          "path": "cmake/engine/CMakeLists.txt",
-          "local": "source-orth4x0r--ilanaSynth--2.txt",
-          "url": "https://github.com/orth4x0r/ilanaSynth/blob/bd68e82691ba198201e99fd16790d866ac973220/cmake/engine/CMakeLists.txt"
+          "path": "packages/core/include/openaxe/dsp/convolver.h",
+          "local": "source-pauloedspinho20--OpenAxe--2.txt",
+          "url": "https://github.com/pauloedspinho20/OpenAxe/blob/0bd158b822a4895f4e927ee7740f51081b069f89/packages/core/include/openaxe/dsp/convolver.h"
+        },
+        {
+          "path": "packages/core/src/graph_rig.cpp",
+          "local": "source-pauloedspinho20--OpenAxe--3.txt",
+          "url": "https://github.com/pauloedspinho20/OpenAxe/blob/0bd158b822a4895f4e927ee7740f51081b069f89/packages/core/src/graph_rig.cpp"
+        },
+        {
+          "path": "LICENSE",
+          "local": "source-pauloedspinho20--OpenAxe--4.txt",
+          "url": "https://github.com/pauloedspinho20/OpenAxe/blob/0bd158b822a4895f4e927ee7740f51081b069f89/LICENSE"
         }
       ],
       "fork": false,
-      "source_file_count": 445,
+      "source_file_count": 724,
       "hardware_design_file_count": 0,
       "build_files": [
-        "CMakeLists.txt",
-        "cmake/engine/CMakeLists.txt"
+        "apps/desktop/CMakeLists.txt",
+        "apps/desktop/package.json",
+        "apps/desktop/tests/CMakeLists.txt",
+        "apps/landing/package.json",
+        "apps/web/package.json",
+        "package.json",
+        "packages/core/CMakeLists.txt",
+        "packages/core/tests/CMakeLists.txt",
+        "packages/ui/package.json",
+        "packages/vst3/CMakeLists.txt",
+        "packages/vst3/tests/CMakeLists.txt"
       ],
-      "build_file_count": 2,
+      "build_file_count": 11,
       "build_verification": "NOT_RUN",
       "hardware_verification": "NOT_RUN"
     },
     {
       "rank": 9,
-      "full_name": "sigprolabs/RadioSonic-Firmware-Core",
-      "html_url": "https://github.com/sigprolabs/RadioSonic-Firmware-Core",
-      "stars": 4,
-      "forks": 1,
-      "pushed_at": "2026-11-24",
+      "full_name": "branzhu/chime-dsp-audio",
+      "html_url": "https://github.com/branzhu/chime-dsp-audio",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-11-29",
       "topic": "ESP32 audio",
-      "description": "Open-source core firmware for the RadioSonic ESP32-S3 audio DSP board (MIT)",
+      "description": "Experimental DSP speaker platform based on ESP32-S31, ADAU1451 and TAS5825M, with USB/Bluetooth audio, firmware, PCB design and enclosure models.",
       "matched_ic_query": false,
-      "score": 81,
-      "status_tag": "RETURNING",
-      "content_value": "strong",
-      "content_summary": "ESP-IDF audio_dsp.c converts I2S/TDM samples to float and dispatches effects; dsp_effects.c defines a per-block parameter snapshot and effect registry, with concrete board HAL and pinned components.",
+      "score": 72,
+      "status_tag": "NEW",
+      "content_value": "medium",
+      "content_summary": "chime_render.c implements a FreeRTOS USB/Bluetooth PCM worker with epoch checks, priming, mixing, clock-follow control and output writes; older audio_pipeline/dsp_control components still return NOT_SUPPORTED for unfinished readiness checks.",
       "representative_files": [
-        "main/audio/audio_dsp.c",
-        "main/audio/dsp_effects.c",
-        "main/board/hal_rev2.c",
-        "main/idf_component.yml",
-        "LICENSES/MIT.txt"
+        "software/components/audio_pipeline/audio_pipeline.c",
+        "software/components/dsp_control/dsp_control.c",
+        "software/main/chime_render.c",
+        "software/main/idf_component.yml",
+        "LICENSE"
       ],
       "portability_value": "medium",
-      "portability_summary": "The math and effect registration pattern are reusable, while ESP32-S3 tasks, critical sections, codec routing and storage must be replaced for Daisy/Teensy.",
-      "reuse_idea": "Adapt the coherent per-block control snapshot and effect lifecycle to a Teensy callback; keep CLI/web work outside the audio path.",
-      "license_note": "Inspected firmware sources are MIT; hardware documents have separate CERN-OHL-P terms. The load meter explicitly permits losing a sample of statistics during a concurrent reset.",
-      "source_revision": "9b05daca2e3452329352d2d993b0563684348526",
+      "portability_summary": "Reuse transport state-machine and buffering ideas rather than assuming complete ADAU1451 bring-up; ESP32 tasks, locks, USB/BT stacks and hardware services need replacement on Daisy/Teensy.",
+      "reuse_idea": "Adapt the source-epoch invalidation and underrun/priming policy to a fixed-buffer streaming input, keeping clock-servo and transport work outside the MCU audio callback.",
+      "license_note": "Root LICENSE is Apache-2.0; hardware and bundled codec/vendor code have separate notices. Readiness gaps are explicit, and author platform or codec-performance claims were not independently tested.",
+      "source_revision": "db7844a3867d7a7c3426ccb447c12c79f7e7a4b4",
       "content_evidence": [
         {
-          "path": "main/audio/audio_dsp.c",
-          "local": "source-sigprolabs--RadioSonic-Firmware-Core--0.txt",
-          "url": "https://github.com/sigprolabs/RadioSonic-Firmware-Core/blob/9b05daca2e3452329352d2d993b0563684348526/main/audio/audio_dsp.c"
+          "path": "software/components/audio_pipeline/audio_pipeline.c",
+          "local": "source-branzhu--chime-dsp-audio--0.txt",
+          "url": "https://github.com/branzhu/chime-dsp-audio/blob/db7844a3867d7a7c3426ccb447c12c79f7e7a4b4/software/components/audio_pipeline/audio_pipeline.c"
         },
         {
-          "path": "main/audio/dsp_effects.c",
-          "local": "source-sigprolabs--RadioSonic-Firmware-Core--1.txt",
-          "url": "https://github.com/sigprolabs/RadioSonic-Firmware-Core/blob/9b05daca2e3452329352d2d993b0563684348526/main/audio/dsp_effects.c"
+          "path": "software/components/dsp_control/dsp_control.c",
+          "local": "source-branzhu--chime-dsp-audio--1.txt",
+          "url": "https://github.com/branzhu/chime-dsp-audio/blob/db7844a3867d7a7c3426ccb447c12c79f7e7a4b4/software/components/dsp_control/dsp_control.c"
         },
         {
-          "path": "main/board/hal_rev2.c",
-          "local": "source-sigprolabs--RadioSonic-Firmware-Core--2.txt",
-          "url": "https://github.com/sigprolabs/RadioSonic-Firmware-Core/blob/9b05daca2e3452329352d2d993b0563684348526/main/board/hal_rev2.c"
+          "path": "software/main/chime_render.c",
+          "local": "source-branzhu--chime-dsp-audio--2.txt",
+          "url": "https://github.com/branzhu/chime-dsp-audio/blob/db7844a3867d7a7c3426ccb447c12c79f7e7a4b4/software/main/chime_render.c"
         },
         {
-          "path": "main/idf_component.yml",
-          "local": "source-sigprolabs--RadioSonic-Firmware-Core--3.txt",
-          "url": "https://github.com/sigprolabs/RadioSonic-Firmware-Core/blob/9b05daca2e3452329352d2d993b0563684348526/main/idf_component.yml"
+          "path": "software/main/idf_component.yml",
+          "local": "source-branzhu--chime-dsp-audio--3.txt",
+          "url": "https://github.com/branzhu/chime-dsp-audio/blob/db7844a3867d7a7c3426ccb447c12c79f7e7a4b4/software/main/idf_component.yml"
         },
         {
-          "path": "LICENSES/MIT.txt",
-          "local": "source-sigprolabs--RadioSonic-Firmware-Core--4.txt",
-          "url": "https://github.com/sigprolabs/RadioSonic-Firmware-Core/blob/9b05daca2e3452329352d2d993b0563684348526/LICENSES/MIT.txt"
+          "path": "LICENSE",
+          "local": "source-branzhu--chime-dsp-audio--4.txt",
+          "url": "https://github.com/branzhu/chime-dsp-audio/blob/db7844a3867d7a7c3426ccb447c12c79f7e7a4b4/LICENSE"
         }
       ],
       "fork": false,
-      "source_file_count": 54,
+      "source_file_count": 363,
       "hardware_design_file_count": 0,
       "build_files": [
-        "CMakeLists.txt",
-        "components/rs_student_fx/CMakeLists.txt",
-        "main/CMakeLists.txt",
-        "main/idf_component.yml",
-        "templates/radiosonic-filters-template/CMakeLists.txt"
+        "software/CMakeLists.txt",
+        "software/components/amp_control/CMakeLists.txt",
+        "software/components/audio_pipeline/CMakeLists.txt",
+        "software/components/board_support/CMakeLists.txt",
+        "software/components/chime_codec_reference/CMakeLists.txt",
+        "software/components/chime_codec_reference/vendor/s31/CMakeLists.txt",
+        "software/components/chime_codec_reference/vendor/s31/external/libfreeaptx/CMakeLists.txt",
+        "software/components/chime_codec_reference/vendor/s31/external/libfreeaptx/main/CMakeLists.txt",
+        "software/components/chime_codec_reference/vendor/s31/external/libldac-dec/CMakeLists.txt",
+        "software/components/chime_codec_reference/vendor/s31/external/opus/CMakeLists.txt",
+        "software/components/chime_codec_reference/vendor/s31/external/opus/dnn/torch/dnntools/requirements.txt",
+        "software/components/chime_codec_reference/vendor/s31/external/opus/dnn/torch/osce/requirements.txt"
       ],
-      "build_file_count": 5,
+      "build_file_count": 26,
       "build_verification": "NOT_RUN",
       "hardware_verification": "NOT_RUN"
     },
     {
       "rank": 10,
-      "full_name": "sazuma0219-sudo/mix-vca",
-      "html_url": "https://github.com/sazuma0219-sudo/mix-vca",
+      "full_name": "Cuppaxx/VoxDeck",
+      "html_url": "https://github.com/Cuppaxx/VoxDeck",
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-11-14",
-      "topic": "Audio IC hardware",
-      "description": "4-channel mixer + VCA (linear and exponential outputs) for AE Modular, built around the SSI2164",
-      "matched_ic_query": true,
-      "score": 80,
+      "pushed_at": "2026-12-01",
+      "topic": "JUCE effects",
+      "description": "A mixer + DAW for your voice on Discord: Voicemeeter-style routing, an FL-style workspace, VST/VST3 hosting, a soundboard and 12 built-in voice effects. Windows, C++/JUCE.",
+      "matched_ic_query": false,
+      "score": 70,
       "status_tag": "NEW",
       "content_value": "strong",
-      "content_summary": "The circuit export and populated BOM identify SSI2164, three LMC6482 dual op amps and a TPS60403 supply; the design mixes four inputs and exposes separate linear and exponential VCA outputs.",
+      "content_summary": "Project-owned VxCore, VxPitch and VxVocode sources implement smoothed DSP primitives, a YIN/PSOLA pitch/formant engine and vocoder processing; VxSelfTest.cpp contains actual regression code outside vendored JUCE.",
       "representative_files": [
-        "hardware/MIX_VCA_BOM.csv",
-        "hardware/MIX_VCA_schematic_p1.svg",
-        "hardware/LICENSE",
-        "spec/mix_vca_spec.md"
+        "Source/VxCore.h",
+        "Source/VxPitch.cpp",
+        "Source/VxVocode.cpp",
+        "Source/VxSelfTest.cpp",
+        "LICENSE"
       ],
       "portability_value": "medium",
-      "portability_summary": "This is an analog signal-path reference, not MCU firmware: translate its 0-5 V AE Modular audio/control levels and connector conventions for a Daisy/Teensy carrier.",
-      "reuse_idea": "Compare linear and exponential envelope control for an external analog VCA, including bias, gain, noise and clipping measurements before connecting a codec.",
-      "license_note": "Hardware is CERN-OHL-P-2.0. The specification reports a November 7 board check; that is author evidence, not an independently repeated measurement.",
-      "source_revision": "e61914688f7535673f240aac805e1be1dc188926",
+      "portability_summary": "Extract one DSP core from JUCE AudioProcessor/UI services and bound its arrays and work per block; full voice/vocoder processing needs MCU profiling and reduced configurations.",
+      "reuse_idea": "Compare its sample-rate-aware PSOLA path with Audiorouter's fixed-rate Rust voice path, starting from one voice and measured latency/CPU limits.",
+      "license_note": "Root LICENSE is AGPL-3.0. Fixed latency and realtime-safety descriptions are source evidence, not measurements made here; desktop plugin hosting itself is not the reason for selection.",
+      "source_revision": "a8b3a99e2a1a1eff812d1de7c7a54e667461f4d1",
       "content_evidence": [
         {
-          "path": "hardware/MIX_VCA_BOM.csv",
-          "local": "source-sazuma0219-sudo--mix-vca--0.txt",
-          "url": "https://github.com/sazuma0219-sudo/mix-vca/blob/e61914688f7535673f240aac805e1be1dc188926/hardware/MIX_VCA_BOM.csv"
+          "path": "Source/VxCore.h",
+          "local": "source-Cuppaxx--VoxDeck--0.txt",
+          "url": "https://github.com/Cuppaxx/VoxDeck/blob/a8b3a99e2a1a1eff812d1de7c7a54e667461f4d1/Source/VxCore.h"
         },
         {
-          "path": "hardware/MIX_VCA_schematic_p1.svg",
-          "local": "source-sazuma0219-sudo--mix-vca--1.txt",
-          "url": "https://github.com/sazuma0219-sudo/mix-vca/blob/e61914688f7535673f240aac805e1be1dc188926/hardware/MIX_VCA_schematic_p1.svg"
+          "path": "Source/VxPitch.cpp",
+          "local": "source-Cuppaxx--VoxDeck--1.txt",
+          "url": "https://github.com/Cuppaxx/VoxDeck/blob/a8b3a99e2a1a1eff812d1de7c7a54e667461f4d1/Source/VxPitch.cpp"
         },
         {
-          "path": "hardware/LICENSE",
-          "local": "source-sazuma0219-sudo--mix-vca--2.txt",
-          "url": "https://github.com/sazuma0219-sudo/mix-vca/blob/e61914688f7535673f240aac805e1be1dc188926/hardware/LICENSE"
+          "path": "Source/VxVocode.cpp",
+          "local": "source-Cuppaxx--VoxDeck--2.txt",
+          "url": "https://github.com/Cuppaxx/VoxDeck/blob/a8b3a99e2a1a1eff812d1de7c7a54e667461f4d1/Source/VxVocode.cpp"
         },
         {
-          "path": "spec/mix_vca_spec.md",
-          "local": "source-sazuma0219-sudo--mix-vca--3.txt",
-          "url": "https://github.com/sazuma0219-sudo/mix-vca/blob/e61914688f7535673f240aac805e1be1dc188926/spec/mix_vca_spec.md"
+          "path": "Source/VxSelfTest.cpp",
+          "local": "source-Cuppaxx--VoxDeck--3.txt",
+          "url": "https://github.com/Cuppaxx/VoxDeck/blob/a8b3a99e2a1a1eff812d1de7c7a54e667461f4d1/Source/VxSelfTest.cpp"
+        },
+        {
+          "path": "LICENSE",
+          "local": "source-Cuppaxx--VoxDeck--4.txt",
+          "url": "https://github.com/Cuppaxx/VoxDeck/blob/a8b3a99e2a1a1eff812d1de7c7a54e667461f4d1/LICENSE"
         }
       ],
       "fork": false,
-      "source_file_count": 0,
-      "hardware_design_file_count": 1,
-      "build_files": [],
-      "build_file_count": 0,
+      "source_file_count": 3163,
+      "hardware_design_file_count": 0,
+      "build_files": [
+        "CMakeLists.txt",
+        "libs/FST/CMakeLists.txt",
+        "libs/FST/src/FstHost/Makefile",
+        "libs/FST/src/FstPlugin/Makefile",
+        "libs/FST/src/FstProxy/Makefile",
+        "libs/FST/src/JstHost/Makefile",
+        "libs/FST/src/JstPlugin/Makefile",
+        "libs/FST/src/Makefile",
+        "libs/FST/tests/CMakeLists.txt",
+        "libs/FST/tests/Makefile",
+        "libs/JUCE/CMakeLists.txt",
+        "libs/JUCE/docs/doxygen/Makefile"
+      ],
+      "build_file_count": 45,
       "build_verification": "NOT_RUN",
       "hardware_verification": "NOT_RUN"
     }
   ],
   "supplementary_queries_successful": 6,
-  "total_queries_successful": 27,
-  "discovery_nonfork_count_before_exclusions": 271,
+  "targeted_queries_successful": 1,
+  "total_queries_successful": 28,
+  "discovery_nonfork_count_before_exclusions": 273,
   "required_query_nonfork_count_before_exclusions": 257,
   "supplementary_query_nonfork_count_before_exclusions": 20,
   "supplementary_overlap_count": 6,
-  "scored_candidate_count": 152,
-  "source_review_completed_at_utc": "2026-11-25T22:01:22.903479+00:00",
+  "targeted_query_nonfork_count_before_exclusions": 2,
+  "targeted_new_nonfork_count": 2,
+  "scored_candidate_count": 153,
+  "source_review_completed_at_utc": "2026-12-01T19:50:13.476864+00:00",
   "excluded_after_review": {
-    "aesuf/SSI2130-Oscillator": "Pinned tree still has a 52-byte SubOscillator PCB and unfinished main-circuit integration; not a complete audio hardware implementation.",
-    "sophiapoirier/destroyfx": "Only change since October 28 is a macOS AudioUnit deprecated-API replacement; no new embedded DSP or materially improved MCU reuse inside 30 days."
+    "aesuf/SSI2130-Oscillator": "Pinned tree still contains an empty 52-byte SubOscillator PCB and unfinished main integration; held until complete audio circuit artifacts appear.",
+    "animatek/Animatek-NME": "Pinned Main and SynthHub implement a Nord Modular G1 MIDI editor/control transport; no project-owned audio renderer or reusable DSP kernel was found.",
+    "Theodemo/stm32_midi_synth": "Held after actual DMA source review: both interleaved inputs overwrite xleft, and adsr.c contains no implementation; educational filter code is present but the audio path needs repair before recommending it."
   },
   "previously_featured": [
     {
       "full_name": "grame-cncm/faust",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-01",
       "status": "Updated"
     },
     {
-      "full_name": "reales/retromulator",
-      "pushed_at": "2026-11-18",
-      "status": "Updated"
-    },
-    {
-      "full_name": "benjamindehli/overtonium",
-      "pushed_at": "2026-11-24",
-      "status": "Updated"
-    },
-    {
-      "full_name": "juzzlin/Noteahead",
-      "pushed_at": "2026-11-25",
-      "status": "Updated"
-    },
-    {
-      "full_name": "jakubthedeveloper/Samplotron",
-      "pushed_at": "2026-10-26",
-      "status": "No change"
-    },
-    {
-      "full_name": "odoare/Camshaft",
-      "pushed_at": "2026-11-20",
-      "status": "Updated"
-    },
-    {
-      "full_name": "JordanAceto/micro-pico",
-      "pushed_at": "2023-01-21",
-      "status": "No change"
-    },
-    {
-      "full_name": "oikoaudio/oikoaudio",
+      "full_name": "amsynth/amsynth",
       "pushed_at": "2026-11-21",
+      "status": "No change"
+    },
+    {
+      "full_name": "sourcebox/mi-plaits-dsp-rs",
+      "pushed_at": "2026-11-19",
+      "status": "No change"
+    },
+    {
+      "full_name": "aquanodemusic/aquanode-modular",
+      "pushed_at": "2026-11-30",
       "status": "Updated"
     },
     {
-      "full_name": "src3453/3HSPlug",
-      "pushed_at": "2026-11-07",
+      "full_name": "sazuma0219-sudo/pan",
+      "pushed_at": "2026-12-01",
       "status": "Updated"
     },
     {
-      "full_name": "mearxl/Korg-MS20-Synth",
-      "pushed_at": "2026-11-04",
-      "status": "No fresh data",
-      "metadata_error": "GitHub HTTP 404",
-      "date_is_comparison_fallback": true
+      "full_name": "algomusic/M16",
+      "pushed_at": "2026-11-17",
+      "status": "No change"
+    },
+    {
+      "full_name": "lucioaraujo/rasgo-modular",
+      "pushed_at": "2026-12-01",
+      "status": "Updated"
+    },
+    {
+      "full_name": "orth4x0r/ilanaSynth",
+      "pushed_at": "2026-12-01",
+      "status": "Updated"
+    },
+    {
+      "full_name": "sigprolabs/RadioSonic-Firmware-Core",
+      "pushed_at": "2026-11-24",
+      "status": "No change"
+    },
+    {
+      "full_name": "sazuma0219-sudo/mix-vca",
+      "pushed_at": "2026-11-14",
+      "status": "No change"
     }
   ],
   "coverage_notes": [
-    "Repository search returns at most 20 results per query; this is not an exhaustive census.",
-    "SSI2131 Len42/Synth is an additional web-discovered source reference, outside the repository-query discovery counts and ranking.",
-    "PAN and MIX-VCA share an author and 5 V AE Modular context but have distinct implementations: digital pan control versus analog mixer and linear/exponential VCA."
+    "Repository searches return at most 20 results per query, not an exhaustive census.",
+    "Zero SSI2190 repository-metadata matches did not establish absence: a separate web/source lane identified the actual chip inside Zoxnoxious.",
+    "Zoxnoxious receives SSI/hardware bonuses from inspected circuit/PCB paths, not from a repository-name guess.",
+    "OpenAxe wraps recently portable-featured DSPark but is ranked for distinct DaisySP control-unit/wet-signal integration, not as a new DSPark algorithm."
   ]
 }

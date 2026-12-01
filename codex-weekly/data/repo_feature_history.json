@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-11-25T21:55:39.599963+00:00",
-  "source_digest_count": 34,
+  "generated_at_utc": "2026-12-01T19:43:08.057289+00:00",
+  "source_digest_count": 35,
   "repos": {
     "a3-audio/a3-system": {
       "feature_count": 1,
@@ -789,8 +789,8 @@
       }
     },
     "grame-cncm/faust": {
-      "feature_count": 16,
-      "last_featured": "2026-11-25",
+      "feature_count": 17,
+      "last_featured": "2026-12-01",
       "appearance_dates": [
         "2026-05-12",
         "2026-06-17",
@@ -807,7 +807,8 @@
         "2026-10-20",
         "2026-10-28",
         "2026-11-04",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-01"
       ],
       "ranks": {
         "2026-05-12": 3,
@@ -825,7 +826,8 @@
         "2026-10-20": 1,
         "2026-10-28": 1,
         "2026-11-04": 1,
-        "2026-11-25": 1
+        "2026-11-25": 1,
+        "2026-12-01": 1
       }
     },
     "amsynth/amsynth": {
@@ -931,21 +933,23 @@
       }
     },
     "sophiapoirier/destroyfx": {
-      "feature_count": 5,
-      "last_featured": "2026-10-28",
+      "feature_count": 6,
+      "last_featured": "2026-12-01",
       "appearance_dates": [
         "2026-05-19",
         "2026-07-15",
         "2026-09-15",
         "2026-09-22",
-        "2026-10-28"
+        "2026-10-28",
+        "2026-12-01"
       ],
       "ranks": {
         "2026-05-19": 4,
         "2026-07-15": 1,
         "2026-09-15": 2,
         "2026-09-22": 3,
-        "2026-10-28": 2
+        "2026-10-28": 2,
+        "2026-12-01": 2
       }
     },
     "Orastron/brickworks": {
@@ -1435,13 +1439,15 @@
       }
     },
     "brer-rabbit/zoxnoxious": {
-      "feature_count": 1,
-      "last_featured": "2026-07-28",
+      "feature_count": 2,
+      "last_featured": "2026-12-01",
       "appearance_dates": [
-        "2026-07-28"
+        "2026-07-28",
+        "2026-12-01"
       ],
       "ranks": {
-        "2026-07-28": 3
+        "2026-07-28": 3,
+        "2026-12-01": 3
       }
     },
     "TimMJN/Polymorph-VCO": {
@@ -1591,15 +1597,17 @@
       }
     },
     "palmerr23/control_TLV320AIC3104": {
-      "feature_count": 2,
-      "last_featured": "2026-10-20",
+      "feature_count": 3,
+      "last_featured": "2026-12-01",
       "appearance_dates": [
         "2026-08-18",
-        "2026-10-20"
+        "2026-10-20",
+        "2026-12-01"
       ],
       "ranks": {
         "2026-08-18": 3,
-        "2026-10-20": 5
+        "2026-10-20": 5,
+        "2026-12-01": 6
       }
     },
     "KN-Hardwire/ReHarmonizer": {
@@ -1799,15 +1807,17 @@
       }
     },
     "mishan/thinksynth": {
-      "feature_count": 2,
-      "last_featured": "2026-10-28",
+      "feature_count": 3,
+      "last_featured": "2026-12-01",
       "appearance_dates": [
         "2026-09-22",
-        "2026-10-28"
+        "2026-10-28",
+        "2026-12-01"
       ],
       "ranks": {
         "2026-09-22": 10,
-        "2026-10-28": 7
+        "2026-10-28": 7,
+        "2026-12-01": 7
       }
     },
     "JordanAceto/micro-pico": {
@@ -1939,23 +1949,27 @@
       }
     },
     "MrDesjardins/audiorouter": {
-      "feature_count": 1,
-      "last_featured": "2026-10-28",
+      "feature_count": 2,
+      "last_featured": "2026-12-01",
       "appearance_dates": [
-        "2026-10-28"
+        "2026-10-28",
+        "2026-12-01"
       ],
       "ranks": {
-        "2026-10-28": 4
+        "2026-10-28": 4,
+        "2026-12-01": 4
       }
     },
     "JordanAceto/SSI2130_VCO": {
-      "feature_count": 1,
-      "last_featured": "2026-10-28",
+      "feature_count": 2,
+      "last_featured": "2026-12-01",
       "appearance_dates": [
-        "2026-10-28"
+        "2026-10-28",
+        "2026-12-01"
       ],
       "ranks": {
-        "2026-10-28": 6
+        "2026-10-28": 6,
+        "2026-12-01": 5
       }
     },
     "Snipet/FCompressor": {
@@ -2046,6 +2060,36 @@
       ],
       "ranks": {
         "2026-11-25": 10
+      }
+    },
+    "pauloedspinho20/OpenAxe": {
+      "feature_count": 1,
+      "last_featured": "2026-12-01",
+      "appearance_dates": [
+        "2026-12-01"
+      ],
+      "ranks": {
+        "2026-12-01": 8
+      }
+    },
+    "branzhu/chime-dsp-audio": {
+      "feature_count": 1,
+      "last_featured": "2026-12-01",
+      "appearance_dates": [
+        "2026-12-01"
+      ],
+      "ranks": {
+        "2026-12-01": 9
+      }
+    },
+    "Cuppaxx/VoxDeck": {
+      "feature_count": 1,
+      "last_featured": "2026-12-01",
+      "appearance_dates": [
+        "2026-12-01"
+      ],
+      "ranks": {
+        "2026-12-01": 10
       }
     }
   }
