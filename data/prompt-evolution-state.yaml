@@ -136,22 +136,18 @@ codex_weekly:
     feedback: no explicit answers; existing runner proposals remain unimplemented
 
 daisy_teensy_watch:
-  latest_digest_date: 2026-11-30
-  source_review_completed: 2026-11-30
-  last_successful_scan: 2026-11-30
-  overlap_start: 2026-11-29
-  anti_repeat_cutoff: 2026-10-31
-  last_main_sha: 688fabe5f2ee118168f6010fab0c1bc4b76215a1
+  latest_digest_date: 2026-12-03
+  source_review_completed: 2026-12-03
+  last_successful_scan: 2026-12-03
+  overlap_start: 2026-12-02
+  anti_repeat_cutoff: 2026-11-03
+  last_main_sha: d47711318d1eaa8e4798311b1911ca29ebaeb90c
   explicit_questionnaire_answers: {}
   selected_this_run:
-    - project: dotrodeo/rodeo
+    - project: SandroGrassia/Lilla_Audio_Sampler
       lane: PASS
-      reason: material_repeat_real_daisysp_stability_gain_regression_rodeo_phone_and_board_confirmed_usb_recovery_with_new_instrument_license_scope_caveat
-      repeat_block_until: 2026-12-30
-    - project: Peteranthony1st/PZD-Daisy-Pod-Groovebox
-      lane: PASS
-      reason: material_repeat_v4_0_8_midi_clock_transport_phase_trim_and_persistent_midi_learn
-      repeat_block_until: 2026-12-30
+      reason: material_repeat_v7_5_to_v7_7_1_persistent_sd_factory_fram_setup_and_storage_failure_reporting
+      repeat_block_until: 2027-01-02
   recheck_queue:
     - project: tone-3000/t3k-diy-pedal
       status: published_selected
@@ -167,7 +163,7 @@ daisy_teensy_watch:
       blocker: wait until 2026-12-20 unless a tagged 1.8.2-or-newer release asset hardware-independent transport port independent validation or major boot storage or USB architecture delta appears
     - project: SandroGrassia/Lilla_Audio_Sampler
       status: published_material_repeat
-      blocker: wait until 2026-12-29 unless a new release DSP or storage feature new hardware target independently measured real-time result hardware listening validation or Daisy Field build appears
+      blocker: wait until 2027-01-02 unless a new release DSP or storage feature new hardware target independently measured real-time result hardware listening or power-cycle validation or Daisy Field build appears
     - project: joebmz98/Weasel-West-Coast-Synthesiser
       status: hold_material_lead
       blocker: require assembled validation or a release for the 6N138 MIDI input revision before repeating the May publication
