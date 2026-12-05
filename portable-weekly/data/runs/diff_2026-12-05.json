@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-05",
+  "added": [
+    "Chowdhury-DSP/chowdsp_wdf",
+    "cucuwritescode/adac",
+    "Na1w/infinitedsp",
+    "scjurgen/AbacDsp"
+  ],
+  "removed": [
+    "Signalsmith-Audio/dsp",
+    "CuteDSP/RSCuteDSP",
+    "SpotlightKid/adt",
+    "khenderson20/sonic-forge-dsp"
+  ],
+  "changed": [
+    "cycfi/q",
+    "madrona-labs/madronalib",
+    "hasenbanck/resampler",
+    "CristianMoresi/DSPark",
+    "Ion3rik/JonssonicDSP",
+    "tpt-solutions/tpt-dsp"
+  ]
+}
