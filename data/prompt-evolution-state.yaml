@@ -65,22 +65,17 @@ codex_weekly:
   source_review_completed: 2026-12-01
   explicit_questionnaire_answers: {}
   next_run_rule_change:
-    date: 2026-12-06
-    stream: daisy_teensy_watch
-    status: proposed_for_validation
-    change: classify overload-control mechanisms as material repeat only when a primary commit provides target measurements, explicit thresholds with recovery hysteresis, and a reusable degradation path
-    failure_mode_fixed: generic optimization activity can masquerade as a material real-time architecture change
-    expected_improvement: promote measured graceful-degradation designs while excluding unmeasured performance claims and cosmetic tuning
-    regression_risk: author-reported hardware measurements may not reproduce independently
-    test_case: Rodeo four-phaser overload above 100 percent replaced by block-rate allpass stages and effects shed above 95 percent until below 80 percent
-    acceptance_criteria: primary diff, target measurements, bounded fallback, observable state and explicit adaptation caveat
-    keep_or_remove_decision: validate against the next overload-management candidate
+    date: 2026-10-20
+    stream: codex_weekly
+    status: proposed_not_implemented
+    change: integrate bare SSI queries, pinned file reads, meaningful-repeat checks and token-boundary BOM qualification
+    failure_mode_fixed: panel-only assets, dummy PCB files, control-only editors, copied cores and metadata-only repeats require source-level review
+    expected_improvement: source-grounded rankings without weakening strict rotation or cross-stream checks
+    regression_risk: losing useful incomplete hardware references or distinct integration value
+    test_case: populated circuit source versus dummy PCB; audio renderer versus MIDI editor; substantive phase generator delta versus GUI noexcept change
+    acceptance_criteria: all six SSI families researched; pinned source review for every ranked entry; existing repeat rules retained; no inferred target tests
+    keep_or_remove_decision: validate before changing persistent runner rules
   next_run_search_debt:
-    - recheck DaisyFX and Rodeo only after 2027-01-05 unless their explicit material-delta blockers resolve
-    - preserve distinct Daisy forum, PJRC forum, GitHub and alternative-host discovery lanes; require primary artifact dates
-    - promote DaisyVizz only after explicit licensing and target validation; do not infer reuse rights from new source
-    - revisit Daisy Seed3 QSPI and SDRAM findings only after licensing and independent or upstream confirmation
-    - require Daisy Field build/source or physical evidence before claiming compatibility
     - recheck Momentum PZD and the Tessera Andamento family only after 2026-12-16 unless their explicit material-delta blockers resolve
     - keep vocal-fx-processor on HOLD until it has a root license audio-capable Daisy firmware and hardware callback evidence
     - keep jpwarwick92-maker/Synth on HOLD until license and physical hardware validation appear
@@ -318,17 +313,22 @@ daisy_teensy_watch:
       status: hold
       blocker: require an explicit repository license before publication; then recheck on a tagged release new hardware revision or material measured DSP architecture delta
   next_run_rule_change:
-    date: 2026-11-08
+    date: 2026-12-06
     stream: daisy_teensy_watch
-    status: validated_once_keep_temporary
-    change: classify simulator timing fixes as reference value only when a primary gate demonstrates a deterministic audio failure and exact before-after recovery
-    failure_mode_fixed: simulator maintenance can look like firmware progress without proving audio timing value
-    expected_improvement: admit reproducible callback DMA and streaming test methods while preventing adjacent platform work from masquerading as target compatibility
-    regression_risk: custom emulator details may still dominate over reusable embedded insight
-    test_case: rt1176 sd_wav_play_test loses one block under dynamic icount and becomes mono-stereo sample-exact at fixed shift across two codec models
-    acceptance_criteria: require deterministic failure exact audio comparison primary diff and clear target-adjacent labeling
-    keep_or_remove_decision: retain temporarily and test against the next simulator-only candidate
+    status: proposed_for_validation
+    change: classify overload-control mechanisms as material repeat only when a primary commit provides target measurements, explicit thresholds with recovery hysteresis, and a reusable degradation path
+    failure_mode_fixed: generic optimization activity can masquerade as a material real-time architecture change
+    expected_improvement: promote measured graceful-degradation designs while excluding unmeasured performance claims and cosmetic tuning
+    regression_risk: author-reported hardware measurements may not reproduce independently
+    test_case: Rodeo four-phaser overload above 100 percent replaced by block-rate allpass stages and effects shed above 95 percent until below 80 percent
+    acceptance_criteria: primary diff, target measurements, bounded fallback, observable state and explicit adaptation caveat
+    keep_or_remove_decision: validate against the next overload-management candidate
   next_run_search_debt:
+    - recheck DaisyFX and Rodeo only after 2027-01-05 unless their explicit material-delta blockers resolve
+    - preserve distinct Daisy forum, PJRC forum, GitHub and alternative-host discovery lanes; require primary artifact dates
+    - promote DaisyVizz only after explicit licensing and target validation; do not infer reuse rights from new source
+    - revisit Daisy Seed3 QSPI and SDRAM findings only after licensing and independent or upstream confirmation
+    - require Daisy Field build/source or physical evidence before claiming compatibility
     - recheck ampactor-labs/sonido only after 2026-12-27 unless a tagged firmware asset new DSP or hardware target Field build independent validation or major recovery memory or real-time architecture delta appears
     - recheck tone-3000/t3k-diy-pedal only after 2026-12-25 unless a Field target new release independent analyzer measurement hardware revision or major DSP convolution provisioning or audio-I/O delta appears
     - keep GhettoRack on HOLD until an explicit license and release binary include the IRQ priority fix and the full-overload lockup is resolved
