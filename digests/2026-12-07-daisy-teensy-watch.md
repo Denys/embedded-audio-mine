@@ -75,7 +75,13 @@ Forum Electro-Smith Projects/Examples; PJRC Audio Projects; GitHub release/commi
 
 ## Prompt improvement for next run
 
-Per repeat ravvicinati, richiedere un delta misurabile che cambi la capacità diagnostica o il costo strutturale del callback, non solo un'ottimizzazione. Per firmware Field, registrare separatamente deadline callback, underrun DMA/SAI, stabilità di I/O e audizione prolungata.
+- **Migliorato:** la ricerca ha separato le tre superfici dinamiche dai relativi artefatti primari e ha verificato un vero target Field con timing, non per descrizione.
+- **Debole:** tutte le misure hardware selezionate restano dell'autore; mancano repliche indipendenti e, per il looper, contatori DMA/SAI e soak lungo.
+- **Lanes rumorose/sottoutilizzate:** il forum PJRC ha prodotto molte date relative ma nessun evento canonico; Codeberg/SourceHut e blog personali hanno dato pochi candidati post-overlap.
+- **Regola proposta:** per repeat ravvicinati, richiedere un diff che aggiunga osservabilità per sezione oppure elimini un costo strutturale del callback, con un adattamento concreto; clock bump o profiling generico da soli restano sotto soglia.
+- **Recheck:** 8-track-looper, bad_tape e Rodeo bloccati fino al 2027-01-06 salvo i delta espliciti; RedPedals, DaisyVizz, DaisyMultichannel e Pollen restano HOLD.
+- **Delta prompt compatto:** sui target Field registrare separatamente durata callback, underrun DMA/SAI, stabilità I/O, transitori udibili e soak; sulle release multi-board verificare asset, hash, mapping e prova fisica per ogni target.
+
 
 ## Tuning questionnaire
 
