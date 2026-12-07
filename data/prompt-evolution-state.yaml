@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 
 shared:
   anti_repeat_window_days: 30
@@ -136,23 +136,33 @@ codex_weekly:
     feedback: no explicit answers; existing runner proposals remain unimplemented
 
 daisy_teensy_watch:
-  latest_digest_date: 2026-12-06
-  source_review_completed: 2026-12-06
-  last_successful_scan: 2026-12-06
-  overlap_start: 2026-12-05
-  anti_repeat_cutoff: 2026-11-06
-  last_main_sha: f56e7212167a92869c1ea31acacba19e4d307ea3
+  latest_digest_date: 2026-12-07
+  source_review_completed: 2026-12-07
+  last_successful_scan: 2026-12-07
+  overlap_start: 2026-12-06
+  anti_repeat_cutoff: 2026-11-07
+  last_main_sha: 3868d406121517f9e6b5a2830e6720fd02855929
   explicit_questionnaire_answers: {}
   selected_this_run:
-    - project: perspective-amplification/DaisyFX
+    - project: andorthehood/8-track-looper
       lane: STRONG_PASS
-      reason: v0_1_0_release_assets_browser_update_recovery_stereo_hardware_validation_and_open_controller_hardware
-      repeat_block_until: 2027-01-05
+      reason: field_native_eight_track_looper_explicit_sdram_budget_sanitized_host_tests_and_measured_target_callback_timing
+      repeat_block_until: 2027-01-06
+    - project: jimbattin/bad_tape
+      lane: STRONG_PASS
+      reason: v2_2_0_adds_flashable_terrarium_target_assets_checksums_board_mapping_editor_and_tests
+      repeat_block_until: 2027-01-06
     - project: dotrodeo/rodeo
       lane: PASS
-      reason: material_repeat_measured_phaser_overload_lightweight_allpass_replacement_and_hysteretic_fx_load_shedding
-      repeat_block_until: 2027-01-05
+      reason: material_repeat_per_section_callback_profiling_sdram_write_elision_and_block_rate_detune_cost
+      repeat_block_until: 2027-01-06
   recheck_queue:
+    - project: andorthehood/8-track-looper
+      status: published_selected
+      blocker: wait until 2027-01-06 unless a new release independent DMA or SAI evidence long soak audio measurement hardware revision or major looper memory or real-time architecture delta appears
+    - project: jimbattin/bad_tape
+      status: published
+      blocker: wait until 2027-01-06 unless a new release hardware target independent audio or callback measurement Daisy Field build or major DSP editor update or board abstraction delta appears
     - project: perspective-amplification/DaisyFX
       status: published_selected
       blocker: wait until 2027-01-05 unless a verified amp-hardware or fresh-Windows update result, Daisy Field target, new release, independent measurement, hardware revision, or major DSP/update/recovery architecture delta appears
@@ -251,7 +261,7 @@ daisy_teensy_watch:
       blocker: wait until 2026-12-14 unless a new hardware target release-level DSP architecture independent timing measurement or Field build appears
     - project: dotrodeo/rodeo
       status: published_material_repeat
-      blocker: wait until 2027-01-05 unless a tagged release, new hardware revision, independent audio or CPU measurement, Daisy Field target, or another major DSP, audio-I/O, recovery or overload-control architecture delta appears
+      blocker: wait until 2027-01-06 unless a tagged release new hardware revision independent audio or CPU measurement Daisy Field target or another major profiling DSP memory audio-I/O recovery or overload-control architecture delta appears
     - project: JaysonDirkz/DaisyVizz
       status: hold
       blocker: add an explicit reusable repository license and sustain the new project beyond its initial 2026-12-05/06 commits; then verify the 51-node editor and measured control-rate CPU claim on target hardware
@@ -313,17 +323,20 @@ daisy_teensy_watch:
       status: hold
       blocker: require an explicit repository license before publication; then recheck on a tagged release new hardware revision or material measured DSP architecture delta
   next_run_rule_change:
-    date: 2026-12-06
+    date: 2026-12-07
     stream: daisy_teensy_watch
     status: proposed_for_validation
-    change: classify overload-control mechanisms as material repeat only when a primary commit provides target measurements, explicit thresholds with recovery hysteresis, and a reusable degradation path
-    failure_mode_fixed: generic optimization activity can masquerade as a material real-time architecture change
-    expected_improvement: promote measured graceful-degradation designs while excluding unmeasured performance claims and cosmetic tuning
-    regression_risk: author-reported hardware measurements may not reproduce independently
-    test_case: Rodeo four-phaser overload above 100 percent replaced by block-rate allpass stages and effects shed above 95 percent until below 80 percent
-    acceptance_criteria: primary diff, target measurements, bounded fallback, observable state and explicit adaptation caveat
-    keep_or_remove_decision: validate against the next overload-management candidate
+    change: classify close-repeat diagnostics as material only when the primary diff adds section-level observability or removes a structural callback cost and states a concrete adaptation path
+    failure_mode_fixed: profiling scaffolding or clock changes alone can masquerade as reusable real-time architecture work
+    expected_improvement: retain actionable timing and memory deltas while excluding generic optimization activity
+    regression_risk: author profiling may not reproduce and instrumentation can perturb callback timing
+    test_case: Rodeo 877a830 profiles callback sections and removes inactive-delay SDRAM writes after the prior-day overload-control commit
+    acceptance_criteria: primary diff exact event date measurable section boundary structural cost or validated diagnosis and explicit caveat
+    keep_or_remove_decision: validate against the next close-repeat profiling candidate
   next_run_search_debt:
+    - recheck 8-track-looper bad_tape and Rodeo only after 2027-01-06 unless their explicit material-delta blockers resolve
+    - for Daisy Field timing separate callback duration from DMA or SAI underruns long-run soak I/O polarity and audible transient validation
+    - keep RedPedals DaisyVizz DaisyMultichannel and Pollen on HOLD until licensing or redistribution boundaries and target evidence resolve
     - recheck DaisyFX and Rodeo only after 2027-01-05 unless their explicit material-delta blockers resolve
     - preserve distinct Daisy forum, PJRC forum, GitHub and alternative-host discovery lanes; require primary artifact dates
     - promote DaisyVizz only after explicit licensing and target validation; do not infer reuse rights from new source
