@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 
 shared:
   anti_repeat_window_days: 30
@@ -136,27 +136,25 @@ codex_weekly:
     feedback: no explicit answers; existing runner proposals remain unimplemented
 
 daisy_teensy_watch:
-  latest_digest_date: 2026-12-07
-  source_review_completed: 2026-12-07
-  last_successful_scan: 2026-12-07
-  overlap_start: 2026-12-06
-  anti_repeat_cutoff: 2026-11-07
-  last_main_sha: 3868d406121517f9e6b5a2830e6720fd02855929
+  latest_digest_date: 2026-12-08
+  source_review_completed: 2026-12-08
+  last_successful_scan: 2026-12-08
+  overlap_start: 2026-12-07
+  anti_repeat_cutoff: 2026-11-08
+  last_main_sha: d776f472b69443ca16644a508e5677356889ef58
   explicit_questionnaire_answers: {}
   selected_this_run:
-    - project: andorthehood/8-track-looper
+    - project: hpwxf/Alambic
       lane: STRONG_PASS
-      reason: field_native_eight_track_looper_explicit_sdram_budget_sanitized_host_tests_and_measured_target_callback_timing
-      repeat_block_until: 2027-01-06
-    - project: jimbattin/bad_tape
-      lane: STRONG_PASS
-      reason: v2_2_0_adds_flashable_terrarium_target_assets_checksums_board_mapping_editor_and_tests
-      repeat_block_until: 2027-01-06
-    - project: dotrodeo/rodeo
-      lane: PASS
-      reason: material_repeat_per_section_callback_profiling_sdram_write_elision_and_block_rate_detune_cost
-      repeat_block_until: 2027-01-06
+      reason: v0_8_0_flashable_teensy_firmware_shared_target_simulator_browser_vcv_core_and_level_9_hardware_validation
+      repeat_block_until: 2027-01-07
   recheck_queue:
+    - project: hpwxf/Alambic
+      status: published_selected
+      blocker: wait until 2027-01-07 unless a new release hardware target independently replicated measurement Daisy Field build explicit root license packaging or major DSP simulator flash or real-time architecture delta appears
+    - project: liamjames/Pollen
+      status: hold
+      blocker: first boot on dsp.coffee Kali Patch SM is verified at e887356 but promotion still requires a complete audio firmware milestone or image and reusable licensing beyond PolyForm Noncommercial
     - project: andorthehood/8-track-looper
       status: published_selected
       blocker: wait until 2027-01-06 unless a new release independent DMA or SAI evidence long soak audio measurement hardware revision or major looper memory or real-time architecture delta appears
@@ -264,10 +262,10 @@ daisy_teensy_watch:
       blocker: wait until 2027-01-06 unless a tagged release new hardware revision independent audio or CPU measurement Daisy Field target or another major profiling DSP memory audio-I/O recovery or overload-control architecture delta appears
     - project: JaysonDirkz/DaisyVizz
       status: hold
-      blocker: add an explicit reusable repository license and sustain the new project beyond its initial 2026-12-05/06 commits; then verify the 51-node editor and measured control-rate CPU claim on target hardware
+      blocker: add an explicit reusable repository license and independently validate commits f2d524b0 97318ec6 and 4d634333 on target hardware; compiler islands faster block kernels and exact-time feedback delay remain analysis-only without reuse permission
     - project: JaysonDirkz/DaisyMultichannel
       status: hold
-      blocker: add an explicit reusable license and independent target validation for the 10x10 DaisyVizz integration
+      blocker: add an explicit reusable license and independent target validation for the 10x10 DaisyVizz integration and current protocol changes
     - project: ziggurat29/daisyseed3libtest001
       status: hold_foundation_reference
       blocker: add an explicit reusable license and upstream or independently reproduce the Seed3 QSPI, SDRAM refresh and row-timing findings before promotion
@@ -323,17 +321,22 @@ daisy_teensy_watch:
       status: hold
       blocker: require an explicit repository license before publication; then recheck on a tagged release new hardware revision or material measured DSP architecture delta
   next_run_rule_change:
-    date: 2026-12-07
+    date: 2026-12-08
     stream: daisy_teensy_watch
     status: proposed_for_validation
-    change: classify close-repeat diagnostics as material only when the primary diff adds section-level observability or removes a structural callback cost and states a concrete adaptation path
-    failure_mode_fixed: profiling scaffolding or clock changes alone can masquerade as reusable real-time architecture work
-    expected_improvement: retain actionable timing and memory deltas while excluding generic optimization activity
-    regression_risk: author profiling may not reproduce and instrumentation can perturb callback timing
-    test_case: Rodeo 877a830 profiles callback sections and removes inactive-delay SDRAM writes after the prior-day overload-control commit
-    acceptance_criteria: primary diff exact event date measurable section boundary structural cost or validated diagnosis and explicit caveat
-    keep_or_remove_decision: validate against the next close-repeat profiling candidate
+    change: treat a shared deterministic DSP core across target simulator browser and plugin as a strong architecture signal only when a release also carries flashable assets a reproducible target build path and real-hardware validation
+    failure_mode_fixed: simulation and cross-platform breadth can otherwise masquerade as target readiness
+    expected_improvement: reward reusable test and tooling architecture while retaining hardware evidence and release quality gates
+    regression_risk: author validation may be incomplete and workspace licence metadata may not equal complete licence packaging
+    test_case: Alambic v0.8.0 shares oc-core across Teensy native browser and VCV and ships HEX or ELF assets plus Level 9 TLM validation
+    acceptance_criteria: exact release date assets target build flash path hardware checklist explicit unresolved gaps and no inferred Daisy Field compatibility
+    keep_or_remove_decision: validate against the next shared-core firmware candidate
   next_run_search_debt:
+    - recheck hpwxf/Alambic only after 2027-01-07 unless its explicit material-delta blocker resolves
+    - require a dedicated build mapping and physical validation before treating Alambic architecture as Daisy Field compatible
+    - keep Pollen on HOLD until a complete audio firmware or image exists and the noncommercial boundary changes reuse value
+    - keep DaisyVizz and DaisyMultichannel on HOLD despite the 2026-12-07 compiler kernel and feedback-delay work until explicit licensing and target validation appear
+    - use Reverbose only for discovery and resolve every weekly summary to the underlying release or commit date
     - recheck 8-track-looper bad_tape and Rodeo only after 2027-01-06 unless their explicit material-delta blockers resolve
     - for Daisy Field timing separate callback duration from DMA or SAI underruns long-run soak I/O polarity and audible transient validation
     - keep RedPedals DaisyVizz DaisyMultichannel and Pollen on HOLD until licensing or redistribution boundaries and target evidence resolve
