@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-01T19:43:08.057289+00:00",
-  "source_digest_count": 35,
+  "generated_at_utc": "2026-12-09T11:41:25.308674+00:00",
+  "source_digest_count": 36,
   "repos": {
     "a3-audio/a3-system": {
       "feature_count": 1,
@@ -789,8 +789,8 @@
       }
     },
     "grame-cncm/faust": {
-      "feature_count": 17,
-      "last_featured": "2026-12-01",
+      "feature_count": 18,
+      "last_featured": "2026-12-09",
       "appearance_dates": [
         "2026-05-12",
         "2026-06-17",
@@ -808,7 +808,8 @@
         "2026-10-28",
         "2026-11-04",
         "2026-11-25",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-09"
       ],
       "ranks": {
         "2026-05-12": 3,
@@ -827,7 +828,8 @@
         "2026-10-28": 1,
         "2026-11-04": 1,
         "2026-11-25": 1,
-        "2026-12-01": 1
+        "2026-12-01": 1,
+        "2026-12-09": 1
       }
     },
     "amsynth/amsynth": {
@@ -1059,15 +1061,17 @@
       }
     },
     "pierreportal/rust-dsp": {
-      "feature_count": 2,
-      "last_featured": "2026-09-01",
+      "feature_count": 3,
+      "last_featured": "2026-12-09",
       "appearance_dates": [
         "2026-05-29",
-        "2026-09-01"
+        "2026-09-01",
+        "2026-12-09"
       ],
       "ranks": {
         "2026-05-29": 9,
-        "2026-09-01": 7
+        "2026-09-01": 7,
+        "2026-12-09": 8
       }
     },
     "kratofl/kratomix": {
@@ -1807,29 +1811,33 @@
       }
     },
     "mishan/thinksynth": {
-      "feature_count": 3,
-      "last_featured": "2026-12-01",
+      "feature_count": 4,
+      "last_featured": "2026-12-09",
       "appearance_dates": [
         "2026-09-22",
         "2026-10-28",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-09"
       ],
       "ranks": {
         "2026-09-22": 10,
         "2026-10-28": 7,
-        "2026-12-01": 7
+        "2026-12-01": 7,
+        "2026-12-09": 7
       }
     },
     "JordanAceto/micro-pico": {
-      "feature_count": 2,
-      "last_featured": "2026-11-04",
+      "feature_count": 3,
+      "last_featured": "2026-12-09",
       "appearance_dates": [
         "2026-09-30",
-        "2026-11-04"
+        "2026-11-04",
+        "2026-12-09"
       ],
       "ranks": {
         "2026-09-30": 5,
-        "2026-11-04": 7
+        "2026-11-04": 7,
+        "2026-12-09": 5
       }
     },
     "oikoaudio/oikoaudio": {
@@ -1983,23 +1991,27 @@
       }
     },
     "benjamindehli/overtonium": {
-      "feature_count": 1,
-      "last_featured": "2026-11-04",
+      "feature_count": 2,
+      "last_featured": "2026-12-09",
       "appearance_dates": [
-        "2026-11-04"
+        "2026-11-04",
+        "2026-12-09"
       ],
       "ranks": {
-        "2026-11-04": 3
+        "2026-11-04": 3,
+        "2026-12-09": 2
       }
     },
     "juzzlin/Noteahead": {
-      "feature_count": 1,
-      "last_featured": "2026-11-04",
+      "feature_count": 2,
+      "last_featured": "2026-12-09",
       "appearance_dates": [
-        "2026-11-04"
+        "2026-11-04",
+        "2026-12-09"
       ],
       "ranks": {
-        "2026-11-04": 4
+        "2026-11-04": 4,
+        "2026-12-09": 3
       }
     },
     "odoare/Camshaft": {
@@ -2090,6 +2102,46 @@
       ],
       "ranks": {
         "2026-12-01": 10
+      }
+    },
+    "innermost47/grm-guitar-vst": {
+      "feature_count": 1,
+      "last_featured": "2026-12-09",
+      "appearance_dates": [
+        "2026-12-09"
+      ],
+      "ranks": {
+        "2026-12-09": 4
+      }
+    },
+    "cookhenri-art/ofad-golem-groovebox": {
+      "feature_count": 1,
+      "last_featured": "2026-12-09",
+      "appearance_dates": [
+        "2026-12-09"
+      ],
+      "ranks": {
+        "2026-12-09": 6
+      }
+    },
+    "fortunto2/superduper-dsp": {
+      "feature_count": 1,
+      "last_featured": "2026-12-09",
+      "appearance_dates": [
+        "2026-12-09"
+      ],
+      "ranks": {
+        "2026-12-09": 9
+      }
+    },
+    "RonaldRC25/real-time-audio-processing": {
+      "feature_count": 1,
+      "last_featured": "2026-12-09",
+      "appearance_dates": [
+        "2026-12-09"
+      ],
+      "ranks": {
+        "2026-12-09": 10
       }
     }
   }

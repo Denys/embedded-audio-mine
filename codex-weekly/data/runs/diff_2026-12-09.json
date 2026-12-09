@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-09",
+  "added": [
+    "JordanAceto/micro-pico",
+    "RonaldRC25/real-time-audio-processing",
+    "benjamindehli/overtonium",
+    "cookhenri-art/ofad-golem-groovebox",
+    "fortunto2/superduper-dsp",
+    "innermost47/grm-guitar-vst",
+    "juzzlin/Noteahead",
+    "pierreportal/rust-dsp"
+  ],
+  "removed": [
+    "Cuppaxx/VoxDeck",
+    "JordanAceto/SSI2130_VCO",
+    "MrDesjardins/audiorouter",
+    "branzhu/chime-dsp-audio",
+    "brer-rabbit/zoxnoxious",
+    "palmerr23/control_TLV320AIC3104",
+    "pauloedspinho20/OpenAxe",
+    "sophiapoirier/destroyfx"
+  ],
+  "changed": [
+    "grame-cncm/faust",
+    "mishan/thinksynth"
+  ]
+}

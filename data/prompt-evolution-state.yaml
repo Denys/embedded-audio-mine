@@ -61,8 +61,8 @@ daily:
   note: all candidates are research state only; none are publication evidence until canonical trackers/digests say so
 
 codex_weekly:
-  latest_digest_date: 2026-12-01
-  source_review_completed: 2026-12-01
+  latest_digest_date: 2026-12-09
+  source_review_completed: 2026-12-09
   explicit_questionnaire_answers: {}
   next_run_rule_change:
     date: 2026-10-20
@@ -92,7 +92,7 @@ codex_weekly:
     - project: reneweller-coding/Totality
       status: related_recent
       blocker: FDN source copied from recently featured Ephemeris; establish distinct embedded value
-  note: 21 required plus six bare SSI and one targeted query; pinned chip-in-source review; no inferred feedback or target builds; runner proposals remain unimplemented
+  note: 21 required plus six bare SSI queries; source-level fit and repeat review; no inferred feedback or target builds; runner proposals remain unimplemented
   last_run_review_2026_10_28:
     queries_required: 21
     queries_supplementary_ssi: 6
@@ -132,6 +132,18 @@ codex_weekly:
     ssi_hardware_ranked: JordanAceto SSI2130 VCO and Zoxnoxious SSI2140 SSI2190 Pole Dancer
     held_example: Animatek editor-only code; aesuf empty PCB; STM32 DMA input overwrite
     repeat_review: Faust shared-expression display-tail compiler fix and regression inspected
+    build_and_hardware: not_run
+    feedback: no explicit answers; existing runner proposals remain unimplemented
+  last_run_review_2026_12_09:
+    queries_required: 21
+    queries_supplementary_ssi: 6
+    queries_targeted: 0
+    discoveries_nonfork: 272
+    ranked: 10
+    ssi_hardware_ranked: JordanAceto/micro-pico with actual SSI2130 and SSI2140 circuit sheets
+    held_example: Animatek editor-only code; aesuf empty PCB; amsynth NSM JACK maintenance only
+    repeat_review: Faust propagated-zero canonicalization and Thinksynth named Euclidean rhythm integration inspected
+    fit_review: musical notes false negative corrected only after actual source review; persistent runner unchanged
     build_and_hardware: not_run
     feedback: no explicit answers; existing runner proposals remain unimplemented
 
