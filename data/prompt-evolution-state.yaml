@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 
 shared:
   anti_repeat_window_days: 30
@@ -136,18 +136,18 @@ codex_weekly:
     feedback: no explicit answers; existing runner proposals remain unimplemented
 
 daisy_teensy_watch:
-  latest_digest_date: 2026-12-08
-  source_review_completed: 2026-12-08
-  last_successful_scan: 2026-12-08
-  overlap_start: 2026-12-07
-  anti_repeat_cutoff: 2026-11-08
-  last_main_sha: d776f472b69443ca16644a508e5677356889ef58
+  latest_digest_date: 2026-12-09
+  source_review_completed: 2026-12-09
+  last_successful_scan: 2026-12-09
+  overlap_start: 2026-12-08
+  anti_repeat_cutoff: 2026-11-09
+  last_main_sha: de9274c32a5075f6333273dee7737838d2bb2db1
   explicit_questionnaire_answers: {}
   selected_this_run:
-    - project: hpwxf/Alambic
+    - project: jimbattin/bad_tape
       lane: STRONG_PASS
-      reason: v0_8_0_flashable_teensy_firmware_shared_target_simulator_browser_vcv_core_and_level_9_hardware_validation
-      repeat_block_until: 2027-01-07
+      reason: v3_0_0_material_repeat_adds_crc_backed_qspi_presets_sysex_librarian_and_clocked_glitch_dsp
+      repeat_block_until: 2027-01-08
   recheck_queue:
     - project: hpwxf/Alambic
       status: published_selected
@@ -159,8 +159,11 @@ daisy_teensy_watch:
       status: published_selected
       blocker: wait until 2027-01-06 unless a new release independent DMA or SAI evidence long soak audio measurement hardware revision or major looper memory or real-time architecture delta appears
     - project: jimbattin/bad_tape
-      status: published
-      blocker: wait until 2027-01-06 unless a new release hardware target independent audio or callback measurement Daisy Field build or major DSP editor update or board abstraction delta appears
+      status: published_material_repeat
+      blocker: wait until 2027-01-08 unless a new release hardware target independent audio or callback measurement Daisy Field build or another major preset storage transport DSP editor or board abstraction delta appears
+    - project: Ladraple/EDES301-EMG-Effect-Pedal
+      status: hold
+      blocker: Hackster project published 2026-12-08 documents a Daisy Pod plus PocketBeagle wearable controller but its claimed GitHub source link was not retrievable and no repository license or source/build tree could be verified
     - project: perspective-amplification/DaisyFX
       status: published_selected
       blocker: wait until 2027-01-05 unless a verified amp-hardware or fresh-Windows update result, Daisy Field target, new release, independent measurement, hardware revision, or major DSP/update/recovery architecture delta appears
@@ -295,7 +298,7 @@ daisy_teensy_watch:
       blocker: wait until 2026-12-26 unless a release binary new DSP or instrument backend new hardware target measured CPU RAM or audio result or completed R36H ArkOS physical validation appears
     - project: deemonoise/D-TRK
       status: published_reference
-      blocker: wait until 2026-11-22 unless hardware callback measurements a new target or a stronger atomic snapshot design appears
+      blocker: v2.2.2 on 2026-12-08 is a sample-marker UI patch and does not clear the repeat bar; recheck only on a new Teensy DSP storage hardware measurement or major tracker architecture delta
     - project: Squatch-Stack/squatch-dsp
       status: published_material_repeat
       blocker: wait until 2026-11-21 unless a release embedded port new target or further measured architecture change appears
@@ -321,17 +324,21 @@ daisy_teensy_watch:
       status: hold
       blocker: require an explicit repository license before publication; then recheck on a tagged release new hardware revision or material measured DSP architecture delta
   next_run_rule_change:
-    date: 2026-12-08
+    date: 2026-12-09
     stream: daisy_teensy_watch
     status: proposed_for_validation
-    change: treat a shared deterministic DSP core across target simulator browser and plugin as a strong architecture signal only when a release also carries flashable assets a reproducible target build path and real-hardware validation
-    failure_mode_fixed: simulation and cross-platform breadth can otherwise masquerade as target readiness
-    expected_improvement: reward reusable test and tooling architecture while retaining hardware evidence and release quality gates
-    regression_risk: author validation may be incomplete and workspace licence metadata may not equal complete licence packaging
-    test_case: Alambic v0.8.0 shares oc-core across Teensy native browser and VCV and ships HEX or ELF assets plus Level 9 TLM validation
-    acceptance_criteria: exact release date assets target build flash path hardware checklist explicit unresolved gaps and no inferred Daisy Field compatibility
-    keep_or_remove_decision: validate against the next shared-core firmware candidate
+    change: treat a preset system as a material repeat only when persistence integrity transport or librarian path recall semantics and release assets materially extend the firmware rather than merely adding saved values
+    failure_mode_fixed: a new presets label can otherwise inflate a repeat without demonstrating reusable storage and control architecture
+    expected_improvement: reward versioned CRC-backed state transport-safe import or export and tested hardware recall paths
+    regression_risk: small but useful preset implementations may be held when they intentionally avoid complex storage or host tooling
+    test_case: bad_tape v3.0.0 adds dual-copy CRC QSPI slots exact-float SysEx frames Program Change footswitch recall glide editor librarian and release assets
+    acceptance_criteria: exact schema integrity recovery or compatibility behavior control and transport path tests release artifacts hardware evidence and explicit target gaps
+    keep_or_remove_decision: validate against the next preset-bearing firmware release
   next_run_search_debt:
+    - recheck jimbattin/bad_tape only after 2027-01-08 unless its explicit material-delta blocker resolves
+    - resolve the EDES301 EMG project's canonical source and license before reconsideration; retain its battery-only or isolation safety caveat
+    - treat D-TRK v2.2.2 as a UI patch below repeat threshold; recheck only on a new Teensy DSP storage hardware or measured real-time delta
+    - revalidate Reverbose Daisy device indexes only as lead sources and resolve all relative dates to primary artifacts
     - recheck hpwxf/Alambic only after 2027-01-07 unless its explicit material-delta blocker resolves
     - require a dedicated build mapping and physical validation before treating Alambic architecture as Daisy Field compatible
     - keep Pollen on HOLD until a complete audio firmware or image exists and the noncommercial boundary changes reuse value
