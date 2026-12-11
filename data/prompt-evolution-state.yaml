@@ -161,6 +161,9 @@ daisy_teensy_watch:
       reason: v3_0_0_material_repeat_adds_crc_backed_qspi_presets_sysex_librarian_and_clocked_glitch_dsp
       repeat_block_until: 2027-01-08
   recheck_queue:
+    - project: Maxhodges/noise-engineering-firmware-index
+      status: provisional_lead
+      blocker: user-requested review; traverse the Versio and Alia firmware index and check each third-party source, license, build or flash artifact, DSP architecture, Daisy portability and cross-stream anti-repeat evidence; separate binary-only/commercial entries and do not count the index as published
     - project: hpwxf/Alambic
       status: published_selected
       blocker: wait until 2027-01-07 unless a new release hardware target independently replicated measurement Daisy Field build explicit root license packaging or major DSP simulator flash or real-time architecture delta appears
