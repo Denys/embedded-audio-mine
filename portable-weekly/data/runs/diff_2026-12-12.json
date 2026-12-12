@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12",
+  "added": [
+    "RustAudio/dasp",
+    "Themaister/libfmsynth",
+    "PaulBatchelor/sndkit",
+    "Signalsmith-Audio/elliptic-blep"
+  ],
+  "removed": [
+    "hasenbanck/resampler",
+    "cucuwritescode/adac",
+    "Na1w/infinitedsp",
+    "scjurgen/AbacDsp"
+  ],
+  "changed": [
+    "cycfi/q",
+    "madrona-labs/madronalib",
+    "Chowdhury-DSP/chowdsp_wdf",
+    "CristianMoresi/DSPark",
+    "Ion3rik/JonssonicDSP",
+    "tpt-solutions/tpt-dsp"
+  ]
+}

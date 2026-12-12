@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-12",
+  "generated_at_utc": "2026-12-12T15:03:13Z",
+  "query_successful_count": 37,
+  "query_count": 37,
+  "shortlist_candidate_count": 20,
+  "unique_nonfork_repo_count": 231,
+  "transport_notes": [
+    "Codeload archive exceeded 64 MiB for cycfi/q",
+    "GitHub API used authenticated token from local environment or gh auth",
+    "Source-reviewed carry restored 13 repositories outside updated-first search windows"
+  ],
+  "previous_digest_file": "2026-12-05 - Weekly Portable Audio DSP GitHub Digest.md",
+  "top_repos": [
+    {
+      "rank": 1,
+      "full_name": "cycfi/q",
+      "html_url": "https://github.com/cycfi/q",
+      "stars": 1473,
+      "forks": 184,
+      "last_push": "2026-12-12",
+      "topic": "DSP library",
+      "score": 3613,
+      "portability_class": "Refactor",
+      "portability_reason": "The reusable q_lib headers are separable from q_io audio-device, stream, and file code, but templates and memory behavior still need Cortex-M7 profiling.",
+      "value_reason": "Q's q_lib contributes reusable biquads, delay lines, envelopes, oscillators, and pitch utilities without requiring its q_io device layer.",
+      "port_idea": "Start with q_lib biquad, delay, envelope, and oscillator headers; replace q_io with fixed board callbacks and benchmark template size plus denormal behavior.",
+      "license": "MIT",
+      "note": "Re-entry: updated - Q's q_lib contributes reusable biquads, delay lines, envelopes, oscillators, and pitch utilities without requiring its q_io device layer.",
+      "rotation_status": "Re-entry: updated",
+      "summary": "C++ Library for Audio Digital Signal Processing",
+      "evidence": {
+        "source_file_count": 394,
+        "dsp_file_count": 148,
+        "host_file_count": 24,
+        "heavy_file_count": 5,
+        "sample_dsp_paths": [
+          "q_lib/include/q/fx/biquad.hpp",
+          "q_lib/include/q/fx/delay.hpp",
+          "q_lib/include/q/fx/envelope.hpp",
+          "q_lib/include/q/fx/hilbert_quadrature.hpp",
+          "q_lib/include/q/fx/ladder.hpp",
+          "q_lib/include/q/fx/svf.hpp",
+          "q_lib/include/q/midi/processor.hpp",
+          "q_lib/include/q/midi/ump_processor.hpp"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "full_name": "RustAudio/dasp",
+      "html_url": "https://github.com/RustAudio/dasp",
+      "stars": 1210,
+      "forks": 83,
+      "last_push": "2026-01-12",
+      "topic": "DSP library",
+      "score": 2779,
+      "portability_class": "Direct",
+      "portability_reason": "The core crates explicitly support no_std, fixed arrays, borrowed slices and fixed ring buffers; graph and allocation-backed adapters can be left out of the firmware feature set.",
+      "value_reason": "The dual MIT/Apache Rust crates provide no_std frames, sample conversion, fixed or borrowed ring buffers, interpolation, RMS/peak envelopes and allocation-free slice processing as independent modules.",
+      "port_idea": "Build only frame, sample, slice, ring_buffer and linear interpolation with --no-default-features; avoid dasp_graph and allocation-backed signal adapters, which are unnecessary in a fixed callback.",
+      "license": "MIT OR Apache-2.0",
+      "note": "Returning - The dual MIT/Apache Rust crates provide no_std frames, sample conversion, fixed or borrowed ring buffers, interpolation, RMS/peak envelopes and allocation-free slice processing as independent modules.",
+      "rotation_status": "Returning",
+      "summary": "The fundamentals for Digital Audio Signal Processing. Formerly `sample`.",
+      "evidence": {
+        "source_file_count": 60,
+        "dsp_file_count": 8,
+        "host_file_count": 0,
+        "heavy_file_count": 0,
+        "sample_dsp_paths": [
+          "dasp_signal/src/lib.rs",
+          "dasp_interpolate/src/lib.rs",
+          "dasp_ring_buffer/src/lib.rs",
+          "dasp_envelope/src/lib.rs"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "full_name": "Themaister/libfmsynth",
+      "html_url": "https://github.com/Themaister/libfmsynth",
+      "stars": 365,
+      "forks": 28,
+      "last_push": "2020-06-28",
+      "topic": "FM synth",
+      "score": 924,
+      "portability_class": "Refactor",
+      "portability_reason": "A scalar hard-real-time C renderer exists, but eight operators and an 8x8 matrix per voice are expensive, while the optimized NEON code targets ARMv7/8 rather than Cortex-M7.",
+      "value_reason": "The MIT C core supplies eight operators, an arbitrary 8x8 modulation matrix, per-operator envelopes, carrier selection and hard-real-time rendering with scalar and ARM NEON paths.",
+      "port_idea": "Start from the scalar C renderer with one to four voices and four operators, keep its 32-sample control updates, then benchmark whether Teensy 4 M7 scalar throughput makes the ARMv7 NEON path unnecessary.",
+      "license": "MIT",
+      "note": "Returning - The MIT C core supplies eight operators, an arbitrary 8x8 modulation matrix, per-operator envelopes, carrier selection and hard-real-time rendering with scalar and ARM NEON paths.",
+      "rotation_status": "Returning",
+      "summary": "A C library which implements an FM synthesizer",
+      "evidence": {
+        "source_file_count": 11,
+        "dsp_file_count": 11,
+        "host_file_count": 4,
+        "heavy_file_count": 0,
+        "sample_dsp_paths": [
+          "src/fmsynth.c",
+          "include/fmsynth.h",
+          "src/arm/fmsynth_arm.c"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "full_name": "madrona-labs/madronalib",
+      "html_url": "https://github.com/madrona-labs/madronalib",
+      "stars": 336,
+      "forks": 25,
+      "last_push": "2026-12-08",
+      "topic": "DSP library",
+      "score": 897,
+      "portability_class": "Stretch",
+      "portability_reason": "The header-only DSP layer is cleanly separated, but its four-lane math backend selects SSE4.1 or NEON with no Cortex-M7 scalar fallback and many processors own dynamic vectors.",
+      "value_reason": "Madronalib's mature MIT source/DSP layer combines vectorized filters, delays, generators, routing, resampling and approximation math behind one header-only include, separately from its RtAudio and VST examples.",
+      "port_idea": "Implement a four-lane scalar float backend for MLDSPMathSIMD, then extract one filter-plus-delay chain with fixed buffers; leave matrix, networking, dynamic graph and FFT support out of the first Cortex-M7 build.",
+      "license": "MIT",
+      "note": "Re-entry: updated - Madronalib's mature MIT source/DSP layer combines vectorized filters, delays, generators, routing, resampling and approximation math behind one header-only include, separately from its RtAudio and VST examples.",
+      "rotation_status": "Re-entry: updated",
+      "summary": "Madronalib: a C++ framework for DSP applications.",
+      "evidence": {
+        "source_file_count": 135,
+        "dsp_file_count": 62,
+        "host_file_count": 15,
+        "heavy_file_count": 0,
+        "sample_dsp_paths": [
+          "source/DSP/MLDSPFilters.h",
+          "source/DSP/MLDSPDelays.h",
+          "source/DSP/MLDSPResampling.h",
+          "source/DSP/MLDSPGens.h"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "full_name": "Chowdhury-DSP/chowdsp_wdf",
+      "html_url": "https://github.com/Chowdhury-DSP/chowdsp_wdf",
+      "stars": 204,
+      "forks": 23,
+      "last_push": "2026-12-06",
+      "topic": "DSP library",
+      "score": 627,
+      "portability_class": "Refactor",
+      "portability_reason": "Compile-time wdft trees avoid runtime topology allocation and XSIMD is optional, but nonlinear Omega evaluation and complex R-type circuits require deliberate model and approximation choices.",
+      "value_reason": "The BSD C++14 headers provide compile-time wave-digital circuit trees, diode and diode-pair nonlinearities, R-type adaptors and selectable Wright-Omega approximations used by real pedal models.",
+      "port_idea": "Instantiate one fixed wdft diode clipper or tone stack without XSIMD, choose a lower-order Omega approximation if needed, and update component impedances only at control rate.",
+      "license": "BSD-3-Clause",
+      "note": "Re-entry: updated - The BSD C++14 headers provide compile-time wave-digital circuit trees, diode and diode-pair nonlinearities, R-type adaptors and selectable Wright-Omega approximations used by real pedal models.",
+      "rotation_status": "Re-entry: updated",
+      "summary": "Chowdhury DSP Wave Digital Filters Library",
+      "evidence": {
+        "source_file_count": 36,
+        "dsp_file_count": 23,
+        "host_file_count": 2,
+        "heavy_file_count": 0,
+        "sample_dsp_paths": [
+          "include/chowdsp_wdf/wdft/wdft.h",
+          "include/chowdsp_wdf/wdft/wdft_nonlinearities.h",
+          "include/chowdsp_wdf/math/omega.h"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "full_name": "PaulBatchelor/sndkit",
+      "html_url": "https://github.com/PaulBatchelor/sndkit",
+      "stars": 148,
+      "forks": 5,
+      "last_push": "2025-01-23",
+      "topic": "DSP library",
+      "score": 386,
+      "portability_class": "Refactor",
+      "portability_reason": "Individual C89 init/tick kernels are small and self-contained, but the repository's default graph/interpreter layer allocates and must be excluded in favor of selected caller-owned modules.",
+      "value_reason": "The MIT/Unlicense literate toolkit tangles self-contained C89 kernels and includes concrete talkbox, PADsynth, Verbity reverb and noise modules that can be extracted independently of its LIL/Graforge host.",
+      "port_idea": "Tangle or copy one sk_* init/tick kernel, move setup allocation into caller-owned state, and exclude the LIL interpreter, graph allocator and FFT-based modules from the first firmware build.",
+      "license": "Unlicense",
+      "note": "Returning - The MIT/Unlicense literate toolkit tangles self-contained C89 kernels and includes concrete talkbox, PADsynth, Verbity reverb and noise modules that can be extracted independently of its LIL/Graforge host.",
+      "rotation_status": "Returning",
+      "summary": "A collection of highly portable audio DSP algorithms, written in ANSI C using literate programming.",
+      "evidence": {
+        "source_file_count": 176,
+        "dsp_file_count": 18,
+        "host_file_count": 0,
+        "heavy_file_count": 8,
+        "sample_dsp_paths": [
+          "extra/talkbox/talkbox.c",
+          "extra/padsynth/padsynth.c",
+          "extra/verbity/verbity.c",
+          "extra/brown/brown.c"
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "full_name": "Signalsmith-Audio/elliptic-blep",
+      "html_url": "https://github.com/Signalsmith-Audio/elliptic-blep",
+      "stars": 80,
+      "forks": 2,
+      "last_push": "2025-08-21",
+      "topic": "Core building blocks",
+      "score": 206,
+      "portability_class": "Direct",
+      "portability_reason": "The runtime is one MIT header with fixed pole/state counts; only the constructor's fractional-step vector should become build-time or fixed-capacity storage.",
+      "value_reason": "The MIT single header implements an 11th-order elliptic BLEP for step, impulse and slope discontinuities, including optional all-pass phase compensation and predesigned coefficients.",
+      "port_idea": "Generate the fractional-step pole table at build time or replace its setup vector with a fixed array, then use the residue path for one saw/pulse oscillator and profile the eight complex states.",
+      "license": "MIT",
+      "note": "Returning - The MIT single header implements an 11th-order elliptic BLEP for step, impulse and slope discontinuities, including optional all-pass phase compensation and predesigned coefficients.",
+      "rotation_status": "Returning",
+      "summary": "Code to accompany the ADC24 talk",
+      "evidence": {
+        "source_file_count": 3,
+        "dsp_file_count": 0,
+        "host_file_count": 0,
+        "heavy_file_count": 3,
+        "sample_dsp_paths": [
+          "elliptic-blep.h"
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "full_name": "CristianMoresi/DSPark",
+      "html_url": "https://github.com/CristianMoresi/DSPark",
+      "stars": 21,
+      "forks": 1,
+      "last_push": "2026-12-12",
+      "topic": "DSP library",
+      "score": 195,
+      "portability_class": "Refactor",
+      "portability_reason": "Individual header models keep allocation in prepare(), but C++20, dynamic setup storage, calibration work, and optional heavyweight processors require a deliberately small firmware subset.",
+      "value_reason": "The MIT, header-only C++20 library exposes setup-thread-allocated tape, Koren triode/tone-stack, and Jiles-Atherton transformer models and ships an exceptions-free embedded profile.",
+      "port_idea": "Port one TransformerModel or TubePreamp block, preallocate its channel state, start at 1x oversampling, and leave convolution, phase-vocoder, and 64-grain processors out of the firmware build.",
+      "license": "MIT",
+      "note": "Re-entry: updated - The MIT, header-only C++20 library exposes setup-thread-allocated tape, Koren triode/tone-stack, and Jiles-Atherton transformer models and ships an exceptions-free embedded profile.",
+      "rotation_status": "Re-entry: updated",
+      "summary": "Header-only C++20 audio DSP for real-time and offline processing. Filters, effects, analog circuit models, automatic dynamics, stereo tools, analysis and EBU R128 metering. Dependency-free DSP core with optional VST3, CLAP and Audio Unit adapters.",
+      "evidence": {
+        "source_file_count": 338,
+        "dsp_file_count": 88,
+        "host_file_count": 93,
+        "heavy_file_count": 4,
+        "sample_dsp_paths": [
+          "Effects/TapeMachine.h",
+          "Effects/TubePreamp.h",
+          "Effects/TransformerModel.h",
+          "Core/AudioBuffer.h"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "full_name": "Ion3rik/JonssonicDSP",
+      "html_url": "https://github.com/Ion3rik/JonssonicDSP",
+      "stars": 11,
+      "forks": 0,
+      "last_push": "2026-12-10",
+      "topic": "DSP library",
+      "score": 172,
+      "portability_class": "Refactor",
+      "portability_reason": "Processing is scalar and host-independent, but channels, delay lines, oversamplers, matrices and some pointer helpers use dynamic vectors that must become bounded firmware storage.",
+      "value_reason": "JonssonicDSP's MIT header set exposes scalar TPT/SVF filters, waveshaping, oversampling, modulated delays and a configurable feedback-delay-network reverb with readable per-sample APIs.",
+      "port_idea": "Freeze one mono or stereo SVF-plus-FDN configuration, replace prepare-time std::vector storage and pointer-vector helpers with fixed arrays, and omit the FFT utility layer.",
+      "license": "MIT",
+      "note": "Re-entry: updated - JonssonicDSP's MIT header set exposes scalar TPT/SVF filters, waveshaping, oversampling, modulated delays and a configurable feedback-delay-network reverb with readable per-sample APIs.",
+      "rotation_status": "Re-entry: updated",
+      "summary": "A Modular Realtime C++ Audio DSP Library.",
+      "evidence": {
+        "source_file_count": 111,
+        "dsp_file_count": 76,
+        "host_file_count": 4,
+        "heavy_file_count": 0,
+        "sample_dsp_paths": [
+          "include/jonssonic/models/reverb/feedback_delay_network.h",
+          "include/jonssonic/core/oversampling/oversampler.h",
+          "include/jonssonic/core/nonlinear/wave_shaper.h",
+          "include/jonssonic/core/filters/state_variable_filter.h"
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "full_name": "tpt-solutions/tpt-dsp",
+      "html_url": "https://github.com/tpt-solutions/tpt-dsp",
+      "stars": 1,
+      "forks": 0,
+      "last_push": "2026-12-08",
+      "topic": "DSP library",
+      "score": 152,
+      "portability_class": "Refactor",
+      "portability_reason": "tpt-dsp-core genuinely builds no_std with a stable scalar fallback, but the synth/effect crate still relies on std, Vec and Box, so only core primitives are direct and musical blocks need fixed-storage rewrites.",
+      "value_reason": "The dual-licensed Rust core provides no_std scalar filters, FFT/DCT/Hilbert, ring buffers and caller-buffer processing, while the adjacent audio crate supplies concrete FM, wavetable, subtractive, waveshaper, delay and EQ references.",
+      "port_idea": "Start with tpt-dsp-core --no-default-features and its scalar backend on thumbv7em; port one oscillator or waveshaper from tpt-dsp-audio to fixed arrays instead of bringing over its Vec/Box graph and convolution reverb.",
+      "license": "MIT OR Apache-2.0",
+      "note": "Re-entry: updated - The dual-licensed Rust core provides no_std scalar filters, FFT/DCT/Hilbert, ring buffers and caller-buffer processing, while the adjacent audio crate supplies concrete FM, wavetable, subtractive, waveshaper, delay and EQ references.",
+      "rotation_status": "Re-entry: updated",
+      "summary": "Pure-Rust, real-time-safe DSP framework \u2014 zero-allocation audio/RF/control processing for desktop, WebAssembly, and no_std embedded targets. Dual-licensed MIT/Apache-2.0.",
+      "evidence": {
+        "source_file_count": 124,
+        "dsp_file_count": 123,
+        "host_file_count": 28,
+        "heavy_file_count": 2,
+        "sample_dsp_paths": [
+          "tpt-dsp-core/src/filters.rs",
+          "tpt-dsp-core/src/ring.rs",
+          "tpt-dsp-core/src/simd_scalar.rs",
+          "tpt-dsp-audio/src/oscillator.rs",
+          "tpt-dsp-audio/src/waveshaper.rs"
+        ]
+      }
+    }
+  ]
+}
