@@ -148,19 +148,50 @@ codex_weekly:
     feedback: no explicit answers; existing runner proposals remain unimplemented
 
 daisy_teensy_watch:
-  latest_digest_date: 2026-12-09
-  source_review_completed: 2026-12-09
-  last_successful_scan: 2026-12-09
-  overlap_start: 2026-12-08
-  anti_repeat_cutoff: 2026-11-09
-  last_main_sha: de9274c32a5075f6333273dee7737838d2bb2db1
+  latest_digest_date: 2026-12-13
+  source_review_completed: 2026-12-13
+  last_successful_scan: 2026-12-13
+  overlap_start: 2026-12-09
+  anti_repeat_cutoff: 2026-11-13
+  last_main_sha: dfd860972f8c626163ec61cf1ad1c982439dcb98
   explicit_questionnaire_answers: {}
   selected_this_run:
-    - project: jimbattin/bad_tape
+    - project: perspective-amplification/DaisyFX
       lane: STRONG_PASS
-      reason: v3_0_0_material_repeat_adds_crc_backed_qspi_presets_sysex_librarian_and_clocked_glitch_dsp
-      repeat_block_until: 2027-01-08
+      reason: v0_7_0_material_repeat_adds_json_chains_runtime_configuration_crc_qspi_storage_and_protocol_v5
+      repeat_block_until: 2027-01-12
+    - project: Peteranthony1st/PZD-Daisy-Pod-Groovebox
+      lane: STRONG_PASS
+      reason: v4_2_0_material_repeat_adds_full_web_editor_and_composite_usb_audio_midi_storage_transport
+      repeat_block_until: 2027-01-12
+    - project: SandroGrassia/Lilla_Audio_Sampler
+      lane: PASS
+      reason: v7_8_0_material_repeat_adds_64_and_128_sample_audio_block_builds_and_hex_assets
+      repeat_block_until: 2027-01-12
+    - project: MarkWestbroek/MusicBrain
+      lane: STRONG_PASS
+      reason: fw_0_5_122_material_firmware_delta_corrects_and_measures_shared_korg35_feedback_nonlinearity
+      repeat_block_until: 2027-01-12
+    - project: Soundpauli/toern
+      lane: STRONG_PASS
+      reason: firmware_3_05_adds_gpt2_hardware_timed_midi_clock_and_priority_uart_queues
+      repeat_block_until: 2027-01-12
   recheck_queue:
+    - project: perspective-amplification/DaisyFX
+      status: published_material_repeat
+      blocker: wait until 2027-01-12 unless a new release independent callback timing or memory measurement Field build hardware revision or major DSP storage protocol or configuration delta appears
+    - project: Peteranthony1st/PZD-Daisy-Pod-Groovebox
+      status: published_material_repeat
+      blocker: wait until 2027-01-12 unless a new release independent USB jitter or late-block measurement Field build hardware revision or major DSP storage editor or transport delta appears
+    - project: SandroGrassia/Lilla_Audio_Sampler
+      status: published_material_repeat
+      blocker: wait until 2027-01-12 unless a new release measured CPU underrun SD throughput or latency result new hardware target independent listening or Field build appears
+    - project: MarkWestbroek/MusicBrain
+      status: published_material_firmware_delta
+      blocker: wait until 2027-01-12 unless a new release independent hardware or spectral measurement new target or major DSP firmware editor or audio architecture delta appears
+    - project: Soundpauli/toern
+      status: published_material_update
+      blocker: wait until 2027-01-12 unless a new release analyzer jitter measurement new hardware target or major MIDI clock DSP storage or control architecture delta appears
     - project: Maxhodges/noise-engineering-firmware-index
       status: provisional_lead
       blocker: user-requested review; traverse the Versio and Alia firmware index and check each third-party source, license, build or flash artifact, DSP architecture, Daisy portability and cross-stream anti-repeat evidence; separate binary-only/commercial entries and do not count the index as published
@@ -179,9 +210,6 @@ daisy_teensy_watch:
     - project: Ladraple/EDES301-EMG-Effect-Pedal
       status: hold
       blocker: Hackster project published 2026-12-08 documents a Daisy Pod plus PocketBeagle wearable controller but its claimed GitHub source link was not retrievable and no repository license or source/build tree could be verified
-    - project: perspective-amplification/DaisyFX
-      status: published_selected
-      blocker: wait until 2027-01-05 unless a verified amp-hardware or fresh-Windows update result, Daisy Field target, new release, independent measurement, hardware revision, or major DSP/update/recovery architecture delta appears
     - project: tone-3000/t3k-diy-pedal
       status: published_selected
       blocker: wait until 2026-12-25 unless a Daisy Field target new release independent analyzer measurement hardware revision or major neural DSP convolution provisioning or audio-I/O architecture delta appears
@@ -194,9 +222,6 @@ daisy_teensy_watch:
     - project: sfaber02/CHOMPI-MULTI-FIRMWARE
       status: published
       blocker: wait until 2026-12-20 unless a tagged 1.8.2-or-newer release asset hardware-independent transport port independent validation or major boot storage or USB architecture delta appears
-    - project: SandroGrassia/Lilla_Audio_Sampler
-      status: published_material_repeat
-      blocker: wait until 2027-01-02 unless a new release DSP or storage feature new hardware target independently measured real-time result hardware listening or power-cycle validation or Daisy Field build appears
     - project: joebmz98/Weasel-West-Coast-Synthesiser
       status: hold_material_lead
       blocker: require assembled validation or a release for the 6N138 MIDI input revision before repeating the May publication
@@ -296,9 +321,6 @@ daisy_teensy_watch:
     - project: ejtb76/amenity
       status: published_reference
       blocker: wait until 2026-12-02 unless a new hardware target release-level DSP architecture independent hardware measurement or material resolution of the bundled-sample rights boundary appears
-    - project: Peteranthony1st/PZD-Daisy-Pod-Groovebox
-      status: published_material_repeat
-      blocker: wait until 2026-12-30 unless a new release hardware target Field build independent hardware timing jitter or late-block measurement or another major DSP audio-graph storage or control architecture delta appears after v4.0.8
     - project: nzimas/bigorna
       status: published_material_repeat
       blocker: wait until 2026-12-01 unless a tagged release new DSP engine hardware timing measurement or another major sequencer/storage/audio-state architecture delta appears
