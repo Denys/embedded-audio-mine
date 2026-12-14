@@ -430,33 +430,47 @@ daisy_teensy_watch:
 
 weekly_analog:
   active_focus: open_source_analog_and_mixed_signal_audio_hardware
-  latest_digest_date: 2026-11-30
-  source_review_completed: 2026-11-30
-  last_successful_scan: 2026-11-30
+  latest_digest_date: 2026-12-14
+  source_review_completed: 2026-12-14
+  last_successful_scan: 2026-12-14
   explicit_questionnaire_answers: {}
   selected_this_run:
-    - project: dilshan/6ch-af-preamplifier
+    - project: cpldcpu/TouchSynth
+      lane: STRONG_PASS
+      current_revision_evidence: measured_build
+      repeat_block_until: 2027-01-13
+    - project: xdylanm/vca-module
+      lane: PASS
+      current_revision_evidence: measured_build
+      repeat_block_until: 2027-01-13
+    - project: loudest_warning_modules/func
       lane: PASS
       current_revision_evidence: functional_build
-      repeat_block_until: 2026-12-30
-    - project: mohoyt/output_mixer
-      lane: PASS
-      current_revision_evidence: functional_build
-      repeat_block_until: 2026-12-30
-    - project: JordanAceto/Dual_2164_VCA
-      lane: PASS
-      current_revision_evidence: functional_build
-      repeat_block_until: 2026-12-30
-    - project: JordanAceto/SSM2164-SVF
-      lane: PASS
-      current_revision_evidence: functional_build
-      repeat_block_until: 2026-12-30
+      repeat_block_until: 2027-01-13
   preserve_scope:
     - eurorack_allowed
     - standalone_allowed
     - reusable_subassemblies_allowed
     - manufacturer_reference_designs_allowed_as_foundation_updates
   recheck_queue:
+    - project: cpldcpu/TouchSynth
+      status: published_selected
+      blocker: wait until 2027-01-13 unless calibration persistence another board MIDI or touch-scan validation a hardware revision independent replication or substantial noise thermal or PWM-coupling measurements appear
+    - project: xdylanm/vca-module
+      status: published_selected
+      blocker: wait until 2027-01-13 unless a Gerber release hardware revision independent build or measured noise THD feedthrough bandwidth headroom channel-matching temperature or protection result appears
+    - project: loudest_warning_modules/func
+      status: published_selected
+      blocker: wait until 2027-01-13 unless a hardware revision independent build modern EDA release or measured transfer carrier-rejection feedthrough noise THD bandwidth or thermal-null result appears
+    - project: kgiorgi/synthy
+      status: hold
+      blocker: require unambiguous current-revision populated-board evidence and basic measured clock pitch output current noise and thermal behavior before promotion
+    - project: zetapersei/modular-sound-synthesizer
+      status: hold
+      blocker: require a verified build or at least fabricated current revision plus power rail calibration and module-level validation
+    - project: Circle-Circuits/motherboard
+      status: hold
+      blocker: measure gain response noise current draw clipping/bypass behavior and demonstrate adaptation value beyond a configurable Big Muff platform
     - project: dilshan/6ch-af-preamplifier
       status: published_selected
       blocker: wait until 2026-12-30 unless a current hardware revision PT2258 lifecycle resolution independent build or measured response noise THD crosstalk headroom or switching-transient result appears
@@ -572,6 +586,11 @@ feedback:
   last_answers: {}
   pending_rule_changes: []
   next_run_search_debt:
+    - "weekly analog: recheck TouchSynth only after flash calibration persistence another board MIDI or scan validation a hardware revision independent replication or substantial new noise thermal or PWM-coupling measurements"
+    - "weekly analog: seek an independent LM13700 VCA replication with gain feedthrough noise THD bandwidth headroom channel matching and multi-temperature data"
+    - "weekly analog: find a current licensed analog multiplier ring-modulator or panner with editable EDA fabrication files and measured carrier rejection feedthrough noise and distortion"
+    - "weekly analog: continue current compressors and SSI2100 plus SSI2162 BBD or compandor systems; require build proof and analyzer-grade transfer noise clock-leakage and overload recovery evidence"
+    - "weekly analog: prioritize self-hosted university and alternative-forge digitally calibrated VCO or VCF hardware with persistent DAC trims multi-unit temperature data and fabrication releases"
     - "daily: verify recheck queue against current primary artifacts and both publication streams"
     - "daily: expand Codeberg/GitLab/SourceHut/Hackaday/forum lanes before ranking"
     - "weekly analog: continue hidden-gems registry revalidation under weekly_deep and distinguish simulated bench-electrical acoustic listening-only and absent measurements"
