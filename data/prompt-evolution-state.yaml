@@ -148,41 +148,33 @@ codex_weekly:
     feedback: no explicit answers; existing runner proposals remain unimplemented
 
 daisy_teensy_watch:
-  latest_digest_date: 2026-12-13
-  source_review_completed: 2026-12-13
-  last_successful_scan: 2026-12-13
-  overlap_start: 2026-12-09
-  anti_repeat_cutoff: 2026-11-13
-  last_main_sha: dfd860972f8c626163ec61cf1ad1c982439dcb98
+  latest_digest_date: 2026-12-14
+  source_review_completed: 2026-12-14
+  last_successful_scan: 2026-12-14
+  overlap_start: 2026-12-12
+  anti_repeat_cutoff: 2026-11-14
+  last_main_sha: 82fef44ddbc2349cdbc3f3ef12c7eb5d23157eba
   explicit_questionnaire_answers: {}
   selected_this_run:
-    - project: perspective-amplification/DaisyFX
-      lane: STRONG_PASS
-      reason: v0_7_0_material_repeat_adds_json_chains_runtime_configuration_crc_qspi_storage_and_protocol_v5
-      repeat_block_until: 2027-01-12
     - project: Peteranthony1st/PZD-Daisy-Pod-Groovebox
       lane: STRONG_PASS
-      reason: v4_2_0_material_repeat_adds_full_web_editor_and_composite_usb_audio_midi_storage_transport
-      repeat_block_until: 2027-01-12
-    - project: SandroGrassia/Lilla_Audio_Sampler
-      lane: PASS
-      reason: v7_8_0_material_repeat_adds_64_and_128_sample_audio_block_builds_and_hex_assets
-      repeat_block_until: 2027-01-12
-    - project: MarkWestbroek/MusicBrain
+      reason: v4_3_1_material_repeat_adds_standard_midi_parser_snapshot_fx_state_editor_keyboard_and_host_audit_fuzz
+      repeat_block_until: 2027-01-13
+    - project: perspective-amplification/DaisyFX
       lane: STRONG_PASS
-      reason: fw_0_5_122_material_firmware_delta_corrects_and_measures_shared_korg35_feedback_nonlinearity
-      repeat_block_until: 2027-01-12
-    - project: Soundpauli/toern
+      reason: v0_8_0_v0_9_0_material_repeat_adds_optimistic_sound_configuration_write_integrity_and_hardware_checked_protocols
+      repeat_block_until: 2027-01-13
+    - project: Ladraple0paopao/EDES301
       lane: STRONG_PASS
-      reason: firmware_3_05_adds_gpt2_hardware_timed_midi_clock_and_priority_uart_queues
-      repeat_block_until: 2027-01-12
+      reason: prior_hold_promoted_after_source_build_license_tests_and_physical_hardware_evidence_verified
+      repeat_block_until: 2027-01-13
   recheck_queue:
     - project: perspective-amplification/DaisyFX
       status: published_material_repeat
-      blocker: wait until 2027-01-12 unless a new release independent callback timing or memory measurement Field build hardware revision or major DSP storage protocol or configuration delta appears
+      blocker: wait until 2027-01-13 unless a release after v0.9.0 adds independent callback or memory measurements amp hardware validation Field build hardware revision or another major DSP storage protocol or configuration delta
     - project: Peteranthony1st/PZD-Daisy-Pod-Groovebox
       status: published_material_repeat
-      blocker: wait until 2027-01-12 unless a new release independent USB jitter or late-block measurement Field build hardware revision or major DSP storage editor or transport delta appears
+      blocker: wait until 2027-01-13 unless a release after v4.3.1 adds independent MIDI or USB timing measurements Field build hardware revision or another major DSP storage editor test or transport delta
     - project: SandroGrassia/Lilla_Audio_Sampler
       status: published_material_repeat
       blocker: wait until 2027-01-12 unless a new release measured CPU underrun SD throughput or latency result new hardware target independent listening or Field build appears
@@ -207,9 +199,9 @@ daisy_teensy_watch:
     - project: jimbattin/bad_tape
       status: published_material_repeat
       blocker: wait until 2027-01-08 unless a new release hardware target independent audio or callback measurement Daisy Field build or another major preset storage transport DSP editor or board abstraction delta appears
-    - project: Ladraple/EDES301-EMG-Effect-Pedal
-      status: hold
-      blocker: Hackster project published 2026-12-08 documents a Daisy Pod plus PocketBeagle wearable controller but its claimed GitHub source link was not retrievable and no repository license or source/build tree could be verified
+    - project: Ladraple0paopao/EDES301
+      status: published
+      blocker: wait until 2027-01-13 unless a release binary isolated or wireless body-interface revision quantitative audio or latency measurement Daisy Field build or major sensor DSP transport or effects architecture delta appears
     - project: tone-3000/t3k-diy-pedal
       status: published_selected
       blocker: wait until 2026-12-25 unless a Daisy Field target new release independent analyzer measurement hardware revision or major neural DSP convolution provisioning or audio-I/O architecture delta appears
@@ -361,19 +353,19 @@ daisy_teensy_watch:
       status: hold
       blocker: require an explicit repository license before publication; then recheck on a tagged release new hardware revision or material measured DSP architecture delta
   next_run_rule_change:
-    date: 2026-12-09
+    date: 2026-12-14
     stream: daisy_teensy_watch
     status: proposed_for_validation
-    change: treat a preset system as a material repeat only when persistence integrity transport or librarian path recall semantics and release assets materially extend the firmware rather than merely adding saved values
-    failure_mode_fixed: a new presets label can otherwise inflate a repeat without demonstrating reusable storage and control architecture
-    expected_improvement: reward versioned CRC-backed state transport-safe import or export and tested hardware recall paths
-    regression_risk: small but useful preset implementations may be held when they intentionally avoid complex storage or host tooling
-    test_case: bad_tape v3.0.0 adds dual-copy CRC QSPI slots exact-float SysEx frames Program Change footswitch recall glide editor librarian and release assets
-    acceptance_criteria: exact schema integrity recovery or compatibility behavior control and transport path tests release artifacts hardware evidence and explicit target gaps
-    keep_or_remove_decision: validate against the next preset-bearing firmware release
+    change: allow a prior HOLD to be promoted without a new artifact event only when the canonical source build path licence and hardware evidence become directly verifiable and the original event date is stated explicitly
+    failure_mode_fixed: transient source retrieval failures can permanently hide a strong project or falsely make the verification date look like a new firmware date
+    expected_improvement: recover source-complete late discoveries while preserving exact event chronology and anti-repeat integrity
+    regression_risk: stale projects may re-enter unless the cutoff and prior HOLD record remain explicit
+    test_case: EDES301 Hackster event dated 2026-12-08 and final source commit 3b143e4 dated 2026-12-09 promoted on 2026-12-14 only after BSD licence Make build tests and physical hardware evidence were verified
+    acceptance_criteria: primary event date canonical repository source build licence hardware evidence explicit late-promotion label and current anti-repeat check
+    keep_or_remove_decision: validate on the next HOLD whose missing primary evidence later becomes retrievable
   next_run_search_debt:
     - recheck jimbattin/bad_tape only after 2027-01-08 unless its explicit material-delta blocker resolves
-    - resolve the EDES301 EMG project's canonical source and license before reconsideration; retain its battery-only or isolation safety caveat
+    - recheck Ladraple0paopao/EDES301 only after 2027-01-13 unless a release binary isolated or wireless body-interface revision quantitative audio or latency result Field build or major sensor DSP transport or effects delta appears; retain the battery-only or USB-isolation safety caveat
     - treat D-TRK v2.2.2 as a UI patch below repeat threshold; recheck only on a new Teensy DSP storage hardware or measured real-time delta
     - revalidate Reverbose Daisy device indexes only as lead sources and resolve all relative dates to primary artifacts
     - recheck hpwxf/Alambic only after 2027-01-07 unless its explicit material-delta blocker resolves
