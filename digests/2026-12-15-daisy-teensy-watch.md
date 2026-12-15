@@ -83,4 +83,4 @@ Electro-Smith Daisy Projects/Examples; PJRC Audio Projects; GitHub release/commi
 - **OpenRig v1.5.11 / FW v1.3.68 (14 dicembre):** [release](https://github.com/askitcommv-bit/openrig-tonex-one/releases/tag/v1.5.11) con delay ducking wet-only, feedback 96% protetto, dual-delay più leggero e freeze granulare misurato.
 - **Riuso più utile:** per Multi-Delay, combinare tail policy di DaisyFX con ducking/CPU tiering di OpenRig; adattamento da verificare su Daisy Field.
 - **Limiti:** nessun build Field; misure degli autori, amp DaisyFX non provato e OpenRig su hardware TONEX/i.MX RT1061.
-- **Persistenza:** patch preparato su branch `daisy-teensy-watch-2026-12-15`; PR, merge e verifica main devono ancora essere completati.
+- **Persistenza:** PR principale [#74](https://github.com/Denys/embedded-audio-mine/pull/74) fuso; digest e tracker canonici verificati su `main` al commit `72fe704`.
