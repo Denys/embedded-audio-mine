@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: 2026-12-09
+last_updated: 2026-12-15
 
 shared:
   anti_repeat_window_days: 30
@@ -148,30 +148,29 @@ codex_weekly:
     feedback: no explicit answers; existing runner proposals remain unimplemented
 
 daisy_teensy_watch:
-  latest_digest_date: 2026-12-14
-  source_review_completed: 2026-12-14
-  last_successful_scan: 2026-12-14
-  overlap_start: 2026-12-12
-  anti_repeat_cutoff: 2026-11-14
-  last_main_sha: 82fef44ddbc2349cdbc3f3ef12c7eb5d23157eba
+  latest_digest_date: 2026-12-15
+  source_review_completed: 2026-12-15
+  last_successful_scan: 2026-12-15
+  overlap_start: 2026-12-13
+  anti_repeat_cutoff: 2026-11-15
+  last_main_sha: a3948ac07b05fcc4537bfec88aa160c611306d10
   explicit_questionnaire_answers: {}
   selected_this_run:
-    - project: Peteranthony1st/PZD-Daisy-Pod-Groovebox
-      lane: STRONG_PASS
-      reason: v4_3_1_material_repeat_adds_standard_midi_parser_snapshot_fx_state_editor_keyboard_and_host_audit_fuzz
-      repeat_block_until: 2027-01-13
     - project: perspective-amplification/DaisyFX
       lane: STRONG_PASS
-      reason: v0_8_0_v0_9_0_material_repeat_adds_optimistic_sound_configuration_write_integrity_and_hardware_checked_protocols
-      repeat_block_until: 2027-01-13
-    - project: Ladraple0paopao/EDES301
+      reason: v1_1_0_material_repeat_adds_retained_audio_clear_tail_policy_protocol18_cpu_admission_keep_levels_and_stereo_measurements
+      repeat_block_until: 2027-01-14
+    - project: askitcommv-bit/openrig-tonex-one
       lane: STRONG_PASS
-      reason: prior_hold_promoted_after_source_build_license_tests_and_physical_hardware_evidence_verified
-      repeat_block_until: 2027-01-13
+      reason: adjacent_cortex_m7_release_adds_wet_only_ducking_protected_feedback_dual_delay_granular_freeze_dynamic_eq_build_tests_and_recovery
+      repeat_block_until: 2027-01-14
   recheck_queue:
     - project: perspective-amplification/DaisyFX
       status: published_material_repeat
-      blocker: wait until 2027-01-13 unless a release after v0.9.0 adds independent callback or memory measurements amp hardware validation Field build hardware revision or another major DSP storage protocol or configuration delta
+      blocker: wait until 2027-01-14 unless a release after v1.1.0 adds independent callback or memory measurements amp hardware validation Field build hardware revision or another major DSP storage protocol configuration or retained-audio delta
+    - project: askitcommv-bit/openrig-tonex-one
+      status: published_selected_adjacent_reference
+      blocker: wait until 2027-01-14 unless a release after v1.5.11 or firmware after v1.3.68 adds independent measurement new hardware target direct Daisy or Teensy port or another major delay freeze DSP recovery or real-time architecture delta
     - project: Peteranthony1st/PZD-Daisy-Pod-Groovebox
       status: published_material_repeat
       blocker: wait until 2027-01-13 unless a release after v4.3.1 adds independent MIDI or USB timing measurements Field build hardware revision or another major DSP storage editor test or transport delta
@@ -376,7 +375,10 @@ daisy_teensy_watch:
     - recheck 8-track-looper bad_tape and Rodeo only after 2027-01-06 unless their explicit material-delta blockers resolve
     - for Daisy Field timing separate callback duration from DMA or SAI underruns long-run soak I/O polarity and audible transient validation
     - keep RedPedals DaisyVizz DaisyMultichannel and Pollen on HOLD until licensing or redistribution boundaries and target evidence resolve
-    - recheck DaisyFX and Rodeo only after 2027-01-05 unless their explicit material-delta blockers resolve
+    - recheck DaisyFX only after 2027-01-14 unless the v1.1.0 material-delta blocker resolves; preserve stereo-author-measurement versus independent-measurement distinction
+    - recheck OpenRig only after 2027-01-14 unless a new firmware release independent target measurement direct Daisy or Teensy port or major delay freeze DSP recovery or real-time delta appears
+    - keep open-stomp effect SDK on HOLD until a tagged release or physical pedal validation lands; do not backfill the 2026-12-12 merge as a new event
+    - recheck Rodeo only after its existing material-delta blocker resolves
     - preserve distinct Daisy forum, PJRC forum, GitHub and alternative-host discovery lanes; require primary artifact dates
     - promote DaisyVizz only after explicit licensing and target validation; do not infer reuse rights from new source
     - revisit Daisy Seed3 QSPI and SDRAM findings only after licensing and independent or upstream confirmation
