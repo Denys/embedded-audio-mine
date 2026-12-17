@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-09T11:41:25.308674+00:00",
-  "source_digest_count": 36,
+  "generated_at_utc": "2026-12-17T09:01:34.147056+00:00",
+  "source_digest_count": 37,
   "repos": {
     "a3-audio/a3-system": {
       "feature_count": 1,
@@ -789,8 +789,8 @@
       }
     },
     "grame-cncm/faust": {
-      "feature_count": 18,
-      "last_featured": "2026-12-09",
+      "feature_count": 19,
+      "last_featured": "2026-12-17",
       "appearance_dates": [
         "2026-05-12",
         "2026-06-17",
@@ -809,7 +809,8 @@
         "2026-11-04",
         "2026-11-25",
         "2026-12-01",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-17"
       ],
       "ranks": {
         "2026-05-12": 3,
@@ -829,7 +830,8 @@
         "2026-11-04": 1,
         "2026-11-25": 1,
         "2026-12-01": 1,
-        "2026-12-09": 1
+        "2026-12-09": 1,
+        "2026-12-17": 1
       }
     },
     "amsynth/amsynth": {
@@ -1131,21 +1133,23 @@
       }
     },
     "shakfu/cyfaust": {
-      "feature_count": 5,
-      "last_featured": "2026-10-28",
+      "feature_count": 6,
+      "last_featured": "2026-12-17",
       "appearance_dates": [
         "2026-06-09",
         "2026-07-28",
         "2026-09-08",
         "2026-09-15",
-        "2026-10-28"
+        "2026-10-28",
+        "2026-12-17"
       ],
       "ranks": {
         "2026-06-09": 7,
         "2026-07-28": 9,
         "2026-09-08": 6,
         "2026-09-15": 9,
-        "2026-10-28": 8
+        "2026-10-28": 8,
+        "2026-12-17": 10
       }
     },
     "shawlty/Daisy-Eurorack-Audio-Module": {
@@ -2015,13 +2019,15 @@
       }
     },
     "odoare/Camshaft": {
-      "feature_count": 1,
-      "last_featured": "2026-11-04",
+      "feature_count": 2,
+      "last_featured": "2026-12-17",
       "appearance_dates": [
-        "2026-11-04"
+        "2026-11-04",
+        "2026-12-17"
       ],
       "ranks": {
-        "2026-11-04": 6
+        "2026-11-04": 6,
+        "2026-12-17": 7
       }
     },
     "mearxl/Korg-MS20-Synth": {
@@ -2142,6 +2148,76 @@
       ],
       "ranks": {
         "2026-12-09": 10
+      }
+    },
+    "leonardoMirabal/frodhes": {
+      "feature_count": 1,
+      "last_featured": "2026-12-17",
+      "appearance_dates": [
+        "2026-12-17"
+      ],
+      "ranks": {
+        "2026-12-17": 2
+      }
+    },
+    "Michi71/Kong_M100": {
+      "feature_count": 1,
+      "last_featured": "2026-12-17",
+      "appearance_dates": [
+        "2026-12-17"
+      ],
+      "ranks": {
+        "2026-12-17": 3
+      }
+    },
+    "Michi71/Donald_SH1010": {
+      "feature_count": 1,
+      "last_featured": "2026-12-17",
+      "appearance_dates": [
+        "2026-12-17"
+      ],
+      "ranks": {
+        "2026-12-17": 4
+      }
+    },
+    "60cycle/plectrify": {
+      "feature_count": 1,
+      "last_featured": "2026-12-17",
+      "appearance_dates": [
+        "2026-12-17"
+      ],
+      "ranks": {
+        "2026-12-17": 5
+      }
+    },
+    "Michi71/Donald_D500": {
+      "feature_count": 1,
+      "last_featured": "2026-12-17",
+      "appearance_dates": [
+        "2026-12-17"
+      ],
+      "ranks": {
+        "2026-12-17": 6
+      }
+    },
+    "kv244/NeonSynth": {
+      "feature_count": 1,
+      "last_featured": "2026-12-17",
+      "appearance_dates": [
+        "2026-12-17"
+      ],
+      "ranks": {
+        "2026-12-17": 8
+      }
+    },
+    "mtunix/myzel-audio": {
+      "feature_count": 1,
+      "last_featured": "2026-12-17",
+      "appearance_dates": [
+        "2026-12-17"
+      ],
+      "ranks": {
+        "2026-12-17": 9
       }
     }
   }

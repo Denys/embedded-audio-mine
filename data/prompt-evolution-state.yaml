@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 
 shared:
   anti_repeat_window_days: 30
@@ -61,8 +61,8 @@ daily:
   note: all candidates are research state only; none are publication evidence until canonical trackers/digests say so
 
 codex_weekly:
-  latest_digest_date: 2026-12-09
-  source_review_completed: 2026-12-09
+  latest_digest_date: 2026-12-17
+  source_review_completed: 2026-12-17
   explicit_questionnaire_answers: {}
   next_run_rule_change:
     date: 2026-10-20
@@ -146,6 +146,13 @@ codex_weekly:
     fit_review: musical notes false negative corrected only after actual source review; persistent runner unchanged
     build_and_hardware: not_run
     feedback: no explicit answers; existing runner proposals remain unimplemented
+  last_run_review_2026_12_17:
+    queries_required: 21
+    queries_supplementary_ssi: 6
+    discoveries_nonfork: 275
+    ranked: 10
+    evidence: pinned source and rotation checks
+    build_and_hardware: not_run
 
 daisy_teensy_watch:
   latest_digest_date: 2026-12-15

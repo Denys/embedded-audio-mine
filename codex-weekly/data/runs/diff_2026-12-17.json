@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-17",
+  "added": [
+    "60cycle/plectrify",
+    "Michi71/Donald_D500",
+    "Michi71/Donald_SH1010",
+    "Michi71/Kong_M100",
+    "kv244/NeonSynth",
+    "leonardoMirabal/frodhes",
+    "mtunix/myzel-audio",
+    "odoare/Camshaft",
+    "shakfu/cyfaust"
+  ],
+  "removed": [
+    "JordanAceto/micro-pico",
+    "RonaldRC25/real-time-audio-processing",
+    "benjamindehli/overtonium",
+    "cookhenri-art/ofad-golem-groovebox",
+    "fortunto2/superduper-dsp",
+    "innermost47/grm-guitar-vst",
+    "juzzlin/Noteahead",
+    "mishan/thinksynth",
+    "pierreportal/rust-dsp"
+  ],
+  "changed": [
+    "grame-cncm/faust"
+  ]
+}

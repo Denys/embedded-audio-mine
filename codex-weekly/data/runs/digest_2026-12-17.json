@@ -1,0 +1,741 @@
+{
+  "date": "2026-12-17",
+  "previous_digest_date": "2026-12-09",
+  "queries_successful": 21,
+  "evaluated_unique_nonfork_repos": 156,
+  "selected": [
+    {
+      "rank": 1,
+      "full_name": "grame-cncm/faust",
+      "html_url": "https://github.com/grame-cncm/faust",
+      "stars": 3249,
+      "forks": 447,
+      "pushed_at": "2026-12-17",
+      "topic": "Computer-first DSP",
+      "description": "Functional programming language for signal processing and sound synthesis",
+      "matched_ic_query": false,
+      "score": 7889,
+      "status_tag": "RE-ENTRY: updated",
+      "content_value": "strong",
+      "content_summary": "Daisy and Teensy architecture adapters accompany a change that shares long-block slicing between timestamped and ordinary adapter compute methods.",
+      "representative_files": [
+        "architecture/daisy/ex_faust.cpp",
+        "architecture/faust/audio/teensy-dsp.h",
+        "architecture/faust/dsp/dsp-adapter.h",
+        "tests/architecture-tests/adapter-long-block.cpp"
+      ],
+      "portability_value": "high",
+      "portability_summary": "Use the existing board adapter and check block size and sample format on the target.",
+      "reuse_idea": "Use the long-block regression as a model for verifying a DSP wrapper that splits large buffers.",
+      "license_note": "Check the terms attached to the specific source files and dependencies before redistribution.",
+      "source_revision": "bbf112ac0969f133802934785e5a712d369ef887",
+      "content_evidence": [
+        {
+          "path": "architecture/daisy/ex_faust.cpp",
+          "local": "source-grame-cncm--faust--0.txt",
+          "url": "https://github.com/grame-cncm/faust/blob/bbf112ac0969f133802934785e5a712d369ef887/architecture/daisy/ex_faust.cpp"
+        },
+        {
+          "path": "architecture/faust/audio/teensy-dsp.h",
+          "local": "source-grame-cncm--faust--1.txt",
+          "url": "https://github.com/grame-cncm/faust/blob/bbf112ac0969f133802934785e5a712d369ef887/architecture/faust/audio/teensy-dsp.h"
+        },
+        {
+          "path": "architecture/faust/dsp/dsp-adapter.h",
+          "local": "source-grame-cncm--faust--2.txt",
+          "url": "https://github.com/grame-cncm/faust/blob/bbf112ac0969f133802934785e5a712d369ef887/architecture/faust/dsp/dsp-adapter.h"
+        },
+        {
+          "path": "tests/architecture-tests/adapter-long-block.cpp",
+          "local": "source-grame-cncm--faust--3.txt",
+          "url": "https://github.com/grame-cncm/faust/blob/bbf112ac0969f133802934785e5a712d369ef887/tests/architecture-tests/adapter-long-block.cpp"
+        }
+      ],
+      "fork": false,
+      "source_file_count": 2349,
+      "hardware_design_file_count": 0,
+      "build_files": [
+        ".github/llvm/smoke/CMakeLists.txt",
+        "Makefile",
+        "architecture/android/app/CMakeLists.txt",
+        "architecture/clap/Makefile",
+        "architecture/cmajor/Makefile",
+        "architecture/daisy/Makefile",
+        "architecture/esp32/CMakeLists.txt",
+        "architecture/esp32/drivers/ac101/CMakeLists.txt",
+        "architecture/esp32/drivers/es8388/CMakeLists.txt",
+        "architecture/esp32/drivers/wm8978/CMakeLists.txt",
+        "architecture/esp32/gramo-bt-midi/CMakeLists.txt",
+        "architecture/esp32/gramo-bt-midi/Makefile"
+      ],
+      "build_file_count": 89,
+      "build_verification": "NOT_RUN",
+      "hardware_verification": "NOT_RUN",
+      "meaningful_repeat_evidence": "The inspected adapter change consolidates slicing for timestamped and ordinary compute, with a long-block test for the shared path.",
+      "repeat_commit_sources": [
+        {
+          "sha": "da48623ab6c96ad0a5acc2f1dc90f27064fa9b0b",
+          "url": "https://github.com/grame-cncm/faust/commit/da48623ab6c96ad0a5acc2f1dc90f27064fa9b0b"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "leonardoMirabal/frodhes",
+      "html_url": "https://github.com/leonardoMirabal/frodhes",
+      "stars": 22,
+      "forks": 6,
+      "pushed_at": "2026-12-16",
+      "topic": "Computer-first effects",
+      "description": "Physically modelled electric piano, vibraphone and marimba for the M-VAVE FM-1, SMK-37 and MKE-P37 keyboards, plus Ableton Move, and a CLAP/VST3/AU plugin for macOS, Windows and Linux. No samples. Effects, arpeggiator, sequencer, scales, presets and a web emulator.",
+      "matched_ic_query": false,
+      "score": 132,
+      "status_tag": "NEW",
+      "content_value": "strong",
+      "content_summary": "The C firmware contains the instrument engine, tape delay and hardware-facing application, plus delay clock and ramp tests.",
+      "representative_files": [
+        "tests/c/filter_scan.c",
+        "tests/py/test_delay_clock_long.py",
+        "tests/py/test_delay_send_ramp.py",
+        "tests/py/test_delay_tape.py",
+        "LICENSE",
+        "firmware/src/engine.c",
+        "firmware/src/dly_tape.c",
+        "firmware/src/frodhes.c"
+      ],
+      "portability_value": "high",
+      "portability_summary": "Extract the C engine and replace the keyboard HAL, storage and audio scheduling for Daisy or Teensy.",
+      "reuse_idea": "Start with a single electric-piano voice and measure headroom before enabling tape delay and polyphony.",
+      "license_note": "GitHub identifies GPL-3.0 at repository level. Check individual files, dependencies and sample assets before redistribution.",
+      "source_revision": "03dd6ff5180d06e237981230f3f8aedd2bc7f363",
+      "content_evidence": [
+        {
+          "path": "tests/c/filter_scan.c",
+          "local": "source-leonardoMirabal--frodhes--0.txt",
+          "url": "https://github.com/leonardoMirabal/frodhes/blob/03dd6ff5180d06e237981230f3f8aedd2bc7f363/tests/c/filter_scan.c"
+        },
+        {
+          "path": "tests/py/test_delay_clock_long.py",
+          "local": "source-leonardoMirabal--frodhes--1.txt",
+          "url": "https://github.com/leonardoMirabal/frodhes/blob/03dd6ff5180d06e237981230f3f8aedd2bc7f363/tests/py/test_delay_clock_long.py"
+        },
+        {
+          "path": "tests/py/test_delay_send_ramp.py",
+          "local": "source-leonardoMirabal--frodhes--2.txt",
+          "url": "https://github.com/leonardoMirabal/frodhes/blob/03dd6ff5180d06e237981230f3f8aedd2bc7f363/tests/py/test_delay_send_ramp.py"
+        },
+        {
+          "path": "tests/py/test_delay_tape.py",
+          "local": "source-leonardoMirabal--frodhes--3.txt",
+          "url": "https://github.com/leonardoMirabal/frodhes/blob/03dd6ff5180d06e237981230f3f8aedd2bc7f363/tests/py/test_delay_tape.py"
+        },
+        {
+          "path": "LICENSE",
+          "local": "source-leonardoMirabal--frodhes--4.txt",
+          "url": "https://github.com/leonardoMirabal/frodhes/blob/03dd6ff5180d06e237981230f3f8aedd2bc7f363/LICENSE"
+        },
+        {
+          "path": "firmware/src/engine.c",
+          "local": "source-leonardoMirabal--frodhes--5.txt",
+          "url": "https://github.com/leonardoMirabal/frodhes/blob/03dd6ff5180d06e237981230f3f8aedd2bc7f363/firmware/src/engine.c"
+        },
+        {
+          "path": "firmware/src/dly_tape.c",
+          "local": "source-leonardoMirabal--frodhes--6.txt",
+          "url": "https://github.com/leonardoMirabal/frodhes/blob/03dd6ff5180d06e237981230f3f8aedd2bc7f363/firmware/src/dly_tape.c"
+        },
+        {
+          "path": "firmware/src/frodhes.c",
+          "local": "source-leonardoMirabal--frodhes--7.txt",
+          "url": "https://github.com/leonardoMirabal/frodhes/blob/03dd6ff5180d06e237981230f3f8aedd2bc7f363/firmware/src/frodhes.c"
+        }
+      ],
+      "fork": false,
+      "source_file_count": 818,
+      "hardware_design_file_count": 0,
+      "build_files": [
+        "Makefile",
+        "move/probe/Makefile",
+        "plugin/CMakeLists.txt",
+        "plugin/ui/Makefile",
+        "requirements.txt"
+      ],
+      "build_file_count": 5,
+      "build_verification": "NOT_RUN",
+      "hardware_verification": "NOT_RUN"
+    },
+    {
+      "rank": 3,
+      "full_name": "Michi71/Kong_M100",
+      "html_url": "https://github.com/Michi71/Kong_M100",
+      "stars": 30,
+      "forks": 1,
+      "pushed_at": "2026-12-16",
+      "topic": "Computer-first synth",
+      "description": "ROM-free sample-and-synthesis workstation synthesizer (VST3/AU/CLAP/Standalone), inspired by the late-80s classics",
+      "matched_ic_query": false,
+      "score": 113,
+      "status_tag": "NEW",
+      "content_value": "strong",
+      "content_summary": "The C++ engine includes a multimode state-variable filter, cascaded 24 dB mode, delay and reverb.",
+      "representative_files": [
+        "engine/include/m100/filter.h",
+        "engine/include/m100/fx/delay.h",
+        "engine/include/m100/fx/reverb.h",
+        "LICENSE"
+      ],
+      "portability_value": "medium",
+      "portability_summary": "Extract the filter from the desktop voice and sample engine. Budget sample and delay storage separately.",
+      "reuse_idea": "Compare one versus two cascaded filter stages at identical cutoff and resonance on Teensy.",
+      "license_note": "GitHub identifies AGPL-3.0 at repository level. Check individual files, dependencies and sample assets before redistribution.",
+      "source_revision": "de7874db21a87002d57599dff69984c1160314ed",
+      "content_evidence": [
+        {
+          "path": "engine/include/m100/filter.h",
+          "local": "source-Michi71--Kong_M100--0.txt",
+          "url": "https://github.com/Michi71/Kong_M100/blob/de7874db21a87002d57599dff69984c1160314ed/engine/include/m100/filter.h"
+        },
+        {
+          "path": "engine/include/m100/fx/delay.h",
+          "local": "source-Michi71--Kong_M100--1.txt",
+          "url": "https://github.com/Michi71/Kong_M100/blob/de7874db21a87002d57599dff69984c1160314ed/engine/include/m100/fx/delay.h"
+        },
+        {
+          "path": "engine/include/m100/fx/reverb.h",
+          "local": "source-Michi71--Kong_M100--2.txt",
+          "url": "https://github.com/Michi71/Kong_M100/blob/de7874db21a87002d57599dff69984c1160314ed/engine/include/m100/fx/reverb.h"
+        },
+        {
+          "path": "LICENSE",
+          "local": "source-Michi71--Kong_M100--3.txt",
+          "url": "https://github.com/Michi71/Kong_M100/blob/de7874db21a87002d57599dff69984c1160314ed/LICENSE"
+        }
+      ],
+      "fork": false,
+      "source_file_count": 68,
+      "hardware_design_file_count": 0,
+      "build_files": [
+        "CMakeLists.txt",
+        "engine/CMakeLists.txt"
+      ],
+      "build_file_count": 2,
+      "build_verification": "NOT_RUN",
+      "hardware_verification": "NOT_RUN"
+    },
+    {
+      "rank": 4,
+      "full_name": "Michi71/Donald_SH1010",
+      "html_url": "https://github.com/Michi71/Donald_SH1010",
+      "stars": 19,
+      "forks": 1,
+      "pushed_at": "2026-12-16",
+      "topic": "Computer-first synth",
+      "description": "Virtual-analogue mono/poly synthesizer plugin in the spirit of an early-80s monosynth, with wave oscillator, modulation matrix, sequencer and effects -- VST3, AU, CLAP, Standalone (JUCE)",
+      "matched_ic_query": false,
+      "score": 111,
+      "status_tag": "NEW",
+      "content_value": "strong",
+      "content_summary": "The engine provides envelope and wavetable code alongside a voice test, outside the plugin UI.",
+      "representative_files": [
+        "engine/include/sh1010/envelope.h",
+        "engine/include/sh1010/wavetable.h",
+        "tests/voice_test.cpp",
+        "LICENSE"
+      ],
+      "portability_value": "medium",
+      "portability_summary": "Start with a single subtractive voice and bound table memory and modulation update costs.",
+      "reuse_idea": "Use the voice test structure for a Daisy oscillator/envelope timing check.",
+      "license_note": "GitHub identifies AGPL-3.0 at repository level. Check individual files, dependencies and sample assets before redistribution.",
+      "source_revision": "b221af80a76abe13d35ec5989d05428466bdcb91",
+      "content_evidence": [
+        {
+          "path": "engine/include/sh1010/envelope.h",
+          "local": "source-Michi71--Donald_SH1010--0.txt",
+          "url": "https://github.com/Michi71/Donald_SH1010/blob/b221af80a76abe13d35ec5989d05428466bdcb91/engine/include/sh1010/envelope.h"
+        },
+        {
+          "path": "engine/include/sh1010/wavetable.h",
+          "local": "source-Michi71--Donald_SH1010--1.txt",
+          "url": "https://github.com/Michi71/Donald_SH1010/blob/b221af80a76abe13d35ec5989d05428466bdcb91/engine/include/sh1010/wavetable.h"
+        },
+        {
+          "path": "tests/voice_test.cpp",
+          "local": "source-Michi71--Donald_SH1010--2.txt",
+          "url": "https://github.com/Michi71/Donald_SH1010/blob/b221af80a76abe13d35ec5989d05428466bdcb91/tests/voice_test.cpp"
+        },
+        {
+          "path": "LICENSE",
+          "local": "source-Michi71--Donald_SH1010--3.txt",
+          "url": "https://github.com/Michi71/Donald_SH1010/blob/b221af80a76abe13d35ec5989d05428466bdcb91/LICENSE"
+        }
+      ],
+      "fork": false,
+      "source_file_count": 43,
+      "hardware_design_file_count": 0,
+      "build_files": [
+        "CMakeLists.txt",
+        "engine/CMakeLists.txt"
+      ],
+      "build_file_count": 2,
+      "build_verification": "NOT_RUN",
+      "hardware_verification": "NOT_RUN"
+    },
+    {
+      "rank": 5,
+      "full_name": "60cycle/plectrify",
+      "html_url": "https://github.com/60cycle/plectrify",
+      "stars": 14,
+      "forks": 1,
+      "pushed_at": "2026-12-16",
+      "topic": "Computer-first effects",
+      "description": "Your pedalboard, without the DAW. A free standalone guitar rig for Windows, macOS and Linux. Chain your own amp sim and pedal plugins, split into parallel lanes, map knobs, tune up, and save whole rigs. Built with JUCE and a Svelte UI, with one-click TONE3000 captures.",
+      "matched_ic_query": false,
+      "score": 101,
+      "status_tag": "NEW",
+      "content_value": "strong",
+      "content_summary": "NoiseGate.h contains a JUCE audio-buffer processor with prepare/reset and selectable gate shapes. Native and UI-side tests are present.",
+      "representative_files": [
+        "Source/audio/NoiseGate.h",
+        "Tests/audio/NoiseGateTests.cpp",
+        "ui/src/lib/engine/noiseGate.test.ts",
+        "LICENSE"
+      ],
+      "portability_value": "medium",
+      "portability_summary": "Extract the detector and gain state and replace the JUCE buffer interface.",
+      "reuse_idea": "Compare opening and closing response on a Teensy guitar input using fixed block sizes.",
+      "license_note": "GitHub identifies AGPL-3.0 at repository level. Check individual files, dependencies and sample assets before redistribution.",
+      "source_revision": "69af0fec46ff5a58f97b85de08f4336501f1f95c",
+      "content_evidence": [
+        {
+          "path": "Source/audio/NoiseGate.h",
+          "local": "source-60cycle--plectrify--0.txt",
+          "url": "https://github.com/60cycle/plectrify/blob/69af0fec46ff5a58f97b85de08f4336501f1f95c/Source/audio/NoiseGate.h"
+        },
+        {
+          "path": "Tests/audio/NoiseGateTests.cpp",
+          "local": "source-60cycle--plectrify--1.txt",
+          "url": "https://github.com/60cycle/plectrify/blob/69af0fec46ff5a58f97b85de08f4336501f1f95c/Tests/audio/NoiseGateTests.cpp"
+        },
+        {
+          "path": "ui/src/lib/engine/noiseGate.test.ts",
+          "local": "source-60cycle--plectrify--2.txt",
+          "url": "https://github.com/60cycle/plectrify/blob/69af0fec46ff5a58f97b85de08f4336501f1f95c/ui/src/lib/engine/noiseGate.test.ts"
+        },
+        {
+          "path": "LICENSE",
+          "local": "source-60cycle--plectrify--3.txt",
+          "url": "https://github.com/60cycle/plectrify/blob/69af0fec46ff5a58f97b85de08f4336501f1f95c/LICENSE"
+        }
+      ],
+      "fork": false,
+      "source_file_count": 303,
+      "hardware_design_file_count": 0,
+      "build_files": [
+        "CMakeLists.txt",
+        "package.json",
+        "packaging/package.json",
+        "site/package.json",
+        "ui/package.json"
+      ],
+      "build_file_count": 5,
+      "build_verification": "NOT_RUN",
+      "hardware_verification": "NOT_RUN"
+    },
+    {
+      "rank": 6,
+      "full_name": "Michi71/Donald_D500",
+      "html_url": "https://github.com/Michi71/Donald_D500",
+      "stars": 22,
+      "forks": 2,
+      "pushed_at": "2026-12-16",
+      "topic": "Computer-first synth",
+      "description": "ROM-free LA (Linear Arithmetic) synthesizer plugin -- VST3, AU, CLAP, Standalone (JUCE)",
+      "matched_ic_query": false,
+      "score": 100,
+      "status_tag": "NEW",
+      "content_value": "strong",
+      "content_summary": "The LA engine has stereo chorus, ensemble and rotary modes, delay and envelope code.",
+      "representative_files": [
+        "engine/include/la/chorus.h",
+        "engine/include/la/delay.h",
+        "engine/include/la/envelope.h",
+        "LICENSE"
+      ],
+      "portability_value": "medium",
+      "portability_summary": "Extract one modulation mode and allocate its delay buffers before starting the audio callback.",
+      "reuse_idea": "Port the stereo chorus first and compare modulation depth and feedback stability.",
+      "license_note": "GitHub identifies AGPL-3.0 at repository level. Check individual files, dependencies and sample assets before redistribution.",
+      "source_revision": "be1196f3e13a3b00dcd34011504da53cd1b18f89",
+      "content_evidence": [
+        {
+          "path": "engine/include/la/chorus.h",
+          "local": "source-Michi71--Donald_D500--0.txt",
+          "url": "https://github.com/Michi71/Donald_D500/blob/be1196f3e13a3b00dcd34011504da53cd1b18f89/engine/include/la/chorus.h"
+        },
+        {
+          "path": "engine/include/la/delay.h",
+          "local": "source-Michi71--Donald_D500--1.txt",
+          "url": "https://github.com/Michi71/Donald_D500/blob/be1196f3e13a3b00dcd34011504da53cd1b18f89/engine/include/la/delay.h"
+        },
+        {
+          "path": "engine/include/la/envelope.h",
+          "local": "source-Michi71--Donald_D500--2.txt",
+          "url": "https://github.com/Michi71/Donald_D500/blob/be1196f3e13a3b00dcd34011504da53cd1b18f89/engine/include/la/envelope.h"
+        },
+        {
+          "path": "LICENSE",
+          "local": "source-Michi71--Donald_D500--3.txt",
+          "url": "https://github.com/Michi71/Donald_D500/blob/be1196f3e13a3b00dcd34011504da53cd1b18f89/LICENSE"
+        }
+      ],
+      "fork": false,
+      "source_file_count": 57,
+      "hardware_design_file_count": 0,
+      "build_files": [
+        "CMakeLists.txt",
+        "engine/CMakeLists.txt"
+      ],
+      "build_file_count": 2,
+      "build_verification": "NOT_RUN",
+      "hardware_verification": "NOT_RUN"
+    },
+    {
+      "rank": 7,
+      "full_name": "odoare/Camshaft",
+      "html_url": "https://github.com/odoare/Camshaft",
+      "stars": 15,
+      "forks": 0,
+      "pushed_at": "2026-12-11",
+      "topic": "JUCE effects",
+      "description": "Range wavetable synth plugin (VST3, CLAP, AU): turn any audio file into up to four wavetable oscillators, with a timing belt of cross-modulation, 16 modulators and built-in effects",
+      "matched_ic_query": false,
+      "score": 100,
+      "status_tag": "RETURNING",
+      "content_value": "strong",
+      "content_summary": "CamVoice implements wavetable voice rendering and the effect base exposes processing interfaces separate from the UI.",
+      "representative_files": [
+        "Source/Engine/CamVoice.cpp",
+        "Source/Engine/CamVoice.h",
+        "Source/Effects/Effect.h"
+      ],
+      "portability_value": "medium",
+      "portability_summary": "Start with one voice and a bounded wavetable bank. Budget modulation and effects independently.",
+      "reuse_idea": "Compare table interpolation and timbre at fixed CPU and memory limits on Daisy.",
+      "license_note": "Check the terms attached to the specific source files and dependencies before redistribution.",
+      "source_revision": "baf3eb5299070fd197a640ecd9aa49a7b3a8d968",
+      "content_evidence": [
+        {
+          "path": "Source/Engine/CamVoice.cpp",
+          "local": "source-odoare--Camshaft--0.txt",
+          "url": "https://github.com/odoare/Camshaft/blob/baf3eb5299070fd197a640ecd9aa49a7b3a8d968/Source/Engine/CamVoice.cpp"
+        },
+        {
+          "path": "Source/Engine/CamVoice.h",
+          "local": "source-odoare--Camshaft--1.txt",
+          "url": "https://github.com/odoare/Camshaft/blob/baf3eb5299070fd197a640ecd9aa49a7b3a8d968/Source/Engine/CamVoice.h"
+        },
+        {
+          "path": "Source/Effects/Effect.h",
+          "local": "source-odoare--Camshaft--2.txt",
+          "url": "https://github.com/odoare/Camshaft/blob/baf3eb5299070fd197a640ecd9aa49a7b3a8d968/Source/Effects/Effect.h"
+        }
+      ],
+      "fork": false,
+      "source_file_count": 64,
+      "hardware_design_file_count": 0,
+      "build_files": [
+        "CMakeLists.txt"
+      ],
+      "build_file_count": 1,
+      "build_verification": "NOT_RUN",
+      "hardware_verification": "NOT_RUN"
+    },
+    {
+      "rank": 8,
+      "full_name": "kv244/NeonSynth",
+      "html_url": "https://github.com/kv244/NeonSynth",
+      "stars": 19,
+      "forks": 1,
+      "pushed_at": "2026-12-17",
+      "topic": "Computer-first synth",
+      "description": "NeonSynth: a C++20/JUCE 9 virtual synthesizer with subtractive, sample and granular engines, SIMD DSP and a sample-accurate sequencer. VST3 and standalone; developed with Claude assistance.",
+      "matched_ic_query": false,
+      "score": 91,
+      "status_tag": "NEW",
+      "content_value": "strong",
+      "content_summary": "Project-owned chorus, Cytomic SVF and LFO headers implement processing and modulation.",
+      "representative_files": [
+        "src/dsp/Chorus.h",
+        "src/dsp/CytomicSvf.h",
+        "src/dsp/Lfo.h",
+        "LICENSE"
+      ],
+      "portability_value": "medium",
+      "portability_summary": "Extract the scalar path before bringing across desktop scheduling or wider SIMD assumptions.",
+      "reuse_idea": "Pair the SVF with a slow LFO on Teensy and measure cutoff smoothing and callback time.",
+      "license_note": "GitHub identifies AGPL-3.0 at repository level. Check individual files, dependencies and sample assets before redistribution.",
+      "source_revision": "b27642fe3e8a256eae05ebb64f9f24a6d2005650",
+      "content_evidence": [
+        {
+          "path": "src/dsp/Chorus.h",
+          "local": "source-kv244--NeonSynth--0.txt",
+          "url": "https://github.com/kv244/NeonSynth/blob/b27642fe3e8a256eae05ebb64f9f24a6d2005650/src/dsp/Chorus.h"
+        },
+        {
+          "path": "src/dsp/CytomicSvf.h",
+          "local": "source-kv244--NeonSynth--1.txt",
+          "url": "https://github.com/kv244/NeonSynth/blob/b27642fe3e8a256eae05ebb64f9f24a6d2005650/src/dsp/CytomicSvf.h"
+        },
+        {
+          "path": "src/dsp/Lfo.h",
+          "local": "source-kv244--NeonSynth--2.txt",
+          "url": "https://github.com/kv244/NeonSynth/blob/b27642fe3e8a256eae05ebb64f9f24a6d2005650/src/dsp/Lfo.h"
+        },
+        {
+          "path": "LICENSE",
+          "local": "source-kv244--NeonSynth--3.txt",
+          "url": "https://github.com/kv244/NeonSynth/blob/b27642fe3e8a256eae05ebb64f9f24a6d2005650/LICENSE"
+        }
+      ],
+      "fork": false,
+      "source_file_count": 237,
+      "hardware_design_file_count": 0,
+      "build_files": [
+        "CMakeLists.txt",
+        "docs/figures/requirements.txt",
+        "pyproject.toml"
+      ],
+      "build_file_count": 3,
+      "build_verification": "NOT_RUN",
+      "hardware_verification": "NOT_RUN"
+    },
+    {
+      "rank": 9,
+      "full_name": "mtunix/myzel-audio",
+      "html_url": "https://github.com/mtunix/myzel-audio",
+      "stars": 7,
+      "forks": 0,
+      "pushed_at": "2026-12-16",
+      "topic": "Computer-first effects",
+      "description": "Free, open-source audio plugins for Linux, Windows and macOS: reverb, delay, saturator, de-esser, clipper and a reference A/B switch. VST3, CLAP, LV2, AU and Standalone.",
+      "matched_ic_query": false,
+      "score": 84,
+      "status_tag": "NEW",
+      "content_value": "strong",
+      "content_summary": "The shared C++ DSP contains analytic filter helpers and a grain voice with reset and processing state.",
+      "representative_files": [
+        "common/dsp/AnalyticFilters.h",
+        "common/dsp/Filters.h",
+        "common/dsp/GrainVoice.h",
+        "LICENSE"
+      ],
+      "portability_value": "medium",
+      "portability_summary": "Use a small grain pool and fixed buffers. The full desktop plugins require further adaptation.",
+      "reuse_idea": "Compare grain window and reset behavior using a single bounded voice on Daisy.",
+      "license_note": "GitHub identifies AGPL-3.0 at repository level. Check individual files, dependencies and sample assets before redistribution.",
+      "source_revision": "ecc55a9f836f99967eb9bcc250628a5ecf087fe8",
+      "content_evidence": [
+        {
+          "path": "common/dsp/AnalyticFilters.h",
+          "local": "source-mtunix--myzel-audio--0.txt",
+          "url": "https://github.com/mtunix/myzel-audio/blob/ecc55a9f836f99967eb9bcc250628a5ecf087fe8/common/dsp/AnalyticFilters.h"
+        },
+        {
+          "path": "common/dsp/Filters.h",
+          "local": "source-mtunix--myzel-audio--1.txt",
+          "url": "https://github.com/mtunix/myzel-audio/blob/ecc55a9f836f99967eb9bcc250628a5ecf087fe8/common/dsp/Filters.h"
+        },
+        {
+          "path": "common/dsp/GrainVoice.h",
+          "local": "source-mtunix--myzel-audio--2.txt",
+          "url": "https://github.com/mtunix/myzel-audio/blob/ecc55a9f836f99967eb9bcc250628a5ecf087fe8/common/dsp/GrainVoice.h"
+        },
+        {
+          "path": "LICENSE",
+          "local": "source-mtunix--myzel-audio--3.txt",
+          "url": "https://github.com/mtunix/myzel-audio/blob/ecc55a9f836f99967eb9bcc250628a5ecf087fe8/LICENSE"
+        }
+      ],
+      "fork": false,
+      "source_file_count": 985,
+      "hardware_design_file_count": 0,
+      "build_files": [
+        "CMakeLists.txt",
+        "common/CMakeLists.txt",
+        "plugins/agate/CMakeLists.txt",
+        "plugins/agate/tests/CMakeLists.txt",
+        "plugins/agate/tools/CMakeLists.txt",
+        "plugins/basalt/CMakeLists.txt",
+        "plugins/basalt/tests/CMakeLists.txt",
+        "plugins/basalt/tools/CMakeLists.txt",
+        "plugins/cerulean/CMakeLists.txt",
+        "plugins/cerulean/tests/CMakeLists.txt",
+        "plugins/cerulean/tools/CMakeLists.txt",
+        "plugins/galena/CMakeLists.txt"
+      ],
+      "build_file_count": 29,
+      "build_verification": "NOT_RUN",
+      "hardware_verification": "NOT_RUN"
+    },
+    {
+      "rank": 10,
+      "full_name": "shakfu/cyfaust",
+      "html_url": "https://github.com/shakfu/cyfaust",
+      "stars": 10,
+      "forks": 1,
+      "pushed_at": "2026-12-13",
+      "topic": "Computer-first DSP",
+      "description": "A cross-platform cython wrapper of the faust interpreter with rtaudio.",
+      "matched_ic_query": false,
+      "score": 73,
+      "status_tag": "RETURNING",
+      "content_value": "strong",
+      "content_summary": "The Cython sources wrap Faust boxes and the interpreter. The repository also includes runnable DSP fixtures.",
+      "representative_files": [
+        "tests/dsp/noise.dsp",
+        "scripts/archive/inspect_cyfaust.py",
+        "scripts/faust_config.py",
+        "LICENSE",
+        "src/cyfaust/box.pyx",
+        "src/cyfaust/common.pyx",
+        "src/cyfaust/faust_box_oo.pyx",
+        "src/cyfaust/interp.pyx"
+      ],
+      "portability_value": "medium",
+      "portability_summary": "Use this as a desktop reference for a DSP program that will be compiled separately for Daisy or Teensy.",
+      "reuse_idea": "Generate reference vectors from a Faust fixture and compare them with the MCU build.",
+      "license_note": "Check the terms attached to the specific source files and dependencies before redistribution.",
+      "source_revision": "ba03deb2d9cf8d4ec052b9d3cc932e2373015921",
+      "content_evidence": [
+        {
+          "path": "tests/dsp/noise.dsp",
+          "local": "source-shakfu--cyfaust--0.txt",
+          "url": "https://github.com/shakfu/cyfaust/blob/ba03deb2d9cf8d4ec052b9d3cc932e2373015921/tests/dsp/noise.dsp"
+        },
+        {
+          "path": "scripts/archive/inspect_cyfaust.py",
+          "local": "source-shakfu--cyfaust--1.txt",
+          "url": "https://github.com/shakfu/cyfaust/blob/ba03deb2d9cf8d4ec052b9d3cc932e2373015921/scripts/archive/inspect_cyfaust.py"
+        },
+        {
+          "path": "scripts/faust_config.py",
+          "local": "source-shakfu--cyfaust--2.txt",
+          "url": "https://github.com/shakfu/cyfaust/blob/ba03deb2d9cf8d4ec052b9d3cc932e2373015921/scripts/faust_config.py"
+        },
+        {
+          "path": "LICENSE",
+          "local": "source-shakfu--cyfaust--3.txt",
+          "url": "https://github.com/shakfu/cyfaust/blob/ba03deb2d9cf8d4ec052b9d3cc932e2373015921/LICENSE"
+        },
+        {
+          "path": "src/cyfaust/box.pyx",
+          "local": "source-shakfu--cyfaust--4.txt",
+          "url": "https://github.com/shakfu/cyfaust/blob/ba03deb2d9cf8d4ec052b9d3cc932e2373015921/src/cyfaust/box.pyx"
+        },
+        {
+          "path": "src/cyfaust/common.pyx",
+          "local": "source-shakfu--cyfaust--5.txt",
+          "url": "https://github.com/shakfu/cyfaust/blob/ba03deb2d9cf8d4ec052b9d3cc932e2373015921/src/cyfaust/common.pyx"
+        },
+        {
+          "path": "src/cyfaust/faust_box_oo.pyx",
+          "local": "source-shakfu--cyfaust--6.txt",
+          "url": "https://github.com/shakfu/cyfaust/blob/ba03deb2d9cf8d4ec052b9d3cc932e2373015921/src/cyfaust/faust_box_oo.pyx"
+        },
+        {
+          "path": "src/cyfaust/interp.pyx",
+          "local": "source-shakfu--cyfaust--7.txt",
+          "url": "https://github.com/shakfu/cyfaust/blob/ba03deb2d9cf8d4ec052b9d3cc932e2373015921/src/cyfaust/interp.pyx"
+        }
+      ],
+      "fork": false,
+      "source_file_count": 57,
+      "hardware_design_file_count": 0,
+      "build_files": [
+        "CMakeLists.txt",
+        "Makefile",
+        "pyproject.toml",
+        "resources/architecture/clap/Makefile",
+        "resources/architecture/cmajor/Makefile",
+        "resources/architecture/daisy/Makefile",
+        "resources/architecture/esp32/CMakeLists.txt",
+        "resources/architecture/esp32/drivers/ac101/CMakeLists.txt",
+        "resources/architecture/esp32/drivers/es8388/CMakeLists.txt",
+        "resources/architecture/esp32/drivers/wm8978/CMakeLists.txt",
+        "resources/architecture/esp32/gramo-bt-midi/CMakeLists.txt",
+        "resources/architecture/esp32/gramo-bt-midi/Makefile"
+      ],
+      "build_file_count": 22,
+      "build_verification": "NOT_RUN",
+      "hardware_verification": "NOT_RUN"
+    }
+  ],
+  "supplementary_queries_successful": 6,
+  "targeted_queries_successful": 0,
+  "total_queries_successful": 27,
+  "discovery_nonfork_count_before_exclusions": 275,
+  "required_query_nonfork_count_before_exclusions": 261,
+  "supplementary_query_nonfork_count_before_exclusions": 20,
+  "supplementary_overlap_count": 6,
+  "targeted_query_nonfork_count_before_exclusions": 0,
+  "targeted_new_nonfork_count": 0,
+  "scored_candidate_count": 156,
+  "source_review_completed_at_utc": "2026-12-17T09:03:11.309690+00:00",
+  "excluded_after_review": {
+    "animatek/Animatek-NME": "MIDI editor without audio renderer",
+    "aesuf/SSI2130-Oscillator": "Incomplete oscillator PCB",
+    "amsynth/amsynth": "Recent changes cover session handling and packaging. No new embedded DSP reuse value found."
+  },
+  "previously_featured": [
+    {
+      "full_name": "grame-cncm/faust",
+      "pushed_at": "2026-12-17",
+      "status": "Updated"
+    },
+    {
+      "full_name": "benjamindehli/overtonium",
+      "pushed_at": "2026-12-16",
+      "status": "Updated"
+    },
+    {
+      "full_name": "juzzlin/Noteahead",
+      "pushed_at": "2026-12-14",
+      "status": "Updated"
+    },
+    {
+      "full_name": "innermost47/grm-guitar-vst",
+      "pushed_at": "2026-12-17",
+      "status": "Updated"
+    },
+    {
+      "full_name": "JordanAceto/micro-pico",
+      "pushed_at": "2023-01-21",
+      "status": "No change"
+    },
+    {
+      "full_name": "cookhenri-art/ofad-golem-groovebox",
+      "pushed_at": "2026-12-08",
+      "status": "No change"
+    },
+    {
+      "full_name": "mishan/thinksynth",
+      "pushed_at": "2026-12-09",
+      "status": "No change"
+    },
+    {
+      "full_name": "pierreportal/rust-dsp",
+      "pushed_at": "2026-12-04",
+      "status": "No change"
+    },
+    {
+      "full_name": "fortunto2/superduper-dsp",
+      "pushed_at": "2026-12-17",
+      "status": "Updated"
+    },
+    {
+      "full_name": "RonaldRC25/real-time-audio-processing",
+      "pushed_at": "2026-12-05",
+      "status": "No change"
+    }
+  ]
+}
