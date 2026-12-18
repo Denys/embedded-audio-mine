@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 
 shared:
   anti_repeat_window_days: 30
@@ -76,6 +76,11 @@ codex_weekly:
     acceptance_criteria: all six SSI families researched; pinned source review for every ranked entry; existing repeat rules retained; no inferred target tests
     keep_or_remove_decision: validate before changing persistent runner rules
   next_run_search_debt:
+    - recheck sdiy/daisyy-dub only after 2027-01-17 unless its hardware licence Field target independent measurement or material delay reverb routing feedback or tail blocker resolves
+    - recheck SandroGrassia/LILLA_Pitch_Shift only after 2027-01-17 unless the GPL or PJRC compatibility question resolves or a new measured target or major FFT PSRAM I2S scheduling delta appears
+    - recheck JackMechem/open-stomp-firmware only after 2027-01-17 unless a direct Daisy or Teensy target Lite or Tiny hardware validation independent performance result or major loader sandbox recovery or DSP delta appears
+    - keep Corpsesoniq on HOLD until public source build or flash assets licence and primary project evidence appear
+    - preserve HFBK GitLab as a distinct alternative-host lane and do not equate hardware files with an open-hardware licence
     - recheck Momentum PZD and the Tessera Andamento family only after 2026-12-16 unless their explicit material-delta blockers resolve
     - keep vocal-fx-processor on HOLD until it has a root license audio-capable Daisy firmware and hardware callback evidence
     - keep jpwarwick92-maker/Synth on HOLD until license and physical hardware validation appear
@@ -155,23 +160,39 @@ codex_weekly:
     build_and_hardware: not_run
 
 daisy_teensy_watch:
-  latest_digest_date: 2026-12-15
-  source_review_completed: 2026-12-15
-  last_successful_scan: 2026-12-15
+  latest_digest_date: 2026-12-18
+  source_review_completed: 2026-12-18
+  last_successful_scan: 2026-12-18
   overlap_start: 2026-12-13
-  anti_repeat_cutoff: 2026-11-15
-  last_main_sha: a3948ac07b05fcc4537bfec88aa160c611306d10
+  anti_repeat_cutoff: 2026-11-18
+  last_main_sha: fe379e94f67da6785244462b18d31bbfc0de42be
   explicit_questionnaire_answers: {}
   selected_this_run:
-    - project: perspective-amplification/DaisyFX
+    - project: sdiy/daisyy/daisyy-software/daisyy-dub
       lane: STRONG_PASS
-      reason: v1_1_0_material_repeat_adds_retained_audio_clear_tail_policy_protocol18_cpu_admission_keep_levels_and_stereo_measurements
-      repeat_block_until: 2027-01-14
-    - project: askitcommv-bit/openrig-tonex-one
+      reason: v1_1_0_flashable_rust_daisy_seed_delay_reverb_routing_tail_policy_external_feedback_and_complete_hardware_artifacts
+      repeat_block_until: 2027-01-17
+    - project: SandroGrassia/LILLA_Pitch_Shift
       lane: STRONG_PASS
-      reason: adjacent_cortex_m7_release_adds_wet_only_ducking_protected_feedback_dual_delay_granular_freeze_dynamic_eq_build_tests_and_recovery
-      repeat_block_until: 2027-01-14
+      reason: v0_0_13_teensy41_hex_dual_band_fft_psram_i2s_first_scheduling_diagnostics_build_and_tests
+      repeat_block_until: 2027-01-17
+    - project: JackMechem/open-stomp-firmware
+      lane: REF_PASS
+      reason: adjacent_imxrt1060_stable_runtime_effect_sdk_mpu_deadline_fail_dry_factory_pack_and_dual_stomp_validation
+      repeat_block_until: 2027-01-17
   recheck_queue:
+    - project: sdiy/daisyy/daisyy-software/daisyy-dub
+      status: published_selected
+      blocker: wait until 2027-01-17 unless a release after v1.1.0 adds a Field target explicit hardware licence independent callback or audio measurements hardware revision or another major routing delay reverb feedback or tail architecture delta
+    - project: SandroGrassia/LILLA_Pitch_Shift
+      status: published
+      blocker: wait until 2027-01-17 unless a release after v0.0.13 resolves the GPL and PJRC compatibility question adds a new target measured end-to-end latency or CPU and underrun data or another major FFT scheduling live-sampler or PSRAM delta
+    - project: JackMechem/open-stomp-firmware
+      status: published_selected_adjacent_reference
+      blocker: wait until 2027-01-17 unless a release after v1.1.0 adds direct Daisy or Teensy support Lite or Tiny physical validation independent performance measurements or another major loader ABI sandbox recovery or DSP architecture delta
+    - project: Corpsesoniq
+      status: hold
+      blocker: Daisy forum post dated 2026-12-16 describes a Seed3 sampler and sequencer but promotion requires public source build or flash artifacts licence and primary project evidence
     - project: perspective-amplification/DaisyFX
       status: published_material_repeat
       blocker: wait until 2027-01-14 unless a release after v1.1.0 adds independent callback or memory measurements amp hardware validation Field build hardware revision or another major DSP storage protocol configuration or retained-audio delta
@@ -359,16 +380,16 @@ daisy_teensy_watch:
       status: hold
       blocker: require an explicit repository license before publication; then recheck on a tagged release new hardware revision or material measured DSP architecture delta
   next_run_rule_change:
-    date: 2026-12-14
+    date: 2026-12-18
     stream: daisy_teensy_watch
     status: proposed_for_validation
-    change: allow a prior HOLD to be promoted without a new artifact event only when the canonical source build path licence and hardware evidence become directly verifiable and the original event date is stated explicitly
-    failure_mode_fixed: transient source retrieval failures can permanently hide a strong project or falsely make the verification date look like a new firmware date
-    expected_improvement: recover source-complete late discoveries while preserving exact event chronology and anti-repeat integrity
-    regression_risk: stale projects may re-enter unless the cutoff and prior HOLD record remain explicit
-    test_case: EDES301 Hackster event dated 2026-12-08 and final source commit 3b143e4 dated 2026-12-09 promoted on 2026-12-14 only after BSD licence Make build tests and physical hardware evidence were verified
-    acceptance_criteria: primary event date canonical repository source build licence hardware evidence explicit late-promotion label and current anti-repeat check
-    keep_or_remove_decision: validate on the next HOLD whose missing primary evidence later becomes retrievable
+    change: classify software licence hardware files and hardware licence as separate gates and require physical evidence plus a fail-safe path for adjacent target references
+    failure_mode_fixed: complete EDA files can be mistaken for open hardware and architecturally interesting adjacent firmware can crowd out direct ecosystem work without a validated safety or recovery path
+    expected_improvement: preserve useful routing and sandbox references while making reuse rights target evidence and porting risk explicit
+    regression_risk: strong but incompletely licensed community hardware may be demoted despite direct engineering value
+    test_case: daisyy-dub has MIT firmware and complete fabrication files but no located hardware licence while Open Stomp has GPL firmware Dual Stomp tests and fail-dry recovery but no Daisy or Teensy target
+    acceptance_criteria: every selected item labels software licence hardware-artifact presence hardware licence target evidence and Daisy Field status independently
+    keep_or_remove_decision: validate on the next project whose firmware and hardware rights differ
   next_run_search_debt:
     - recheck jimbattin/bad_tape only after 2027-01-08 unless its explicit material-delta blocker resolves
     - recheck Ladraple0paopao/EDES301 only after 2027-01-13 unless a release binary isolated or wireless body-interface revision quantitative audio or latency result Field build or major sensor DSP transport or effects delta appears; retain the battery-only or USB-isolation safety caveat
