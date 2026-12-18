@@ -98,4 +98,4 @@ Electro-Smith Daisy Projects/Examples; PJRC Audio Projects; GitHub release/commi
 - **Open Stomp v1.1.0 (13 dicembre):** [release](https://github.com/JackMechem/open-stomp-firmware/releases/tag/v1.1.0) con 29 moduli runtime, budget ITCM/SDRAM, MPU, deadline e fail-dry; reference adiacente, non port Daisy/Teensy.
 - **Riuso più utile:** combinare routing/tail di daisyy-dub con slot, budget e fault recovery di Open Stomp; usare scheduling I2S/PSRAM LILLA per pitch/granular delay e validare tutto su Daisy Field.
 - **Limiti:** nessuna build Field o misura indipendente; una licenza hardware non verificata, una questione GPL/PJRC e rischio firmware non ufficiale su Open Stomp.
-- **Persistenza:** patch preparata sul branch `daisy-teensy-watch-2026-12-18`; PR, merge e verifica `main` ancora da completare.
+- **Persistenza:** PR principale [#76](https://github.com/Denys/embedded-audio-mine/pull/76) fusa; digest e tracker canonici verificati su `main` al commit `806f15f`.
