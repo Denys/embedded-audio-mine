@@ -12,7 +12,7 @@ Nessuna risposta esplicita registrata; nessuna preferenza è stata inferita dal 
 
 ## Pre-flight / discovery audit
 
-- **Profilo:** `daily_broad`; README, AGENTS, regole v0.3, tracker canonici, digest Watch recente e storia Codex-weekly verificati sul `main` a `b6affc35`.
+- **Profilo:** `daily_broad`; README, AGENTS, regole v0.3, tracker canonici, digest Watch recente e storia Codex-weekly verificati sul `main` a `fe379e94`.
 - **Superfici distinte:** forum Electro-Smith Daisy Projects/Examples; PJRC Audio Projects e thread correlati; release/commit GitHub; GitLab/HFBK, Altstrument e altre pagine primarie o host alternativi.
 - **Copertura:** oltre 10 candidati plausibili su almeno quattro classi di fonte e più famiglie di query; la maggioranza dei segnali iniziali non proveniva da GitHub. Dopo i primi qualificati è stata continuata la corsia forum/alternative-host.
 - **Date:** fissate soltanto da release, commit e pagine primarie. Date d'indicizzazione, listing e reply recenti non sono stati trattati come release.
