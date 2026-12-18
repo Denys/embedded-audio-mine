@@ -76,11 +76,6 @@ codex_weekly:
     acceptance_criteria: all six SSI families researched; pinned source review for every ranked entry; existing repeat rules retained; no inferred target tests
     keep_or_remove_decision: validate before changing persistent runner rules
   next_run_search_debt:
-    - recheck sdiy/daisyy-dub only after 2027-01-17 unless its hardware licence Field target independent measurement or material delay reverb routing feedback or tail blocker resolves
-    - recheck SandroGrassia/LILLA_Pitch_Shift only after 2027-01-17 unless the GPL or PJRC compatibility question resolves or a new measured target or major FFT PSRAM I2S scheduling delta appears
-    - recheck JackMechem/open-stomp-firmware only after 2027-01-17 unless a direct Daisy or Teensy target Lite or Tiny hardware validation independent performance result or major loader sandbox recovery or DSP delta appears
-    - keep Corpsesoniq on HOLD until public source build or flash assets licence and primary project evidence appear
-    - preserve HFBK GitLab as a distinct alternative-host lane and do not equate hardware files with an open-hardware licence
     - recheck Momentum PZD and the Tessera Andamento family only after 2026-12-16 unless their explicit material-delta blockers resolve
     - keep vocal-fx-processor on HOLD until it has a root license audio-capable Daisy firmware and hardware callback evidence
     - keep jpwarwick92-maker/Synth on HOLD until license and physical hardware validation appear
@@ -391,6 +386,11 @@ daisy_teensy_watch:
     acceptance_criteria: every selected item labels software licence hardware-artifact presence hardware licence target evidence and Daisy Field status independently
     keep_or_remove_decision: validate on the next project whose firmware and hardware rights differ
   next_run_search_debt:
+    - recheck sdiy/daisyy-dub only after 2027-01-17 unless its hardware licence Field target independent measurement or material delay reverb routing feedback or tail blocker resolves
+    - recheck SandroGrassia/LILLA_Pitch_Shift only after 2027-01-17 unless the GPL or PJRC compatibility question resolves or a new measured target or major FFT PSRAM I2S scheduling delta appears
+    - recheck JackMechem/open-stomp-firmware only after 2027-01-17 unless a direct Daisy or Teensy target Lite or Tiny hardware validation independent performance result or major loader sandbox recovery or DSP delta appears
+    - keep Corpsesoniq on HOLD until public source build or flash assets licence and primary project evidence appear
+    - preserve HFBK GitLab as a distinct alternative-host lane and do not equate hardware files with an open-hardware licence
     - recheck jimbattin/bad_tape only after 2027-01-08 unless its explicit material-delta blocker resolves
     - recheck Ladraple0paopao/EDES301 only after 2027-01-13 unless a release binary isolated or wireless body-interface revision quantitative audio or latency result Field build or major sensor DSP transport or effects delta appears; retain the battery-only or USB-isolation safety caveat
     - treat D-TRK v2.2.2 as a UI patch below repeat threshold; recheck only on a new Teensy DSP storage hardware or measured real-time delta
