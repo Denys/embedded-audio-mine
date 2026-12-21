@@ -649,3 +649,67 @@ feedback:
     - "weekly analog: qualify the PT2258 lifecycle or find a current six-channel analog volume replacement with mute-safe preset transitions and measured multichannel performance"
     - "weekly analog: measure mohoyt output_mixer pan law headphone output impedance load stability noise THD crosstalk current and BD139 or BD140 thermal spread"
     - "weekly analog: add DAC recall and automated gain feedthrough Bode tracking quadrature and temperature tests to the selected SSI2164 VCA and SVF reference paths"
+
+
+weekly_analog:
+  latest_digest_date: 2026-12-21
+  source_review_completed: 2026-12-21
+  explicit_questionnaire_answers: {}
+  last_run_review_2026_12_21:
+    profile: weekly_deep
+    candidates_inspected: 20
+    domains_searched: 23
+    domains_outside_github: 22
+    source_classes: 8
+    query_families: 5
+    post_shortlist_lanes_completed: 2
+    ranked: 0
+    outcome: no_promotion
+    primary_gates: public_circuit_source_and_explicit_hardware_license
+    reasons: >
+      Best near-misses had schematic or KiCad evidence but no explicit hardware licence,
+      or project-page schematics without editable fabrication sources and licence evidence.
+      No filler was promoted.
+    build_and_hardware: not_run
+    registry_additions:
+      - hardlabs.io/boards
+      - thatcorp.com/design-support
+      - hackaday.io/project/203016-signal-modular-synthesizer
+      - hackaday.io/project/206761-diy-modular-analog-synthesizer
+      - spinsemi.com/Products/appnotes/spn1001/AN-0001.pdf
+    recheck_queue:
+      - project: DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA
+        status: hold
+        blocker: explicit hardware licence, BOM, fab-ready KiCad/gerbers and measured board performance
+      - project: gehel/synth
+        status: hold
+        blocker: inspect individual VCO/LFO/VCA schematics, calibration and explicit hardware licence
+      - project: jypma/modsynth
+        status: hold
+        blocker: resolve root and upstream hardware licences; audit generated exports and PT2399 delay revision
+      - project: ConDarth/modulin
+        status: hold
+        blocker: explicit hardware licence and editable source/fabrication package; characterize thermal tuning drift
+      - project: nickajeglin/Eurorack-pcbs
+        status: hold
+        blocker: explicit licence and derivative provenance; inspect VCO V2.0 and VCA native source
+      - project: SiGNAL Modular Synthesizer
+        status: hold
+        blocker: explicit hardware licence, native KiCad, BOM/Gerbers and build measurements
+      - project: MAD 1.1 Modular Audio Devices
+        status: hold
+        blocker: source release, licence and current revision/build verification
+      - project: brer-rabbit/zoxnoxious
+        status: repeat_blocked
+        blocker: wait until 2026-12-31 unless material hardware/source delta; also verify hardware licence scope
+  next_run_search_debt:
+    - revalidate Mod Wiggler, SourceHut and electro-music direct access
+    - search licensed AS2164/SSI2164 quad VCA source packages with fabrication files and measurements
+    - inspect gehel/synth individual board schematics and licence metadata
+    - resolve jypma/modsynth licence and third-party circuit lineage
+    - recheck SiGNAL only after native EDA/BOM/licence appears
+    - follow the 2026-09 Hackaday student synth only after original circuit source is published
+    - extend SSI2140/SSI2190 filter discovery through non-GitHub project hubs and manufacturer evaluation-board derivatives
+  note: >
+    Zero ranked items is intentional; no publication tracker rows or selected-project rows
+    were added. No hardware build, simulation, or electrical measurements were performed.
