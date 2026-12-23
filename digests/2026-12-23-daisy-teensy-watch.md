@@ -74,4 +74,4 @@ Data run: **2026-12-23** (Europe/Zurich); cutoff anti-repeat: **2026-11-23**; ov
 - [Daisy Seed 3 USB Audio Toy v0.1.0](https://github.com/ziggurat29/daisyseed3usbaudiotoy/releases/tag/v0.1.0): esempio TinyUSB con 2 CDC + MIDI + UAC1 playback/recording asincrono, build e BIN reali.
 - **Riuso Multi-Delay:** DaisyFX per split routing/detune/convolution; USB Toy per separare MIDI/CDC control plane dall'audio USB real-time.
 - **Limiti:** nessun target Daisy Field; USB Toy è Full Speed 12 Mbit/s, VID:PID solo test e hub specifici possono causare burst di packet loss; DaisyFX IR richiede DTCM.
-- **Persistenza:** digest, tracker e source registry aggiornati tramite PR dedicata; esito merge e verifica da riportare solo dopo controllo remoto.
+- **Persistenza:** PR #80 merged; main verificato al commit 3e750bae7dc7a302ac78e49af45ed865f2edd6b4; nessun CI check configurato.
