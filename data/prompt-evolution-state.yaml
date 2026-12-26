@@ -157,24 +157,20 @@ codex_weekly:
 daisy_teensy_watch:
   latest_digest_date: 2026-12-18
   source_review_completed: 2026-12-18
-  last_successful_scan: 2026-12-18
-  overlap_start: 2026-12-13
-  anti_repeat_cutoff: 2026-11-18
-  last_main_sha: fe379e94f67da6785244462b18d31bbfc0de42be
+  last_successful_scan: 2026-12-26
+  overlap_start: 2026-12-25
+  anti_repeat_cutoff: 2026-11-26
+  last_main_sha: bc8308006066803503f981f972a8604119a8e64f
   explicit_questionnaire_answers: {}
   selected_this_run:
-    - project: sdiy/daisyy/daisyy-software/daisyy-dub
+    - project: MarkWestbroek/MusicBrain
       lane: STRONG_PASS
-      reason: v1_1_0_flashable_rust_daisy_seed_delay_reverb_routing_tail_policy_external_feedback_and_complete_hardware_artifacts
-      repeat_block_until: 2027-01-17
-    - project: SandroGrassia/LILLA_Pitch_Shift
-      lane: STRONG_PASS
-      reason: v0_0_13_teensy41_hex_dual_band_fft_psram_i2s_first_scheduling_diagnostics_build_and_tests
-      repeat_block_until: 2027-01-17
-    - project: JackMechem/open-stomp-firmware
+      reason: fw_0_5_123_124_125_2026_12_24_CV_and_OUT_semantics_plus_measured_author_reported_ADAA_and_shared_oversampling_alias_reduction
+      repeat_block_until: 2027-01-25
+    - project: aycow/seedbench
       lane: REF_PASS
-      reason: adjacent_imxrt1060_stable_runtime_effect_sdk_mpu_deadline_fail_dry_factory_pack_and_dual_stomp_validation
-      repeat_block_until: 2027-01-17
+      reason: v0_1_0_alpha_1_Renode_Daisy_ELF_virtual_controls_offline_WAV_debug_memory_trace_source_release
+      repeat_block_until: 2027-01-25
   recheck_queue:
     - project: sdiy/daisyy/daisyy-software/daisyy-dub
       status: published_selected
@@ -713,3 +709,15 @@ weekly_analog:
   note: >
     Zero ranked items is intentional; no publication tracker rows or selected-project rows
     were added. No hardware build, simulation, or electrical measurements were performed.
+
+  last_run_review_2026_12_26:
+    searches: Daisy forum Projects/Examples; PJRC Audio Projects and related threads; GitHub releases/commits; Altstrument recent/device index; primary project pages
+    discoveries: MusicBrain fw 0.5.123/.124/.125; SeedBench v0.1.0-alpha.1; Corpsesoniq hardware repo rechecked and held
+    ranked: 2
+    lanes: MusicBrain STRONG_PASS; SeedBench REF_PASS
+    hardware_builds: not_run
+    emulator_builds: not_run
+    PJRC_status: thread-specific Exa retrieval available; no new Teensy audio source/release verified beyond MusicBrain
+    blockers: SeedBench timing model uncalibrated; Corpsesoniq firmware source/build absent
+    anti_repeat: MusicBrain repeat authorized by material firmware delta; SeedBench new resource
+    next_run: recheck SeedBench only after new release or hardware-calibrated timing; Corpsesoniq after firmware/build publication
