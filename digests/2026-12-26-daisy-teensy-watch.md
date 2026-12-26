@@ -43,7 +43,7 @@ La pagina release ufficiale elenca le tre versioni come stable e i relativi file
 
 **Hardware / build / licenza**
 - Target dichiarato: Teensy 4.1 con PSRAM; firmware HEX scaricabile. README descrive uso Teensy Loader, USB audio e SD per bank. Sorgenti C++/CMake/PlatformIO e MIT License presenti.
-- Il commit modifica 14 file (+257/−55). `tube.h`, `drive.h`, `adaa.h` sono sorgenti effettivi, non solo note di release.
+- `tube.h`, `drive.h`, `adaa.h` sono sorgenti effettivi, non solo note di release.
 
 **Perché vale l'esame**
 - È un caso utile di riduzione aliasing su catene non lineari multiple: non basta sovracampionare ogni stadio separatamente, perché i prodotti spettrali appena sopra Nyquist possono ripiegarsi nel successivo stadio non lineare.
@@ -57,7 +57,7 @@ La pagina release ufficiale elenca le tre versioni come stable e i relativi file
 - Adottare il modello `knob + CV × range` e testare esplicitamente patch backward compatibility.
 
 **Caveat**
-- Le release notes dichiarano che v0.5.125 **non era ancora stata flashata** dall'autore e il tempo di calcolo sul Teensy non è stato misurato; la stima ~26% è una stima per conteggio operazioni, non benchmark.
+- Le release notes dichiarano che v0.5.123, v0.5.124 e v0.5.125 **non erano ancora state flashate** dall'autore e il tempo di calcolo sul Teensy non è stato misurato; la stima ~26% è una stima per conteggio operazioni, non benchmark.
 - Le misure aliasing sono riportate dall'autore; non sono state replicate indipendentemente in questa run.
 - Il rendering offline WASM è ancora non allineato alla nuova normalizzazione OUT v0.5.124.
 - Non assumere che il costo CPU di ADAA sia accettabile su Daisy senza benchmark.
