@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 
 shared:
   anti_repeat_window_days: 30
@@ -155,8 +155,8 @@ codex_weekly:
     build_and_hardware: not_run
 
 daisy_teensy_watch:
-  latest_digest_date: 2026-12-18
-  source_review_completed: 2026-12-18
+  latest_digest_date: 2026-12-26
+  source_review_completed: 2026-12-26
   last_successful_scan: 2026-12-26
   overlap_start: 2026-12-25
   anti_repeat_cutoff: 2026-11-26
@@ -707,8 +707,7 @@ weekly_analog:
     - follow the 2026-09 Hackaday student synth only after original circuit source is published
     - extend SSI2140/SSI2190 filter discovery through non-GitHub project hubs and manufacturer evaluation-board derivatives
   note: >
-    Zero ranked items is intentional; no publication tracker rows or selected-project rows
-    were added. No hardware build, simulation, or electrical measurements were performed.
+    Two ranked watch entries were persisted (MusicBrain STRONG_PASS, SeedBench REF_PASS). No hardware build, emulator build, simulation, or electrical measurements were performed.
 
   last_run_review_2026_12_26:
     searches: Daisy forum Projects/Examples; PJRC Audio Projects and related threads; GitHub releases/commits; Altstrument recent/device index; primary project pages
