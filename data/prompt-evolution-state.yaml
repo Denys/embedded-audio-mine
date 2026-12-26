@@ -183,7 +183,7 @@ daisy_teensy_watch:
       blocker: wait until 2027-01-17 unless a release after v1.1.0 adds direct Daisy or Teensy support Lite or Tiny physical validation independent performance measurements or another major loader ABI sandbox recovery or DSP architecture delta
     - project: Corpsesoniq
       status: hold
-      blocker: Daisy forum post dated 2026-12-16 describes a Seed3 sampler and sequencer but promotion requires public source build or flash artifacts licence and primary project evidence
+      blocker: repository now has MIT KiCad/gerbers/BOM/CPL but still no firmware source build or flash path; require firmware and end-to-end hardware evidence
     - project: perspective-amplification/DaisyFX
       status: published_material_repeat
       blocker: wait until 2027-01-14 unless a release after v1.1.0 adds independent callback or memory measurements amp hardware validation Field build hardware revision or another major DSP storage protocol configuration or retained-audio delta
@@ -198,7 +198,10 @@ daisy_teensy_watch:
       blocker: wait until 2027-01-12 unless a new release measured CPU underrun SD throughput or latency result new hardware target independent listening or Field build appears
     - project: MarkWestbroek/MusicBrain
       status: published_material_firmware_delta
-      blocker: wait until 2027-01-12 unless a new release independent hardware or spectral measurement new target or major DSP firmware editor or audio architecture delta appears
+      blocker: wait until 2027-01-25 unless a new release independent hardware or spectral measurement new target or major DSP firmware editor or audio architecture delta appears
+    - project: aycow/seedbench
+      status: published_reference
+      blocker: wait until 2027-01-25 unless a new release adds Field or Linux support, calibrated timing against physical Seed3, improved peripheral coverage or major audio/debug architecture delta
     - project: Soundpauli/toern
       status: published_material_update
       blocker: wait until 2027-01-12 unless a new release analyzer jitter measurement new hardware target or major MIDI clock DSP storage or control architecture delta appears
@@ -382,10 +385,11 @@ daisy_teensy_watch:
     acceptance_criteria: every selected item labels software licence hardware-artifact presence hardware licence target evidence and Daisy Field status independently
     keep_or_remove_decision: validate on the next project whose firmware and hardware rights differ
   next_run_search_debt:
+    - recheck SeedBench only after a new release, Field/Linux support or hardware-calibrated timing evidence
     - recheck sdiy/daisyy-dub only after 2027-01-17 unless its hardware licence Field target independent measurement or material delay reverb routing feedback or tail blocker resolves
     - recheck SandroGrassia/LILLA_Pitch_Shift only after 2027-01-17 unless the GPL or PJRC compatibility question resolves or a new measured target or major FFT PSRAM I2S scheduling delta appears
     - recheck JackMechem/open-stomp-firmware only after 2027-01-17 unless a direct Daisy or Teensy target Lite or Tiny hardware validation independent performance result or major loader sandbox recovery or DSP delta appears
-    - keep Corpsesoniq on HOLD until public source build or flash assets licence and primary project evidence appear
+    - keep Corpsesoniq on HOLD until firmware source/build/flash path and end-to-end hardware validation appear; its MIT carrier-board files alone do not complete the instrument
     - preserve HFBK GitLab as a distinct alternative-host lane and do not equate hardware files with an open-hardware licence
     - recheck jimbattin/bad_tape only after 2027-01-08 unless its explicit material-delta blocker resolves
     - recheck Ladraple0paopao/EDES301 only after 2027-01-13 unless a release binary isolated or wireless body-interface revision quantitative audio or latency result Field build or major sensor DSP transport or effects delta appears; retain the battery-only or USB-isolation safety caveat
@@ -453,6 +457,18 @@ daisy_teensy_watch:
     - keep curiosa/sereia stale until Codeberg shows a post-overlap event; latest verified commit remains 2026-06-16
     - treat oikoaudio/oikoaudio as cross-stream published on 2026-11-04 and do not repeat without a material delta
   note: forum aggregator index and relative activity remain discovery-only; fork and continuation lineages share anti-repeat scope; partial UI updates qualify only with build memory budget audio invariants and explicit hardware caveats; verify canonical event date source build licence release hardware and Field target evidence on primary pages
+
+  last_run_review_2026_12_26:
+    searches: Daisy forum Projects/Examples; PJRC Audio Projects and related threads; GitHub releases/commits; Altstrument recent/device index; primary project pages
+    discoveries: MusicBrain fw 0.5.123/.124/.125; SeedBench v0.1.0-alpha.1; Corpsesoniq hardware repo rechecked and held
+    ranked: 2
+    lanes: MusicBrain STRONG_PASS; SeedBench REF_PASS
+    hardware_builds: not_run
+    emulator_builds: not_run
+    PJRC_status: thread-specific Exa retrieval available; no new Teensy audio source/release verified beyond MusicBrain
+    blockers: SeedBench timing model uncalibrated; Corpsesoniq firmware source/build absent
+    anti_repeat: MusicBrain repeat authorized by material firmware delta; SeedBench new resource
+    next_run: recheck SeedBench only after new release or hardware-calibrated timing; Corpsesoniq after firmware/build publication
 
 weekly_analog:
   active_focus: open_source_analog_and_mixed_signal_audio_hardware
@@ -707,16 +723,5 @@ weekly_analog:
     - follow the 2026-09 Hackaday student synth only after original circuit source is published
     - extend SSI2140/SSI2190 filter discovery through non-GitHub project hubs and manufacturer evaluation-board derivatives
   note: >
-    Two ranked watch entries were persisted (MusicBrain STRONG_PASS, SeedBench REF_PASS). No hardware build, emulator build, simulation, or electrical measurements were performed.
+    Zero ranked items is intentional; no publication tracker rows or selected-project rows were added. No hardware build, simulation, or electrical measurements were performed.
 
-  last_run_review_2026_12_26:
-    searches: Daisy forum Projects/Examples; PJRC Audio Projects and related threads; GitHub releases/commits; Altstrument recent/device index; primary project pages
-    discoveries: MusicBrain fw 0.5.123/.124/.125; SeedBench v0.1.0-alpha.1; Corpsesoniq hardware repo rechecked and held
-    ranked: 2
-    lanes: MusicBrain STRONG_PASS; SeedBench REF_PASS
-    hardware_builds: not_run
-    emulator_builds: not_run
-    PJRC_status: thread-specific Exa retrieval available; no new Teensy audio source/release verified beyond MusicBrain
-    blockers: SeedBench timing model uncalibrated; Corpsesoniq firmware source/build absent
-    anti_repeat: MusicBrain repeat authorized by material firmware delta; SeedBench new resource
-    next_run: recheck SeedBench only after new release or hardware-calibrated timing; Corpsesoniq after firmware/build publication
