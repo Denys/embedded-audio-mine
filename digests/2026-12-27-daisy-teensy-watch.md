@@ -149,4 +149,4 @@ Per il nostro firmware: tenere il DSP indipendente dalla board e trattare callba
 - [Secret on Legio](https://github.com/Eight4aWish/eurorack_daisy_patch_init/tree/main/legio_chaos): nuovo target H750 con core DSP condiviso e separazione compiler flags; build e host tests presenti, ma non ancora provato su hardware.
 - **Riutilizzo pratico:** isolare BSP/controlli dal core DSP e testare le guardie numeriche sotto le opzioni compiler effettive.
 - **Limiti:** Csound richiede dipendenze esterne e ha circa 20 ms di round-trip dichiarati; Legio non ha ancora validazione fisica; nessun target Daisy Field.
-- **Persistenza:** PR e verifica post-merge da completare prima di dichiarare il digest archiviato.
+- **Persistenza:** PR #84 merged; main verificato sul merge commit `31296a8b`. Nessun CI configurato.
