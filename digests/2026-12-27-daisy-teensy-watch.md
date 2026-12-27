@@ -125,14 +125,6 @@ Per il nostro firmware: tenere il DSP indipendente dalla board e trattare callba
 - **Corpsesoniq:** hardware source disponibile ma firmware/build path ancora non pubblicati.
 - **Teensy Audio Guestbook / multi-zone controller:** thread recenti, nessun firmware source/release nuovo verificato.
 
-## TL;DR
-
-- [BluemchenCsound v1.0.0](https://github.com/TetsuyaMiwa/bluemchen-csound/releases/tag/v1.0.0): Csound 7 su Daisy Seed/kxmx_bluemchen con audio stereo, CV, MIDI, OLED e microSD; build DFU documentata. Utile come BSP e riferimento di prototipazione, non come motore real-time per il Multi-Delay.
-- [Secret on Legio](https://github.com/Eight4aWish/eurorack_daisy_patch_init/tree/main/legio_chaos): nuovo target H750 con core DSP condiviso e separazione compiler flags; build e host tests presenti, ma non ancora provato su hardware.
-- **Riutilizzo pratico:** isolare BSP/controlli dal core DSP e testare le guardie numeriche sotto le opzioni compiler effettive.
-- **Limiti:** Csound richiede dipendenze esterne e ha circa 20 ms di round-trip dichiarati; Legio non ha ancora validazione fisica; nessun target Daisy Field.
-- **Persistenza:** PR e verifica post-merge da completare prima di dichiarare il digest archiviato.
-
 ## Prompt improvement for next run
 
 - Migliorato: discovery incrociata forum → repo → release/commit ha trovato un progetto Csound a bassa visibilità e un target port significativo, nonostante nessuna nuova release Teensy.
@@ -150,3 +142,11 @@ Per il nostro firmware: tenere il DSP indipendente dalla board e trattare callba
 6. Q6 Hardware: A firmware-first; B EDA/BOM; C entrambe.
 7. Q7 Output: A breve; B più analisi DSP; C più note elettroniche.
 8. Q8 Discovery: A Daisy forum; B PJRC; C alternative hosts; D siti personali e release indexes.
+
+## TL;DR
+
+- [BluemchenCsound v1.0.0](https://github.com/TetsuyaMiwa/bluemchen-csound/releases/tag/v1.0.0): Csound 7 su Daisy Seed/kxmx_bluemchen con audio stereo, CV, MIDI, OLED e microSD; build DFU documentata. Utile come BSP e riferimento di prototipazione, non come motore real-time per il Multi-Delay.
+- [Secret on Legio](https://github.com/Eight4aWish/eurorack_daisy_patch_init/tree/main/legio_chaos): nuovo target H750 con core DSP condiviso e separazione compiler flags; build e host tests presenti, ma non ancora provato su hardware.
+- **Riutilizzo pratico:** isolare BSP/controlli dal core DSP e testare le guardie numeriche sotto le opzioni compiler effettive.
+- **Limiti:** Csound richiede dipendenze esterne e ha circa 20 ms di round-trip dichiarati; Legio non ha ancora validazione fisica; nessun target Daisy Field.
+- **Persistenza:** PR e verifica post-merge da completare prima di dichiarare il digest archiviato.
