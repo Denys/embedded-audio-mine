@@ -470,6 +470,31 @@ daisy_teensy_watch:
     anti_repeat: MusicBrain repeat authorized by material firmware delta; SeedBench new resource
     next_run: recheck SeedBench only after new release or hardware-calibrated timing; Corpsesoniq after firmware/build publication
 
+
+  last_run_review_2026_12_27:
+    searches: 4 Exa query families across Daisy forum, PJRC, GitHub/releases and low-SEO index
+    ranked: 2
+    evidence: BluemchenCsound v1.0.0 source/build/license; Legio target commit and host-test source
+    held: Secret v1.3.0 release date 2026-12-17; STR500 last commit 2026-12-11; Corpsesoniq firmware absent; PJRC recent threads lack firmware delta
+    build_and_hardware: not_run_by_monitor
+    feedback: no explicit answers; no durable rule changes
+  selected_this_run:
+    - project: TetsuyaMiwa/bluemchen-csound
+      lane: PASS
+      reason: v1_0_0_public_release_2026_12_26_Csound7_Daisy_BSP_audio_CV_MIDI_OLED_SD_build_DFU
+      repeat_block_until: 2027-01-26
+    - project: Eight4aWish/eurorack_daisy_patch_init
+      lane: REF_PASS
+      reason: commit_a28419e_2026_12_26_adds_Legio_target_shared_chaos_core_and_compiler_flag_split
+      repeat_block_until: 2027-01-26
+  recheck_queue:
+    - project: TetsuyaMiwa/bluemchen-csound
+      status: published_watch
+      blocker: wait until 2027-01-26 unless a new release adds reproducible Linux/Windows build, measured callback jitter/underrun/latency, SD/OLED stress results or another hardware target
+    - project: Eight4aWish/eurorack_daisy_patch_init
+      status: published_watch
+      blocker: wait until 2027-01-26 unless Legio is physically tested, a release binary appears, load/timing measurements are published or a new target/DSP feature lands
+
 weekly_analog:
   active_focus: open_source_analog_and_mixed_signal_audio_hardware
   latest_digest_date: 2026-12-14
@@ -724,28 +749,3 @@ weekly_analog:
     - extend SSI2140/SSI2190 filter discovery through non-GitHub project hubs and manufacturer evaluation-board derivatives
   note: >
     Zero ranked items is intentional; no publication tracker rows or selected-project rows were added. No hardware build, simulation, or electrical measurements were performed.
-
-
-  last_run_review_2026_12_27:
-    searches: 4 Exa query families across Daisy forum, PJRC, GitHub/releases and low-SEO index
-    ranked: 2
-    evidence: BluemchenCsound v1.0.0 source/build/license; Legio target commit and host-test source
-    held: Secret v1.3.0 release date 2026-12-17; STR500 last commit 2026-12-11; Corpsesoniq firmware absent; PJRC recent threads lack firmware delta
-    build_and_hardware: not_run_by_monitor
-    feedback: no explicit answers; no durable rule changes
-  selected_this_run:
-    - project: TetsuyaMiwa/bluemchen-csound
-      lane: PASS
-      reason: v1_0_0_public_release_2026_12_26_Csound7_Daisy_BSP_audio_CV_MIDI_OLED_SD_build_DFU
-      repeat_block_until: 2027-01-26
-    - project: Eight4aWish/eurorack_daisy_patch_init
-      lane: REF_PASS
-      reason: commit_a28419e_2026_12_26_adds_Legio_target_shared_chaos_core_and_compiler_flag_split
-      repeat_block_until: 2027-01-26
-  recheck_queue:
-    - project: TetsuyaMiwa/bluemchen-csound
-      status: published_watch
-      blocker: wait until 2027-01-26 unless a new release adds reproducible Linux/Windows build, measured callback jitter/underrun/latency, SD/OLED stress results or another hardware target
-    - project: Eight4aWish/eurorack_daisy_patch_init
-      status: published_watch
-      blocker: wait until 2027-01-26 unless Legio is physically tested, a release binary appears, load/timing measurements are published or a new target/DSP feature lands
