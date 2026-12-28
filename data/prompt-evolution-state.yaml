@@ -766,6 +766,12 @@ daisy_teensy_watch:
     hold:
       - darrenji/hmsl-daisy
     no_new_teensy_release: true
+    persistence:
+      primary_pr: 86
+      correction_pr: 87
+      status: merged_and_verified
+      main_sha: 2b4d4a65e78645da51c677a5a4d646d6a91799ff
+      ci_checks: none_configured
     next_run_search_debt:
       - Recheck OndaKit when the public app opens in January; inspect source export, app license, generated firmware and board-specific tests.
       - Recheck DaisyBench for a Field profile, CI coverage and physical audio/timing comparison; do not equate host shim timing with MCU timing.
