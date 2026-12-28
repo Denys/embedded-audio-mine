@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: 2026-12-26
+last_updated: 2026-12-28
 
 shared:
   anti_repeat_window_days: 30
@@ -749,3 +749,25 @@ weekly_analog:
     - extend SSI2140/SSI2190 filter discovery through non-GitHub project hubs and manufacturer evaluation-board derivatives
   note: >
     Zero ranked items is intentional; no publication tracker rows or selected-project rows were added. No hardware build, simulation, or electrical measurements were performed.
+
+ 
+daisy_teensy_watch:
+  latest_digest_date: 2026-12-28
+  explicit_questionnaire_answers: {}
+  last_run_review:
+    profile: task_specific_daisy_teensy_watch
+    previous_scan_main: fd8f5c8db08d9f41e3074cf4672477a1e9ebe6fe
+    previous_scan_utc: 2026-12-27T03:16:28Z
+    cutoff_date: 2026-11-28
+    promoted:
+      - code-alt/DaisyBench
+    watch:
+      - StubeMusic/OndaKit
+    hold:
+      - darrenji/hmsl-daisy
+    no_new_teensy_release: true
+    next_run_search_debt:
+      - Recheck OndaKit when the public app opens in January; inspect source export, app license, generated firmware and board-specific tests.
+      - Recheck DaisyBench for a Field profile, CI coverage and physical audio/timing comparison; do not equate host shim timing with MCU timing.
+      - Recheck hmsl-daisy only after exact LICENSE terms are recovered and a post-2026-12-27 material delta appears.
+      - Continue PJRC Audio Projects search despite degraded direct retrieval; require release/source evidence, not reply dates.
