@@ -93,7 +93,7 @@ Valore: graph-to-C++ e preview DSP browser sono pertinenti a un futuro workflow 
 
 [Repository](https://gitlab.com/darrenji/hmsl-daisy) · [commit history](https://gitlab.com/darrenji/hmsl-daisy/-/commits/main).
 
-Firmware live-codable HMSL/pForth per Daisy Patch e Hermetic Alchemy Lab V2: scheduler sincronizzato al sample counter, MIDI sample-accurate, synth 8 voci, filtri SVF/ladder, CV/gate, SD e test host/HIL. Guida: `make selftest`, `make BOARD=patch|alchemy`, bootloader e `make flash`. I commit più recenti visibili arrivano al 24 dicembre, prima dello scan del 27; progetto Eurorack e file LICENSE non recuperato direttamente. Aggiunto alla source registry come lead, non pubblicato.
+Firmware live-codable HMSL/pForth per Daisy Patch e Hermetic Alchemy Lab V2: scheduler sincronizzato al sample counter, MIDI sample-accurate, synth 8 voci, filtri SVF/ladder, CV/gate, SD e test host/HIL. Guida: `make selftest`, `make BOARD=patch|alchemy`, bootloader e `make flash`. I commit più recenti visibili arrivano al 24 dicembre, prima dello scan del 27; progetto Eurorack e file LICENSE non recuperato direttamente. La riga esistente nella source registry è stata aggiornata come lead da rivalutare; non pubblicato.
 
 ### Altri esclusi
 
@@ -109,7 +109,7 @@ Firmware live-codable HMSL/pForth per Daisy Patch e Hermetic Alchemy Lab V2: sch
 - Famiglie query: forum topic/section; release e commit; repo/manifest/build/licenze; toolchain/emulator/host-test; firmware non-GitHub.
 - Candidate pool: DaisyBench, OndaKit, hmsl-daisy, SeedBench, Daisy Seed IDE, DaisyPatcher, MusicBrain, PZD, BluemchenCsound, Secret/Legio, Corpsesoniq, DaisyPodUsbAudio, USB Audio Toy, MicroDexed, gen-dsp.
 - Revalidati: Daisy Projects, PJRC Audio Projects, Altstrument recent, OndaKit. PJRC retrieval resta degradato/incoerente; la ricerca indicizzata non ha prodotto nuova release Teensy qualificata.
-- Source registry: aggiunti DaisyBench e hmsl-daisy; aggiornate revalidation Daisy forum, PJRC, Altstrument e OndaKit.
+- Source registry: aggiunto DaisyBench; revalidata la riga esistente hmsl-daisy; aggiornate le voci Daisy forum, PJRC, Altstrument e OndaKit.
 - Stop rule: batch indipendenti aggiuntivi senza un secondo candidato con evento post-scan e artefatti sufficienti.
 - Search debt: OndaKit dopo apertura pubblica; hmsl-daisy solo con licenza recuperata e delta post-27 dicembre; DaisyBench dopo profilo Field o test/CI multipiattaforma.
 
