@@ -113,6 +113,13 @@ Firmware live-codable HMSL/pForth per Daisy Patch e Hermetic Alchemy Lab V2: sch
 - Stop rule: batch indipendenti aggiuntivi senza un secondo candidato con evento post-scan e artefatti sufficienti.
 - Search debt: OndaKit dopo apertura pubblica; hmsl-daisy solo con licenza recuperata e delta post-27 dicembre; DaisyBench dopo profilo Field o test/CI multipiattaforma.
 
+## GitHub persistence
+
+- PR [#86](https://github.com/Denys/embedded-audio-mine/pull/86) merged: digest, publication log, selected references, common anti-repeat index, source registry and monitor state.
+- PR [#87](https://github.com/Denys/embedded-audio-mine/pull/87) merged: correction of the pre-existing hmsl-daisy source-registry row and digest provenance; duplicate removed.
+- Post-merge main synchronized and reread. Final main commit: `2b4d4a65e78645da51c677a5a4d646d6a91799ff`. Digest TL;DR, publication/selection rows, anti-repeat rows and single hmsl-daisy source row verified.
+- No CI checks are configured. Self-review comments submitted on both PRs; no firmware build, simulation or hardware flash performed by this monitor.
+
 ## Prompt improvement for next run
 
 - Distinguere ELF/Renode, shim host C++ e test HIL: non chiamarli tutti “emulatori”.
@@ -128,4 +135,4 @@ Firmware live-codable HMSL/pForth per Daisy Patch e Hermetic Alchemy Lab V2: sch
 - **Riutilizzo:** board/pin preflight e test host deterministici per controlli Multi-Delay; mantenere Daisy Field come verifica reale di timing/audio.
 - **Teensy:** nessuna nuova release qualificata dopo lo scan precedente; MusicBrain non ripetuto.
 - **Limiti:** shim host non cycle-accurate; ERC non è SPICE/EMC; hmsl-daisy Eurorack e licenza irrisolta.
-- **Persistenza:** PR in corso; merge e verifica da dichiarare solo dopo review e sync post-merge.
+- **Persistenza:** PR #86 e correzione PR #87 merged; main riletto e verificato a `2b4d4a65e78645da51c677a5a4d646d6a91799ff`; nessun CI configurato.
