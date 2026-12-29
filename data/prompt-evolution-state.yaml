@@ -802,8 +802,12 @@ daisy_teensy_watch:
     persistence:
       branch: watch/daisy-teensy-2026-12-29
       base_main_sha: 2d96e42f764eeb4595ecfe6aa9283a239005cbff
-      status: pr_open_self_review_in_progress
-      pull_request: 89
+      status: merged_and_verified
+      primary_pr: 89
+      main_sha: f12e26ef1dca3e930ab8eef7c1e0fa1877fb6400
+      self_review: complete
+      copilot_review: unavailable_quota
+      ci_checks: none_configured
       ci_checks: none_configured
     next_run_search_debt:
       - Recheck OndaKit after public app opens in January; inspect generated source, app license, build and hardware tests.
