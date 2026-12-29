@@ -107,4 +107,4 @@ Discovery was separated into Daisy Community Projects/Examples, PJRC Audio Proje
 - **D-TRK v2.5.0:** Teensy 4.1 HEX, direct SamplePicker/SONG controls and signal-gated HP-TPDF on live output; useful for final-output dither experiments, not the floating feedback loop.
 - **Highest practical reuse:** DaisyBench starter regression fixtures; SeedBench relative callback profiling; D-TRK's bit-exact offline vs dithered real-time output split.
 - **Limitations:** no physical Daisy Field validation; SeedBench calibration scope is narrow; D-TRK has no new quantitative audio/CPU benchmark; microDrumSampler remains HOLD.
-- **GitHub persistence:** PR #89 is open from `watch/daisy-teensy-2026-12-29`; self-review is in progress, merge and post-merge main verification are pending at this revision.
+- **GitHub persistence:** PR #89 merged; post-merge main sync and six-file verification completed at `f12e26ef1dca3e930ab8eef7c1e0fa1877fb6400`. No CI is configured. Self-review completed; Copilot review was unavailable because the review quota was exhausted.
