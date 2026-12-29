@@ -808,7 +808,6 @@ daisy_teensy_watch:
       self_review: complete
       copilot_review: unavailable_quota
       ci_checks: none_configured
-      ci_checks: none_configured
     next_run_search_debt:
       - Recheck OndaKit after public app opens in January; inspect generated source, app license, build and hardware tests.
       - Recheck DaisyBench for physical Pod comparison, Field profile and CI coverage; never equate host shim timing with MCU timing.
