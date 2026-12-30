@@ -194,7 +194,7 @@ daisy_teensy_watch:
       plausible_candidates_reviewed: 15
       additional_lanes_after_shortlist: 3
       reusable_source_pages_added_or_updated: 22
-      stop_rule: "Two additional independent search lanes after the first shortlist; remaining PJRC direct retrieval remains degraded and no further qualifying Teensy artifact emerged."
+      stop_rule: "Three additional independent search lanes after the first shortlist; remaining PJRC direct retrieval remains degraded and no further qualifying Teensy artifact emerged."
     candidate_pool_reviewed:
       - Eight4aWish/eurorack_daisy_patch_init
       - Peteranthony1st/PZD-Daisy-Pod-Groovebox
@@ -211,7 +211,6 @@ daisy_teensy_watch:
       - palmerr23/Teensy8x8AudioBoard
       - positionhigh/MicroDexed-touch
       - palmerr23/control_TLV320AIC3104
-      - palmerr23/Teensy8x8AudioBoard
     promoted:
       - Eight4aWish/eurorack_daisy_patch_init: "Material repeat: Joy on Legio v1.0.0, 48 Braids models, 96 kHz/24 samples, released 2026-12-28."
       - Peteranthony1st/PZD-Daisy-Pod-Groovebox: "Material repeat: v4.3.4/v4.3.5; VoiceGuard/NoteQueue overload management, chord mode, wet/dry print, sampler voices."
