@@ -142,7 +142,7 @@
 
 ## FOUNDATION_UPDATE — Teensyduino 1.63 Beta #1
 
-Il forum PJRC ha elencato Teensyduino 1.63 Beta #1 il 29 dicembre (visualizzazione forum: 22:30). La pagina ufficiale di download continua però a indicare 1.62 e il corpo dell'annuncio/pacchetto beta non è stato recuperato. Nessun cambiamento specifico dell'Audio Library è quindi verificato: watch-only, non una release promossa. [PJRC forum](https://forum.pjrc.com/index.php?threads/teensyduino-1-63-beta-1.78231/) · [Download ufficiale](https://www.pjrc.com/teensy/td_download.html).
+Il forum PJRC ha elencato il thread Teensyduino 1.63 Beta #1 il 29 dicembre (visualizzazione forum: 22:30); una risposta è comparsa il 30 dicembre alle 03:37. La pagina ufficiale di download continua però a indicare 1.62 e il corpo dell'annuncio/pacchetto beta non è stato recuperato. Nessun cambiamento specifico dell'Audio Library è quindi verificato: watch-only, non una release promossa. [PJRC forum](https://forum.pjrc.com/index.php?goto/post=&id=194721) · [Download ufficiale](https://www.pjrc.com/teensy/td_download.html).
 
 ## Search audit
 
