@@ -771,7 +771,6 @@ daisy_teensy_watch:
       - pjrc.com
       - reverbose.com
       - thefirmwarehub.com
-      - hackaday.io
       - eight4awish.com
     source_classes:
       - code_repository_and_release_hosts
@@ -786,8 +785,8 @@ daisy_teensy_watch:
       - independent firmware indexes and alternative-host cross-check
       - exact candidate commit/release and build-artifact verification
     search_profile_audit:
-      domains: 11
-      non_github_domains: 10
+      domains: 10
+      non_github_domains: 9
       source_classes: 5
       query_families: 5
       plausible_candidates_reviewed: 15
