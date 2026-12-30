@@ -792,7 +792,7 @@ daisy_teensy_watch:
       query_families: 5
       plausible_candidates_reviewed: 15
       additional_lanes_after_shortlist: 3
-      reusable_source_pages_added_or_updated: 22
+      reusable_source_pages_added_or_updated: 23
       stop_rule: "Three additional independent search lanes after the first shortlist; remaining PJRC direct retrieval remains degraded and no further qualifying Teensy firmware release emerged."
     candidate_pool_reviewed:
       - Eight4aWish/eurorack_daisy_patch_init
