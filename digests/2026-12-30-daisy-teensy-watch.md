@@ -121,7 +121,7 @@
 **Caveat importanti**
 - Nessun tag/release package verificato. Le versioni sono incoerenti: README dice V1.5, header dichiara V1.6 January 2027, library.properties resta 1.2.0.
 - Il file LICENSE radice è GPL-3.0, mentre i commenti nei sorgenti dichiarano MIT. Trattare come GPL-3.0 finché l'autore non chiarisce per iscritto.
-- Le funzioni runtime scrivono direttamente i bit di power nei registri; non implementano da sole una sequenza esplicita di mute/soft-step per transizioni a caldo. Il codice di enableCodec documenta la sequenza corretta di startup, ma l'esempio dimostra soprattutto lo spegnimento iniziale. Prima di usarle in produzione servono test di pop/transienti, tempi di stabilizzazione e corrente sul target reale.
+- Le funzioni runtime scrivono direttamente i bit di power nei registri; non implementano da sole una sequenza esplicita di mute/soft-step per transizioni a caldo. Il codice di enableCodec documenta la sequenza corretta di startup, ma l'esempio dimostra soprattutto lo spegnimento iniziale. Il mapping dei bit è coerente con TI TLV320AIC3104 datasheet Rev G: Page 0 R19-D2 (ADC L), R22-D2 (ADC R), R37-D7/D6 (DAC L/R). Prima di usarle in produzione servono test di pop/transienti, tempi di stabilizzazione e corrente sul target reale.
 
 ## 5. Altri candidati e decisioni
 
@@ -147,12 +147,12 @@ Il forum PJRC ha elencato il thread Teensyduino 1.63 Beta #1 il 29 dicembre (vis
 ## Search audit
 
 - Profilo: daily_broad.
-- Domini: 10; 9 non-GitHub.
+- Domini: 11; 10 non-GitHub.
 - Classi: repository/release host, forum specialistici, pagine di progetto/build, indici firmware, pagine vendor/community.
 - Famiglie di query: Daisy Projects/Examples; PJRC Audio Projects; GitHub releases/commits; indici indipendenti/alternative host; verifica esatta di commit, licenza, build e asset.
 - Candidate pool: 15 progetti plausibili.
 - Dopo la prima shortlist: tre ulteriori corsie indipendenti (Legio/Braids, PZD release/source e Teensy codec power-driver).
-- Fonti riutilizzabili aggiunte/aggiornate nel registry: 23.
+- Fonti riutilizzabili aggiunte/aggiornate nel registry: 24.
 - Stop rule: due corsie aggiuntive non hanno prodotto ulteriori candidati Teensy qualificati; PJRC direct retrieval rimane degradata.
 
 ## Prompt improvement for next run
