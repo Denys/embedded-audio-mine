@@ -854,7 +854,7 @@ daisy_teensy_watch:
       - "Non-interactive run: questionnaire omitted and no feedback inferred; explicit questionnaire answers remain empty."
     next_run_search_debt:
       - "Recheck OndaKit after public app opens in January; inspect generated C++ source, app licence, build and hardware tests."
-      - "Recheck DaisyBench for a tagged v0.1.7 package/v0.1.8, physical Pod comparison, Field profile and CI coverage."
+      - "Recheck DaisyBench for v0.1.8, physical Pod comparison, Field profile and CI coverage."
       - "Recheck Joy on Legio only after a documented physical test, measured CPU/latency, a new DSP target or a new firmware release."
       - "Recheck PZD only after v4.3.6 or a new measurement/hardware/DSP delta; preserve PolyForm Noncommercial warning."
       - "Recheck TLV320AIC3104 after a tagged release/version metadata fix and licence clarification; verify runtime ADC/DAC power transitions are muted/soft-stepped and measure current/pop transients on hardware."
