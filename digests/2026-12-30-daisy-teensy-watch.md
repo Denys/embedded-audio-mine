@@ -97,7 +97,33 @@
 
 **Caveat:** commit e versione sorgente 0.1.7 verificati, ma non ho trovato un asset GitHub v0.1.7 corrispondente; il pacchetto binario precedente è v0.1.6. I modelli sono simulazioni funzionali, non SPICE, non prove di accuratezza analogica/EMC e non timing MCU. Nessun profilo Field.
 
-## 4. Altri candidati e decisioni
+## 4. Teensy TLV320AIC3104 control driver — ADC/DAC power gating
+
+**Lane: REF_PASS · nuovo aggiornamento community Teensy**
+
+- [Repository](https://github.com/palmerr23/control_TLV320AIC3104)
+- [Commit 1e494392](https://github.com/palmerr23/control_TLV320AIC3104/commit/1e49439290b7f6ebb327c81533d3447621663fe6), 28 dicembre 2026, 01:00:31 UTC.
+- [Driver source](https://github.com/palmerr23/control_TLV320AIC3104/blob/1e49439290b7f6ebb327c81533d3447621663fe6/src/control_tlv320aic3104.cpp) · [Header](https://github.com/palmerr23/control_TLV320AIC3104/blob/1e49439290b7f6ebb327c81533d3447621663fe6/src/control_tlv320aic3104.h) · [Test sketch](https://github.com/palmerr23/control_TLV320AIC3104/blob/1e49439290b7f6ebb327c81533d3447621663fe6/examples/ADC_DAC_power/ADC_DAC_power.ino) · [LICENSE](https://github.com/palmerr23/control_TLV320AIC3104/blob/1e49439290b7f6ebb327c81533d3447621663fe6/LICENSE).
+
+**Delta materiale:** aggiunte le API ADCpower() e DACpower() per impostare lo stato di default prima di begin() e per disabilitare/abilitare un ADC o DAC per canale e codec dopo enable(). L'esempio ADC_DAC_power usa quattro codec in modalità TDM 8x8 e prova lo spegnimento globale o del canale 0.
+
+**Numeri dichiarati dall'autore:** circa 5 mA risparmiati per canale DAC (40 mA per gli otto DAC della board) e circa 2 mA per canale ADC (15 mA per board). Il README indica una corrente di circa 235 mA per Teensy 4 + una board 8x8 con tutte le funzioni attive e senza carico DAC. Sono valori riportati dall'autore, non misure indipendenti.
+
+**Hardware**
+- Driver per TI TLV320AIC3104 stereo CODEC; la board companion usa quattro CODEC e mux I²C PCA9546, con TDM 8x8 e due board impilabili per 16x16.
+- [Hardware repository](https://github.com/palmerr23/Teensy8x8AudioBoard): Main Board Rev M, PADS netlist, Gerber/PCBA e wing board KiCad; hardware CC0 e certificazione OSHWA AU000022.
+- Il README segnala che i BOM dei wing sono indicativi; la main board richiede montaggio dei connettori e, se non si usano i wing, i condensatori di accoppiamento devono essere previsti nell'implementazione.
+
+**Build/riuso**
+- Compatibilità dichiarata: Arduino 4.x con Teensyduino 1.59+ e TDMA driver fornito; supporto OpenAudioLib F32 salvo i driver USB F32.
+- Per il Multi-Delay è un riferimento solo se si usa un TLV320AIC3104: power gating di canali inutilizzati e budget di corrente. Il pattern è utile anche per pensare a power domains e startup/shutdown ordinati, ma non è codice direttamente portabile sul nostro hardware.
+
+**Caveat importanti**
+- Nessun tag/release package verificato. Le versioni sono incoerenti: README dice V1.5, header dichiara V1.6 January 2027, library.properties resta 1.2.0.
+- Il file LICENSE radice è GPL-3.0, mentre i commenti nei sorgenti dichiarano MIT. Trattare come GPL-3.0 finché l'autore non chiarisce per iscritto.
+- Le funzioni runtime scrivono direttamente i bit di power nei registri; non implementano da sole una sequenza esplicita di mute/soft-step per transizioni a caldo. Il codice di enableCodec documenta la sequenza corretta di startup, ma l'esempio dimostra soprattutto lo spegnimento iniziale. Prima di usarle in produzione servono test di pop/transienti, tempi di stabilizzazione e corrente sul target reale.
+
+## 5. Altri candidati e decisioni
 
 | Candidato | Decisione | Motivo |
 |---|---|---|
@@ -108,21 +134,25 @@
 | MusicBrain | Anti-repeat | Ultimo aggiornamento già rappresentato nello stato pubblicato; nessun nuovo delta qualificato. |
 | STR500-stringSampler | HOLD | Ultimo commit primario 11 dicembre (Update _str500_maincode.pd); non è un evento nuovo del 29–30 dicembre. |
 | microDrumSampler | HOLD | Articolo PJRC recente, ma sorgente ferma al 5 gennaio 2026 e nessun build/flash o PCB/schematic editabile verificato. |
-| Teensy 8x8/16x16 | HOLD | Il thread PJRC canonico è del 2024; attività dell'indice non prova un aggiornamento. |
+| Teensy 8x8/16x16 thread | HOLD | Il thread PJRC canonico parte dal 2024 e l'attività dell'indice da sola non è un delta; il commit separato TLV320AIC3104 del 28 dicembre è promosso come aggiornamento driver. |
 | OndaKit | WATCH | Attendere app pubblica e verificare C++ generato, licenza e build reale. |
-| Teensyduino 1.60 | Non promosso | Release PJRC del 18 febbraio 2026, non nuova in questa scansione; nessun nuovo aggiornamento audio specifico. |
+| Teensyduino 1.60 | Non promosso | Release PJRC del 18 febbraio 2026, non nuova in questa scansione. Teensyduino 1.63 Beta #1 è un annuncio nuovo ma senza pacchetto/changelog accessibile; nessun delta Audio Library verificato. |
 
-**Teensy:** nessuna nuova release community Teensy 4.x qualificata in questo run. La ricerca forum PJRC è stata eseguita separatamente; la retrieval diretta del forum resta degradata, quindi non deduco assenza assoluta da una pagina cache.
+**Teensy:** nessuna nuova release firmware community Teensy 4.x; il driver TLV320AIC3104 sopra è un aggiornamento community qualificato. La retrieval diretta PJRC resta degradata, ma la ricerca ha verificato la discussione 8x8/16x16 e il commit driver separatamente.
+
+## FOUNDATION_UPDATE — Teensyduino 1.63 Beta #1
+
+Il forum PJRC ha elencato Teensyduino 1.63 Beta #1 il 29 dicembre (visualizzazione forum: 22:30). La pagina ufficiale di download continua però a indicare 1.62 e il corpo dell'annuncio/pacchetto beta non è stato recuperato. Nessun cambiamento specifico dell'Audio Library è quindi verificato: watch-only, non una release promossa. [PJRC forum](https://forum.pjrc.com/index.php?threads/teensyduino-1-63-beta-1.78231/) · [Download ufficiale](https://www.pjrc.com/teensy/td_download.html).
 
 ## Search audit
 
 - Profilo: daily_broad.
-- Domini: 9; 8 non-GitHub.
+- Domini: 11; 10 non-GitHub.
 - Classi: repository/release host, forum specialistici, pagine di progetto/build, indici firmware, pagine vendor/community.
 - Famiglie di query: Daisy Projects/Examples; PJRC Audio Projects; GitHub releases/commits; indici indipendenti/alternative host; verifica esatta di commit, licenza, build e asset.
-- Candidate pool: 14 progetti plausibili.
-- Dopo la prima shortlist: due ulteriori corsie indipendenti (Legio/Braids e PZD release/source).
-- Fonti riutilizzabili aggiunte/aggiornate nel registry: 9.
+- Candidate pool: 15 progetti plausibili.
+- Dopo la prima shortlist: tre ulteriori corsie indipendenti (Legio/Braids, PZD release/source e Teensy codec power-driver).
+- Fonti riutilizzabili aggiunte/aggiornate nel registry: 22.
 - Stop rule: due corsie aggiuntive non hanno prodotto ulteriori candidati Teensy qualificati; PJRC direct retrieval rimane degradata.
 
 ## Prompt improvement for next run
@@ -142,6 +172,7 @@ PR e verifica post-merge saranno registrati dopo il review/merge; questo digest 
 - **Joy on Legio v1.0.0:** 48 modelli Braids a 96 kHz/24 campioni, BIN riproducibile e host test; interessante come porting DSP con BSP separato, ma Legio non è Field.
 - **PZD v4.3.5:** Chord mode, dry/wet print e VoiceGuard/NoteQueue; il pattern di overload management è il riuso DSP più forte, ma la licenza PolyForm Noncommercial vieta l'uso commerciale del firmware senza accordo.
 - **DaisyBench v0.1.7:** sensori, display e GPIO expanders virtuali; utile per test UI/control-surface, ma nessun asset v0.1.7 o profilo Field verificato.
-- **Teensy:** nessuna nuova release community qualificata; PJRC retrieval diretta resta degradata.
+- **Teensy TLV320AIC3104:** ADC/DAC power gating e test 8x8; l'autore dichiara 40 mA DAC + ~15 mA ADC risparmiati per board. Licenza GPLv3/MIT conflittuale e versioni incoerenti: non riutilizzare prima di chiarimento.
+- **Teensy:** nessuna nuova release firmware community; il driver TLV320AIC3104 è un aggiornamento qualificato; Teensyduino 1.63 Beta #1 è watch-only.
 - **Limiti:** nessun build/flash/hardware test eseguito dal monitor; nessuna compatibilità Field dimostrata.
 - **Persistenza:** PR ancora da aprire/revieware/mergiare; main di partenza 17dd0be5.
