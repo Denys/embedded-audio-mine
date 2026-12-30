@@ -460,7 +460,7 @@ daisy_teensy_watch:
 
   last_run_review_2026_12_26:
     searches: Daisy forum Projects/Examples; PJRC Audio Projects and related threads; GitHub releases/commits; Altstrument recent/device index; primary project pages
-    discoveries: MusicBrain fw 0.5.123/.124/.125; SeedBench v0.1.0-alpha.1; Corpsesoniq hardware repo rechecked and held
+    discoveries: MusicBrain fw 0.5.130/.131/.132 (CZ, CRUSH/PITCH, AY); SeedBench v0.1.0-alpha.1; Corpsesoniq hardware repo rechecked and held
     ranked: 2
     lanes: MusicBrain STRONG_PASS; SeedBench REF_PASS
     hardware_builds: not_run
@@ -791,9 +791,9 @@ daisy_teensy_watch:
       source_classes: 5
       query_families: 5
       plausible_candidates_reviewed: 15
-      additional_lanes_after_shortlist: 3
-      reusable_source_pages_added_or_updated: 24
-      stop_rule: "Three additional independent search lanes after the first shortlist; remaining PJRC direct retrieval remains degraded and no further qualifying Teensy firmware release emerged."
+      additional_lanes_after_shortlist: 4
+      reusable_source_pages_added_or_updated: 29
+      stop_rule: "Four additional independent search lanes after the first shortlist; MusicBrain v0.5.130-.132 and TLV320 driver qualified; no further community candidates emerged; PJRC direct retrieval remains degraded."
     candidate_pool_reviewed:
       - Eight4aWish/eurorack_daisy_patch_init
       - Peteranthony1st/PZD-Daisy-Pod-Groovebox
@@ -815,6 +815,7 @@ daisy_teensy_watch:
       - Peteranthony1st/PZD-Daisy-Pod-Groovebox: "Material repeat: v4.3.4/v4.3.5; VoiceGuard/NoteQueue overload management, chord mode, wet/dry print, sampler voices."
       - code-alt/DaisyBench: "Material repeat: source v0.1.7 adds sensors, displays, GPIO expanders and LCD/LED tests."
       - palmerr23/control_TLV320AIC3104: "Material repeat against Codex-weekly hard record: Dec28 ADC/DAC power gating APIs and 8x8 example; license/version conflicts."
+      - MarkWestbroek/MusicBrain: "Material repeat: stable fw-0.5.130/.131/.132 released 2026-12-29 08:45 UTC; CZ, CRUSH/PITCH and AY modules; shared C++ DSP/WASM tests; HEX path; all unflashed and Teensy CPU unmeasured."
     watch:
       - StubeMusic/OndaKit
     no_new_pjrc_audio_firmware_release: true
@@ -831,7 +832,7 @@ daisy_teensy_watch:
       - "BluemchenCsound: published 2026-12-27 and no new material delta verified."
       - "SeedBench: no new material release/measurement after alpha.2."
       - "D-TRK: no material release after v2.5.0."
-      - "MusicBrain: recent release already represented in prior published state; no new qualifying delta."
+      - "MusicBrain: material repeat authorized after 2026-12-26 publication; fw-0.5.130/.131/.132 tags and HEX assets released 2026-12-29 08:45 UTC; CZ phase distortion, CRUSH/PITCH, AY; shared C++ DSP/WASM tests; not flashed/listened or CPU-measured on Teensy."
       - "microDrumSampler: PJRC article new but source last commit 2026-01-05; no build/flash path or editable PCB/schematic."
       - "Teensy 8x8/16x16 thread: canonical thread starts 2024 and latest-listing activity alone is not a delta; the separate Dec28 TLV320AIC3104 driver commit is promoted as its own source update."
       - "OndaKit: public app not yet available; remain watch-only."
