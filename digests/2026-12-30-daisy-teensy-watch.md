@@ -175,12 +175,12 @@ Il forum PJRC ha elencato il thread Teensyduino 1.63 Beta #1 il 29 dicembre (vis
 ## Search audit
 
 - Profilo: daily_broad.
-- Domini: 8; 7 non-GitHub (community.daisy.audio, forum.pjrc.com, GitHub, Codeberg, Altstrument, Hackaday.io, pjrc.com, musicbrain.nl).
+- Domini: 11; 10 non-GitHub (community.daisy.audio, forum.pjrc.com, GitHub, Altstrument, Codeberg, musicbrain.nl, pjrc.com, Reverbose, TheFirmwareHub, eight4awish.com, TI).
 - Classi: repository/release host, forum specialistici, pagine di progetto/build, indici firmware, pagine vendor/community.
 - Famiglie di query: Daisy Projects/Examples; PJRC Audio Projects; GitHub releases/commits; indici indipendenti/alternative host; verifica esatta di commit, licenza, build e asset.
-- Candidate pool: 11 progetti plausibili (MusicBrain, DaisyBench, Joy on Legio, PZD, Daisy USB Audio Toy, OndaKit, SeedBench, D-TRK, MicroDexed Touch, microDrumSampler, Teensy 8x8/16x16).
+- Candidate pool: 15 progetti plausibili (Joy on Legio, PZD, DaisyBench, SeedBench, D-TRK, MusicBrain, Daisy USB Audio Toy, BluemchenCsound, Corpsesoniq, OndaKit, STR500-stringSampler, microDrumSampler, Teensy8x8AudioBoard, MicroDexed Touch, TLV320AIC3104 driver).
 - Dopo la prima shortlist: quattro corsie indipendenti (MusicBrain release index/GitHub tags, Legio/Braids, PZD release/source e Teensy codec power-driver).
-- Registry: aggiornate le fonti Daisy Projects/Examples, PJRC Audio Projects, Altstrument, DaisyBench release/source, Codeberg MicroDexed e MusicBrain release index; aggiunte le fonti primarie dei cinque finding e dei relativi artifact.
+- Registry: 29 pagine di fonte aggiunte/aggiornate; incluse Daisy Projects/Examples, PJRC Audio Projects, Altstrument, Reverbose, Codeberg, MusicBrain release index, DaisyBench, TI datasheet e fonti primarie dei cinque finding.
 - Stop rule: le corsie indipendenti aggiuntive non hanno prodotto altri candidati oltre ai cinque promossi; PJRC direct retrieval rimane degradata.
 
 ## Prompt improvement for next run
@@ -203,4 +203,4 @@ PR #91 aperta: [Daisy/Teensy watch 2026-12-30](https://github.com/Denys/embedded
 - **MusicBrain v0.5.130–.132:** CZ phase distortion, CRUSH sample-rate/bit-depth reduction, PITCH YIN e AY-3-8910; HEX Teensy 4.1+PSRAM e kernel C++ condivisi con WASM. Release notes: non flashato, CPU Teensy non misurata.
 - **Teensy codec:** driver TLV320AIC3104 con ADC/DAC power gating e risparmio dichiarato di 40 mA DAC + ~15 mA ADC per board; licenza GPLv3/MIT e versioni incoerenti. Teensyduino 1.63 Beta #1 resta watch-only, senza changelog/audio delta.
 - **Limiti:** nessun build/flash/hardware test eseguito dal monitor; nessuna compatibilità Field dimostrata.
-- **Persistenza:** PR #91 aperta; revisione manuale completata, merge in attesa; main di partenza 17dd0be5.
+- **Stato finale:** nessun firmware è stato buildato/flashed dal monitor; PR #91 e verifica main saranno riportate dopo il merge.
