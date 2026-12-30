@@ -172,7 +172,6 @@ PR e verifica post-merge saranno registrati dopo il review/merge; questo digest 
 - **Joy on Legio v1.0.0:** 48 modelli Braids a 96 kHz/24 campioni, BIN riproducibile e host test; interessante come porting DSP con BSP separato, ma Legio non è Field.
 - **PZD v4.3.5:** Chord mode, dry/wet print e VoiceGuard/NoteQueue; il pattern di overload management è il riuso DSP più forte, ma la licenza PolyForm Noncommercial vieta l'uso commerciale del firmware senza accordo.
 - **DaisyBench v0.1.7:** sensori, display e GPIO expanders virtuali; utile per test UI/control-surface, ma nessun asset v0.1.7 o profilo Field verificato.
-- **Teensy TLV320AIC3104:** ADC/DAC power gating e test 8x8; l'autore dichiara 40 mA DAC + ~15 mA ADC risparmiati per board. Licenza GPLv3/MIT conflittuale e versioni incoerenti: non riutilizzare prima di chiarimento.
-- **Teensy:** nessuna nuova release firmware community; il driver TLV320AIC3104 è un aggiornamento qualificato; Teensyduino 1.63 Beta #1 è watch-only.
+- **Teensy:** driver TLV320AIC3104 con ADC/DAC power gating e risparmio dichiarato di 40 mA DAC + ~15 mA ADC per board; licenza GPLv3/MIT e versioni incoerenti. Teensyduino 1.63 Beta #1 resta watch-only, senza changelog/audio delta.
 - **Limiti:** nessun build/flash/hardware test eseguito dal monitor; nessuna compatibilità Field dimostrata.
 - **Persistenza:** PR ancora da aprire/revieware/mergiare; main di partenza 17dd0be5.
