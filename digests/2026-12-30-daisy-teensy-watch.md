@@ -1,6 +1,6 @@
 # Daisy / Teensy Watch — 30 dicembre 2026
 
-**Esito:** 3 aggiornamenti qualificati, tutti repeat materiali entro la finestra di 30 giorni; nessuna nuova release Teensy community verificata.
+**Esito:** 4 aggiornamenti qualificati, tutti repeat materiali entro la finestra di 30 giorni; nessuna nuova release Teensy community verificata.
 
 - Data locale: 2026-12-30 (Europe/Zurich)
 - Cutoff anti-repeat: 2026-11-30
@@ -76,6 +76,7 @@
 
 - [Repository](https://github.com/code-alt/DaisyBench)
 - [Commit v0.1.7](https://github.com/code-alt/DaisyBench/commit/e023aff463cbd90aa6d9dbfd491ede550434eeb1), 29 dicembre 2026, 06:24:52 UTC.
+- [Release v0.1.7](https://github.com/code-alt/DaisyBench/releases/tag/v0.1.7), pubblicata 29 dicembre 2026, 06:37:54 UTC; asset `DaisyBench-0.1.7-windows.zip`, 143.5 MB.
 - [Release notes](https://github.com/code-alt/DaisyBench/blob/e023aff463cbd90aa6d9dbfd491ede550434eeb1/docs/release-notes.md) · [Part models](https://github.com/code-alt/DaisyBench/blob/e023aff463cbd90aa6d9dbfd491ede550434eeb1/crates/board-core/src/parts.rs) · [Cargo.toml](https://github.com/code-alt/DaisyBench/blob/e023aff463cbd90aa6d9dbfd491ede550434eeb1/Cargo.toml) · [LICENSE](https://github.com/code-alt/DaisyBench/blob/e023aff463cbd90aa6d9dbfd491ede550434eeb1/LICENSE).
 
 **Delta materiale rispetto a v0.1.6 pubblicato il 29 dicembre**
@@ -95,7 +96,7 @@
 
 **Adattamento al Multi-Delay:** creare fixture virtuali per expression pedal, footswitch, encoder, OLED e MCP23017; testare transizioni di parametri e testi UI senza hardware. Poi sostituire i modelli virtuali con misure su Field e carrier reale.
 
-**Caveat:** commit e versione sorgente 0.1.7 verificati, ma non ho trovato un asset GitHub v0.1.7 corrispondente; il pacchetto binario precedente è v0.1.6. I modelli sono simulazioni funzionali, non SPICE, non prove di accuratezza analogica/EMC e non timing MCU. Nessun profilo Field.
+**Caveat:** l'asset v0.1.7 esiste ed è un archivio Windows unsigned da 143.5 MB; la release page non pubblica un checksum. I modelli sono simulazioni funzionali/register-level, non SPICE, non prove di accuratezza analogica/EMC e non timing MCU. Nessun profilo Field.
 
 ## 4. Teensy TLV320AIC3104 control driver — ADC/DAC power gating
 
@@ -138,7 +139,7 @@
 | OndaKit | WATCH | Attendere app pubblica e verificare C++ generato, licenza e build reale. |
 | Teensyduino 1.60 | Non promosso | Release PJRC del 18 febbraio 2026, non nuova in questa scansione. Teensyduino 1.63 Beta #1 è un annuncio nuovo ma senza pacchetto/changelog accessibile; nessun delta Audio Library verificato. |
 
-**Teensy:** nessuna nuova release firmware community Teensy 4.x; il driver TLV320AIC3104 sopra è un aggiornamento community qualificato. La retrieval diretta PJRC resta degradata, ma la ricerca ha verificato la discussione 8x8/16x16 e il commit driver separatamente.
+**Teensy:** nessuna nuova release firmware community Teensy 4.x; il driver TLV320AIC3104 è un aggiornamento community qualificato, senza tag/release. La retrieval diretta PJRC resta degradata, ma la ricerca ha verificato la discussione 8x8/16x16 e il commit driver separatamente.
 
 ## FOUNDATION_UPDATE — Teensyduino 1.63 Beta #1
 
@@ -147,12 +148,12 @@ Il forum PJRC ha elencato il thread Teensyduino 1.63 Beta #1 il 29 dicembre (vis
 ## Search audit
 
 - Profilo: daily_broad.
-- Domini: 11; 10 non-GitHub.
+- Domini: 8; 7 non-GitHub (community.daisy.audio, forum.pjrc.com, GitHub, Codeberg, Altstrument, Hackaday.io, pjrc.com, musicbrain.nl).
 - Classi: repository/release host, forum specialistici, pagine di progetto/build, indici firmware, pagine vendor/community.
 - Famiglie di query: Daisy Projects/Examples; PJRC Audio Projects; GitHub releases/commits; indici indipendenti/alternative host; verifica esatta di commit, licenza, build e asset.
-- Candidate pool: 15 progetti plausibili.
+- Candidate pool: 10 progetti plausibili (DaisyBench, Joy on Legio, PZD, Daisy USB Audio Toy, OndaKit, SeedBench, D-TRK, MicroDexed Touch, microDrumSampler, Teensy 8x8/16x16).
 - Dopo la prima shortlist: tre ulteriori corsie indipendenti (Legio/Braids, PZD release/source e Teensy codec power-driver).
-- Fonti riutilizzabili aggiunte/aggiornate nel registry: 24.
+- Registry: aggiornate le fonti Daisy Projects/Examples, PJRC Audio Projects, Altstrument, DaisyBench release/source e Codeberg MicroDexed; aggiunte le fonti primarie dei quattro finding e dei relativi artifact.
 - Stop rule: due corsie aggiuntive non hanno prodotto ulteriori candidati Teensy qualificati; PJRC direct retrieval rimane degradata.
 
 ## Prompt improvement for next run
@@ -171,7 +172,7 @@ PR #91 aperta: [Daisy/Teensy watch 2026-12-30](https://github.com/Denys/embedded
 
 - **Joy on Legio v1.0.0:** 48 modelli Braids a 96 kHz/24 campioni, BIN riproducibile e host test; interessante come porting DSP con BSP separato, ma Legio non è Field.
 - **PZD v4.3.5:** Chord mode, dry/wet print e VoiceGuard/NoteQueue; il pattern di overload management è il riuso DSP più forte, ma la licenza PolyForm Noncommercial vieta l'uso commerciale del firmware senza accordo.
-- **DaisyBench v0.1.7:** sensori, display e GPIO expanders virtuali; utile per test UI/control-surface, ma nessun asset v0.1.7 o profilo Field verificato.
+- **DaisyBench v0.1.7:** sensori, display e GPIO expanders virtuali; release Windows ZIP da 143.5 MB verificata, unsigned e senza checksum pubblicato; nessun profilo Field.
 - **Teensy:** driver TLV320AIC3104 con ADC/DAC power gating e risparmio dichiarato di 40 mA DAC + ~15 mA ADC per board; licenza GPLv3/MIT e versioni incoerenti. Teensyduino 1.63 Beta #1 resta watch-only, senza changelog/audio delta.
 - **Limiti:** nessun build/flash/hardware test eseguito dal monitor; nessuna compatibilità Field dimostrata.
 - **Persistenza:** PR ancora da aprire/revieware/mergiare; main di partenza 17dd0be5.
