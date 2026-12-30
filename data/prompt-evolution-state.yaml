@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: 2026-12-28
+last_updated: 2026-12-30
 
 shared:
   anti_repeat_window_days: 30
@@ -460,7 +460,7 @@ daisy_teensy_watch:
 
   last_run_review_2026_12_26:
     searches: Daisy forum Projects/Examples; PJRC Audio Projects and related threads; GitHub releases/commits; Altstrument recent/device index; primary project pages
-    discoveries: MusicBrain fw 0.5.130/.131/.132 (CZ, CRUSH/PITCH, AY); SeedBench v0.1.0-alpha.1; Corpsesoniq hardware repo rechecked and held
+    discoveries: MusicBrain fw 0.5.123/.124/.125; SeedBench v0.1.0-alpha.1; Corpsesoniq hardware repo rechecked and held
     ranked: 2
     lanes: MusicBrain STRONG_PASS; SeedBench REF_PASS
     hardware_builds: not_run
@@ -826,13 +826,14 @@ daisy_teensy_watch:
       - "PZD v4.3.5: commit 53f8982 (2026-12-28 17:24 UTC); v4.3.4 preceded on 2026-12-27. VoiceGuard/NoteQueue, chord mode, wet/dry sequencer print, 16 sampler voices; PolyForm Noncommercial 1.0.0."
       - "DaisyBench v0.1.7: commit e023aff (2026-12-29 06:24 UTC); Cargo.toml/release notes version 0.1.7; sensor/display/expander models and LCD/LED tests; MIT; GitHub release v0.1.7 and 143.5 MB Windows ZIP asset verified; no SHA-256 listed."
       - "palmerr23/control_TLV320AIC3104: commit 1e494392 (2026-12-28 01:00 UTC) adds default/per-channel/per-codec ADCpower/DACpower and 8x8 example; author reports 40 mA DAC and ~15 mA ADC saving per board. Root GPL-3.0 conflicts with MIT source comments; README V1.5/header V1.6 Jan2027/library.properties 1.2.0; no tag. TI Rev G datasheet register map confirms R19-D2/R22-D2 ADC and R37-D7/D6 DAC power bits."
+      - "MusicBrain fw-0.5.130/.131/.132: GitHub release tags/assets published 2026-12-29 08:45 UTC; CZ phase distortion (9 WASM tests, core spurs <-43 dB at tested notes), CRUSH sample-rate/bit-depth reduction, PITCH YIN follower (4-cent core accuracy on synthetic 41-1500 Hz, 32-103 ms gate latency) and AY-3-8910/YM2149 (10 WASM tests). Shared C++ DSP headers with WASM; Teensy 4.1+PSRAM HEX; MIT own code. All three releases not flashed/listened and Teensy CPU unmeasured; AY not chip-clock accurate."
     rejected_or_held:
       - "STR500-stringSampler: latest primary commit is 2026-12-11 Update _str500_maincode.pd; no qualifying delta after that commit."
       - "Daisy Seed3 USB Audio Toy: published 2026-12-23 and no new material delta verified."
       - "BluemchenCsound: published 2026-12-27 and no new material delta verified."
       - "SeedBench: no new material release/measurement after alpha.2."
       - "D-TRK: no material release after v2.5.0."
-      - "MusicBrain: material repeat authorized after 2026-12-26 publication; fw-0.5.130/.131/.132 tags and HEX assets released 2026-12-29 08:45 UTC; CZ phase distortion, CRUSH/PITCH, AY; shared C++ DSP/WASM tests; not flashed/listened or CPU-measured on Teensy."
+
       - "microDrumSampler: PJRC article new but source last commit 2026-01-05; no build/flash path or editable PCB/schematic."
       - "Teensy 8x8/16x16 thread: canonical thread starts 2024 and latest-listing activity alone is not a delta; the separate Dec28 TLV320AIC3104 driver commit is promoted as its own source update."
       - "OndaKit: public app not yet available; remain watch-only."
@@ -852,6 +853,7 @@ daisy_teensy_watch:
       - "Keep the exact licence text beside GitHub metadata; PZD is PolyForm Noncommercial despite misleading repository search metadata."
       - "Keep the Legio/Seed2 DFM target separate from Daisy Field; no pin, clock, memory or audio-I/O compatibility inferred."
       - "Keep codec power-control features distinct from firmware releases; check current draw, mute sequencing and register timing on real hardware."
+      - "For MusicBrain, prefer the dedicated release index and GitHub tags over the stale homepage version; separate WASM/core measurements from actual Teensy flash, CPU and listening validation."
       - "Non-interactive run: questionnaire omitted and no feedback inferred; explicit questionnaire answers remain empty."
     next_run_search_debt:
       - "Recheck OndaKit after public app opens in January; inspect generated C++ source, app licence, build and hardware tests."
@@ -859,4 +861,5 @@ daisy_teensy_watch:
       - "Recheck Joy on Legio only after a documented physical test, measured CPU/latency, a new DSP target or a new firmware release."
       - "Recheck PZD only after v4.3.6 or a new measurement/hardware/DSP delta; preserve PolyForm Noncommercial warning."
       - "Recheck TLV320AIC3104 after a tagged release/version metadata fix and licence clarification; verify runtime ADC/DAC power transitions are muted/soft-stepped and measure current/pop transients on hardware."
+      - "Recheck MusicBrain only after a new firmware tag or measured Teensy CPU/flash/listen evidence for the CZ, CRUSH/PITCH and AY modules."
       - "Continue PJRC Audio Projects and Daisy Projects/Examples scans; verify canonical post dates against source/release events."
