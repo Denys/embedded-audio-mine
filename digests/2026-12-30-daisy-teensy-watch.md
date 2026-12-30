@@ -165,7 +165,7 @@ Il forum PJRC ha elencato il thread Teensyduino 1.63 Beta #1 il 29 dicembre (vis
 
 ## GitHub persistence
 
-PR e verifica post-merge saranno registrati dopo il review/merge; questo digest iniziale non dichiara ancora una pubblicazione completata.
+PR #91 aperta: [Daisy/Teensy watch 2026-12-30](https://github.com/Denys/embedded-audio-mine/pull/91). Review e merge ancora pending; il commit finale di main sarà registrato solo dopo merge e verifica.
 
 ## TL;DR
 
