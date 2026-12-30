@@ -842,10 +842,15 @@ daisy_teensy_watch:
       - "Audio System Design Tool++: current PJRC reply resurfaces an old thread; latest GitHub source commit 2026-11-20, before the previous successful scan."
     persistence:
       branch: watch/daisy-teensy-2026-12-30
-      status: PR_open
+      status: merged_and_main_verified
       pr_number: 91
       pr_url: https://github.com/Denys/embedded-audio-mine/pull/91
+      merge_method: squash
+      merge_commit_sha: f196b0ed51231aab1cc3cdfc20e75a6df6f2561b
+      main_verified_sha: f196b0ed51231aab1cc3cdfc20e75a6df6f2561b
+      sync_verification: "Compared main with starting base 17dd0be55e4fac18f743f39d7f991f0929c7df6a: ahead_by=1, behind_by=0; all six changed files fetched from main and checked."
       self_review: complete_manual_six_file_review
+      copilot_review: unavailable_insufficient_quota
       ci_checks: none_configured
     prompt_improvement:
       - "Treat version numbers in Cargo.toml/release notes and GitHub release tags as separate evidence; never call a source commit a packaged release without a matching release asset."

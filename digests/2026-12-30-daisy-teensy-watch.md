@@ -193,7 +193,7 @@ Il forum PJRC ha elencato il thread Teensyduino 1.63 Beta #1 il 29 dicembre (vis
 
 ## GitHub persistence
 
-PR #91 aperta: [Daisy/Teensy watch 2026-12-30](https://github.com/Denys/embedded-audio-mine/pull/91). Revisione manuale dei sei file completata; merge in attesa. Copilot review non disponibile per quota esaurita; nessun CI configurato.
+PR [#91](https://github.com/Denys/embedded-audio-mine/pull/91) merged con squash il 30 dicembre 2026 alle 03:55:53 UTC. Merge commit: `f196b0ed51231aab1cc3cdfc20e75a6df6f2561b`. Main sincronizzato e riletto: rispetto al commit iniziale `17dd0be5` è avanti di 1, indietro di 0; tutti e sei i file sono stati recuperati da main e verificati. Nessun CI configurato; Copilot review non disponibile per quota esaurita.
 
 ## TL;DR
 
@@ -202,4 +202,4 @@ PR #91 aperta: [Daisy/Teensy watch 2026-12-30](https://github.com/Denys/embedded
 - **DaisyBench v0.1.7:** sensori, display e GPIO expanders virtuali; release Windows ZIP da 143.5 MB verificata, unsigned e senza checksum pubblicato; nessun profilo Field.
 - **MusicBrain v0.5.130–.132:** CZ phase distortion, CRUSH sample-rate/bit-depth reduction, PITCH YIN e AY-3-8910; HEX Teensy 4.1+PSRAM e kernel C++ condivisi con WASM. Release notes: non flashato, CPU Teensy non misurata.
 - **Teensy codec:** driver TLV320AIC3104 con ADC/DAC power gating e risparmio dichiarato di 40 mA DAC + ~15 mA ADC per board; licenza GPLv3/MIT e versioni incoerenti. Teensyduino 1.63 Beta #1 resta watch-only, senza changelog/audio delta.
-- **Limiti/persistenza:** nessun build/flash/hardware test eseguito dal monitor e nessuna compatibilità Field dimostrata; PR #91 aperta, revisione manuale completata, merge in attesa (Copilot review non disponibile, nessun CI configurato).
+- **Limiti/persistenza:** nessun build/flash/hardware test eseguito dal monitor e nessuna compatibilità Field dimostrata; PR #91 merged, main verificato a `f196b0ed51231aab1cc3cdfc20e75a6df6f2561b` (0 behind, 1 commit ahead del main iniziale); nessun CI e Copilot review non disponibile.
