@@ -175,4 +175,4 @@ PR #91 aperta: [Daisy/Teensy watch 2026-12-30](https://github.com/Denys/embedded
 - **DaisyBench v0.1.7:** sensori, display e GPIO expanders virtuali; release Windows ZIP da 143.5 MB verificata, unsigned e senza checksum pubblicato; nessun profilo Field.
 - **Teensy:** driver TLV320AIC3104 con ADC/DAC power gating e risparmio dichiarato di 40 mA DAC + ~15 mA ADC per board; licenza GPLv3/MIT e versioni incoerenti. Teensyduino 1.63 Beta #1 resta watch-only, senza changelog/audio delta.
 - **Limiti:** nessun build/flash/hardware test eseguito dal monitor; nessuna compatibilità Field dimostrata.
-- **Persistenza:** PR ancora da aprire/revieware/mergiare; main di partenza 17dd0be5.
+- **Persistenza:** PR #91 aperta; revisione manuale completata, merge in attesa; main di partenza 17dd0be5.
