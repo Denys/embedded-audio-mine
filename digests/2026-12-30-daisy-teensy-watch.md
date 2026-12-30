@@ -193,7 +193,7 @@ Il forum PJRC ha elencato il thread Teensyduino 1.63 Beta #1 il 29 dicembre (vis
 
 ## GitHub persistence
 
-PR #91 aperta: [Daisy/Teensy watch 2026-12-30](https://github.com/Denys/embedded-audio-mine/pull/91). Review e merge ancora pending; il commit finale di main sarà registrato solo dopo merge e verifica.
+PR #91 aperta: [Daisy/Teensy watch 2026-12-30](https://github.com/Denys/embedded-audio-mine/pull/91). Revisione manuale dei sei file completata; merge in attesa. Copilot review non disponibile per quota esaurita; nessun CI configurato.
 
 ## TL;DR
 
@@ -202,5 +202,4 @@ PR #91 aperta: [Daisy/Teensy watch 2026-12-30](https://github.com/Denys/embedded
 - **DaisyBench v0.1.7:** sensori, display e GPIO expanders virtuali; release Windows ZIP da 143.5 MB verificata, unsigned e senza checksum pubblicato; nessun profilo Field.
 - **MusicBrain v0.5.130–.132:** CZ phase distortion, CRUSH sample-rate/bit-depth reduction, PITCH YIN e AY-3-8910; HEX Teensy 4.1+PSRAM e kernel C++ condivisi con WASM. Release notes: non flashato, CPU Teensy non misurata.
 - **Teensy codec:** driver TLV320AIC3104 con ADC/DAC power gating e risparmio dichiarato di 40 mA DAC + ~15 mA ADC per board; licenza GPLv3/MIT e versioni incoerenti. Teensyduino 1.63 Beta #1 resta watch-only, senza changelog/audio delta.
-- **Limiti:** nessun build/flash/hardware test eseguito dal monitor; nessuna compatibilità Field dimostrata.
-- **Stato finale:** nessun firmware è stato buildato/flashed dal monitor; PR #91 e verifica main saranno riportate dopo il merge.
+- **Limiti/persistenza:** nessun build/flash/hardware test eseguito dal monitor e nessuna compatibilità Field dimostrata; PR #91 aperta, revisione manuale completata, merge in attesa (Copilot review non disponibile, nessun CI configurato).
