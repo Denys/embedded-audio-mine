@@ -845,7 +845,7 @@ daisy_teensy_watch:
       status: PR_open
       pr_number: 91
       pr_url: https://github.com/Denys/embedded-audio-mine/pull/91
-      self_review: pending
+      self_review: complete_manual_six_file_review
       ci_checks: none_configured
     prompt_improvement:
       - "Treat version numbers in Cargo.toml/release notes and GitHub release tags as separate evidence; never call a source commit a packaged release without a matching release asset."
