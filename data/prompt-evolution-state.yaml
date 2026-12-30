@@ -155,6 +155,603 @@ codex_weekly:
     build_and_hardware: not_run
 
 daisy_teensy_watch:
+  latest_digest_date: 2026-12-27
+  source_review_completed: 2026-12-27
+  last_successful_scan: 2026-12-27
+  overlap_start: 2026-12-26
+  anti_repeat_cutoff: 2026-11-27
+  last_main_sha: 6801e27ae32e8d2565e75e40c27e2db7f3ecca52
+  explicit_questionnaire_answers: {}
+  selected_this_run:
+    - project: MarkWestbroek/MusicBrain
+      lane: STRONG_PASS
+      reason: fw_0_5_123_124_125_2026_12_24_CV_and_OUT_semantics_plus_measured_author_reported_ADAA_and_shared_oversampling_alias_reduction
+      repeat_block_until: 2027-01-25
+    - project: aycow/seedbench
+      lane: REF_PASS
+      reason: v0_1_0_alpha_1_Renode_Daisy_ELF_virtual_controls_offline_WAV_debug_memory_trace_source_release
+      repeat_block_until: 2027-01-25
+  recheck_queue:
+    - project: sdiy/daisyy/daisyy-software/daisyy-dub
+      status: published_selected
+      blocker: wait until 2027-01-17 unless a release after v1.1.0 adds a Field target explicit hardware licence independent callback or audio measurements hardware revision or another major routing delay reverb feedback or tail architecture delta
+    - project: SandroGrassia/LILLA_Pitch_Shift
+      status: published
+      blocker: wait until 2027-01-17 unless a release after v0.0.13 resolves the GPL and PJRC compatibility question adds a new target measured end-to-end latency or CPU and underrun data or another major FFT scheduling live-sampler or PSRAM delta
+    - project: JackMechem/open-stomp-firmware
+      status: published_selected_adjacent_reference
+      blocker: wait until 2027-01-17 unless a release after v1.1.0 adds direct Daisy or Teensy support Lite or Tiny physical validation independent performance measurements or another major loader ABI sandbox recovery or DSP architecture delta
+    - project: Corpsesoniq
+      status: hold
+      blocker: repository now has MIT KiCad/gerbers/BOM/CPL but still no firmware source build or flash path; require firmware and end-to-end hardware evidence
+    - project: perspective-amplification/DaisyFX
+      status: published_material_repeat
+      blocker: wait until 2027-01-14 unless a release after v1.1.0 adds independent callback or memory measurements amp hardware validation Field build hardware revision or another major DSP storage protocol configuration or retained-audio delta
+    - project: askitcommv-bit/openrig-tonex-one
+      status: published_selected_adjacent_reference
+      blocker: wait until 2027-01-14 unless a release after v1.5.11 or firmware after v1.3.68 adds independent measurement new hardware target direct Daisy or Teensy port or another major delay freeze DSP recovery or real-time architecture delta
+    - project: Peteranthony1st/PZD-Daisy-Pod-Groovebox
+      status: published_material_repeat
+      blocker: wait until 2027-01-13 unless a release after v4.3.1 adds independent MIDI or USB timing measurements Field build hardware revision or another major DSP storage editor test or transport delta
+    - project: SandroGrassia/Lilla_Audio_Sampler
+      status: published_material_repeat
+      blocker: wait until 2027-01-12 unless a new release measured CPU underrun SD throughput or latency result new hardware target independent listening or Field build appears
+    - project: MarkWestbroek/MusicBrain
+      status: published_material_firmware_delta
+      blocker: wait until 2027-01-25 unless a new release independent hardware or spectral measurement new target or major DSP firmware editor or audio architecture delta appears
+    - project: aycow/seedbench
+      status: published_reference
+      blocker: wait until 2027-01-25 unless a new release adds Field or Linux support, calibrated timing against physical Seed3, improved peripheral coverage or major audio/debug architecture delta
+    - project: Soundpauli/toern
+      status: published_material_update
+      blocker: wait until 2027-01-12 unless a new release analyzer jitter measurement new hardware target or major MIDI clock DSP storage or control architecture delta appears
+    - project: Maxhodges/noise-engineering-firmware-index
+      status: provisional_lead
+      blocker: user-requested review; traverse the Versio and Alia firmware index and check each third-party source, license, build or flash artifact, DSP architecture, Daisy portability and cross-stream anti-repeat evidence; separate binary-only/commercial entries and do not count the index as published
+    - project: hpwxf/Alambic
+      status: published_selected
+      blocker: wait until 2027-01-07 unless a new release hardware target independently replicated measurement Daisy Field build explicit root license packaging or major DSP simulator flash or real-time architecture delta appears
+    - project: liamjames/Pollen
+      status: hold
+      blocker: first boot on dsp.coffee Kali Patch SM is verified at e887356 but promotion still requires a complete audio firmware milestone or image and reusable licensing beyond PolyForm Noncommercial
+    - project: andorthehood/8-track-looper
+      status: published_selected
+      blocker: wait until 2027-01-06 unless a new release independent DMA or SAI evidence long soak audio measurement hardware revision or major looper memory or real-time architecture delta appears
+    - project: jimbattin/bad_tape
+      status: published_material_repeat
+      blocker: wait until 2027-01-08 unless a new release hardware target independent audio or callback measurement Daisy Field build or another major preset storage transport DSP editor or board abstraction delta appears
+    - project: Ladraple0paopao/EDES301
+      status: published
+      blocker: wait until 2027-01-13 unless a release binary isolated or wireless body-interface revision quantitative audio or latency measurement Daisy Field build or major sensor DSP transport or effects architecture delta appears
+    - project: tone-3000/t3k-diy-pedal
+      status: published_selected
+      blocker: wait until 2026-12-25 unless a Daisy Field target new release independent analyzer measurement hardware revision or major neural DSP convolution provisioning or audio-I/O architecture delta appears
+    - project: StillRez/BluemchenFX
+      status: published_selected
+      blocker: wait until 2026-12-20 unless a new effect family parallel routing Field target independent measurement or major chain memory or real-time architecture delta appears
+    - project: vincentltm/TouchBends
+      status: published_selected
+      blocker: wait until 2026-12-20 unless a Field target new hardware target independent measurement or major delay feedback or control architecture delta appears
+    - project: sfaber02/CHOMPI-MULTI-FIRMWARE
+      status: published
+      blocker: wait until 2026-12-20 unless a tagged 1.8.2-or-newer release asset hardware-independent transport port independent validation or major boot storage or USB architecture delta appears
+    - project: joebmz98/Weasel-West-Coast-Synthesiser
+      status: hold_material_lead
+      blocker: require assembled validation or a release for the 6N138 MIDI input revision before repeating the May publication
+    - project: rhdghcks/stm32-dsp-delay-effect
+      status: hold
+      blocker: require an explicit repository license and physical Seed validation of audio levels noise DMA and controls
+    - project: FullMoon425/teensy-nam-pedal
+      status: hold
+      blocker: require implemented NAM inference and full signal processing plus non-empty hardware evidence before promotion
+    - project: clevelandmusicco/HothouseExamples
+      status: published_selected_material_repeat
+      blocker: wait until 2026-12-18 unless a Field target new release hardware revision measured audio result or major routing DSP or memory architecture delta appears
+    - project: mrarm84/customFWVersioNE9in1
+      status: hold
+      blocker: require an explicit repository licence and hardware validation; source and two binaries exist but the README says not yet tested on hardware
+    - project: Ninety-Days/DaisyPodUsbAudio
+      status: published_selected
+      blocker: wait until 2026-12-17 unless a new release hardware target measured transport result Field build or major USB audio and DSP integration delta appears
+    - project: myklemykle/tweacman
+      status: published_reference
+      blocker: wait until 2026-12-17 unless live audio input a new hardware revision release asset or major measured streaming and DSP delta appears
+    - project: bobpuley/ds-ide
+      status: published_material_repeat
+      blocker: wait until 2026-12-24 unless Linux or Field support cycle/resource modelling independent timing validation or another major emulator architecture delta appears after 0.27.4
+    - project: HotPTgz/Limoncello
+      status: hold
+      blocker: require a built full instrument or validated four-key board with working audio UI and control path; current full system is source and simulation evidence only
+    - project: spamatica/DaisySeedProjects
+      status: published
+      blocker: wait until 2026-12-15 unless a tagged release binary Field target independent measurement new hardware target or major DSP and real-time architecture delta appears
+    - project: Electrotechnique/TSynth-Teensy4.1
+      status: hold
+      blocker: require an explicit repository license before publication; then recheck only on a release new hardware revision or material DSP architecture delta
+    - project: anguslmm/pocket-groove
+      status: hold
+      blocker: require an explicit repository license and hardware audio validation before promotion; no Field target exists
+    - project: Eight4aWish/eurorack_modules
+      status: published_material_update
+      blocker: wait until 2026-12-13 unless a new hardware target tagged release audio-input implementation independent measurement or major DSP architecture delta appears
+    - project: modularev/Nemesis
+      status: published_material_repeat
+      blocker: wait until 2026-12-21 unless a tagged firmware release new hardware revision independent measurement Field target or another major DSP architecture delta appears
+    - project: Eight4aWish/eurorack_electronics
+      status: published_reference
+      blocker: wait until 2026-12-21 unless a direct 24/32-bit Boy Rev A remeasurement new hardware revision or independently replicated noise result appears
+    - project: dylangmiles/daisy-tone-trixter
+      status: hold
+      blocker: commits through a8c36e9 fix reamp no-WET and add CH-B gain plus crash diagnostics but publication still requires an explicit repository license
+    - project: BIM4GIB/GhettoRack
+      status: hold
+      blocker: 2026-11-27 UI naming and Pi installer safety updates remain below threshold; promotion still requires an explicit repository license plus resolution of SD hot-insert main-loop-stop overwrite and overload risks
+    - project: slabcloud/reverb
+      status: hold
+      blocker: require an explicit project license and documented rights or replacement for the embedded vocal sample before promotion
+    - project: AlexKokoschka/StepDaddy
+      status: published_selected
+      blocker: wait until 2026-12-08 unless a new hardware revision analog audio path release DSP engine Field target or independent timing and audio measurement appears
+    - project: joebmz98/GLOOP
+      status: published_material_repeat
+      blocker: wait until 2026-12-08 unless SD sample loading tagged binary Field target independent callback measurement or another major DSP architecture delta appears
+    - project: newdigate/rt1176-evkb
+      status: published_selected_material_repeat
+      blocker: wait until 2026-12-19 unless a tagged release new Teensy target independent replication or further measured audio memory or multicore architecture delta appears
+    - project: newdigate/nosh-dev-board
+      status: published_selected_material_family
+      blocker: wait until 2026-12-19 unless a hardware revision tagged release independent measurements or new measured audio storage display or multicore architecture delta appears
+    - project: sscheidl/Daisy-Seed
+      status: published_material_repeat
+      blocker: wait until 2026-12-13 unless a public release asset Seed3 hardware or Daisy Field validation or another major DSP storage or real-time architecture delta appears
+    - project: darrenji/hmsl-daisy
+      status: hold
+      blocker: latest canonical commit is 2026-11-02 outside the overlap; wait for a post-overlap release firmware asset hardware target or material scheduler synth or I/O change
+    - project: YazKzirius/KzX_Version1
+      status: hold
+      blocker: require an explicit license release or hardware source and measured or tested audio quality before promotion
+    - project: pixelscript/athanor
+      status: published_material_repeat
+      blocker: wait until 2026-12-14 unless a new hardware target release-level DSP architecture independent timing measurement or Field build appears
+    - project: dotrodeo/rodeo
+      status: published_material_repeat
+      blocker: wait until 2027-01-06 unless a tagged release new hardware revision independent audio or CPU measurement Daisy Field target or another major profiling DSP memory audio-I/O recovery or overload-control architecture delta appears
+    - project: JaysonDirkz/DaisyVizz
+      status: hold
+      blocker: add an explicit reusable repository license and independently validate commits f2d524b0 97318ec6 and 4d634333 on target hardware; compiler islands faster block kernels and exact-time feedback delay remain analysis-only without reuse permission
+    - project: JaysonDirkz/DaisyMultichannel
+      status: hold
+      blocker: add an explicit reusable license and independent target validation for the 10x10 DaisyVizz integration and current protocol changes
+    - project: ziggurat29/daisyseed3libtest001
+      status: hold_foundation_reference
+      blocker: add an explicit reusable license and upstream or independently reproduce the Seed3 QSPI, SDRAM refresh and row-timing findings before promotion
+    - project: luigismith/ichosynth
+      status: published
+      blocker: wait until 2026-12-06 unless the corrected case is physically validated a new hardware revision ships or firmware/audio architecture changes materially
+    - project: petits-chapeaux/seed-patcher
+      status: hold
+      blocker: require an explicit license and more than an initial two-commit proof before promotion
+    - project: ejtb76/amenity
+      status: published_reference
+      blocker: wait until 2026-12-02 unless a new hardware target release-level DSP architecture independent hardware measurement or material resolution of the bundled-sample rights boundary appears
+    - project: nzimas/bigorna
+      status: published_material_repeat
+      blocker: wait until 2026-12-01 unless a tagged release new DSP engine hardware timing measurement or another major sequencer/storage/audio-state architecture delta appears
+    - project: Eight4aWish/eurorack_daisy_patch_init
+      status: published_material_repeat
+      blocker: wait until 2026-11-30 unless a new hardware target release-level DSP feature critical realtime fix or independent measurement appears
+    - project: ampactor-labs/sonido
+      status: published_material_repeat
+      blocker: wait until 2026-12-27 unless a tagged firmware asset new DSP or hardware target Daisy Field build independent boot or update validation or another major recovery memory or real-time architecture delta appears
+    - project: smartin77/BroTracker
+      status: published_material_repeat
+      blocker: wait until 2026-12-26 unless a release binary new DSP or instrument backend new hardware target measured CPU RAM or audio result or completed R36H ArkOS physical validation appears
+    - project: deemonoise/D-TRK
+      status: published_reference
+      blocker: v2.2.2 on 2026-12-08 is a sample-marker UI patch and does not clear the repeat bar; recheck only on a new Teensy DSP storage hardware measurement or major tracker architecture delta
+    - project: Squatch-Stack/squatch-dsp
+      status: published_material_repeat
+      blocker: wait until 2026-11-21 unless a release embedded port new target or further measured architecture change appears
+    - project: curiosa/sereia
+      status: stale_lead
+      blocker: source and forja build path are concrete but latest canonical commit is 2026-06-16; require a post-overlap firmware or hardware event
+    - project: FrankBoesing/ESP-beatsy-Audio-Library
+      status: hold
+      blocker: oscillator restart API alone remains below the repeat threshold after recent transport-backend coverage
+    - project: NorfolkHacker/acid-fm
+      status: hold
+      blocker: wait for implemented BREAK TAPE generator or another material DSP feature rather than roadmap/spec changes
+    - project: Rastapopolix/tessera
+      status: published_material_family
+      blocker: wait until 2026-12-16 unless hardware audio validation completed peripheral I/O a Field target tagged release or another major DSP and real-time architecture delta appears
+    - project: Rastapopolix/andamento-fw
+      status: published_material_repeat
+      blocker: wait until 2026-12-17 unless physical hardware audio validation completed peripheral I/O a Field target tagged release or another major DSP memory or real-time architecture delta appears
+    - project: Electrotechnique/Momentum
+      status: published
+      blocker: wait until 2026-12-16 unless a new hardware revision tagged release independent audio measurement direct Teensy 4.x target or another major DSP and real-time architecture delta appears
+    - project: volfovich/teensy41
+      status: hold
+      blocker: require an explicit repository license before publication; then recheck on a tagged release new hardware revision or material measured DSP architecture delta
+  next_run_rule_change:
+    date: 2026-12-18
+    stream: daisy_teensy_watch
+    status: proposed_for_validation
+    change: classify software licence hardware files and hardware licence as separate gates and require physical evidence plus a fail-safe path for adjacent target references
+    failure_mode_fixed: complete EDA files can be mistaken for open hardware and architecturally interesting adjacent firmware can crowd out direct ecosystem work without a validated safety or recovery path
+    expected_improvement: preserve useful routing and sandbox references while making reuse rights target evidence and porting risk explicit
+    regression_risk: strong but incompletely licensed community hardware may be demoted despite direct engineering value
+    test_case: daisyy-dub has MIT firmware and complete fabrication files but no located hardware licence while Open Stomp has GPL firmware Dual Stomp tests and fail-dry recovery but no Daisy or Teensy target
+    acceptance_criteria: every selected item labels software licence hardware-artifact presence hardware licence target evidence and Daisy Field status independently
+    keep_or_remove_decision: validate on the next project whose firmware and hardware rights differ
+  next_run_search_debt:
+    - recheck SeedBench only after a new release, Field/Linux support or hardware-calibrated timing evidence
+    - recheck sdiy/daisyy-dub only after 2027-01-17 unless its hardware licence Field target independent measurement or material delay reverb routing feedback or tail blocker resolves
+    - recheck SandroGrassia/LILLA_Pitch_Shift only after 2027-01-17 unless the GPL or PJRC compatibility question resolves or a new measured target or major FFT PSRAM I2S scheduling delta appears
+    - recheck JackMechem/open-stomp-firmware only after 2027-01-17 unless a direct Daisy or Teensy target Lite or Tiny hardware validation independent performance result or major loader sandbox recovery or DSP delta appears
+    - keep Corpsesoniq on HOLD until firmware source/build/flash path and end-to-end hardware validation appear; its MIT carrier-board files alone do not complete the instrument
+    - preserve HFBK GitLab as a distinct alternative-host lane and do not equate hardware files with an open-hardware licence
+    - recheck jimbattin/bad_tape only after 2027-01-08 unless its explicit material-delta blocker resolves
+    - recheck Ladraple0paopao/EDES301 only after 2027-01-13 unless a release binary isolated or wireless body-interface revision quantitative audio or latency result Field build or major sensor DSP transport or effects delta appears; retain the battery-only or USB-isolation safety caveat
+    - treat D-TRK v2.2.2 as a UI patch below repeat threshold; recheck only on a new Teensy DSP storage hardware or measured real-time delta
+    - revalidate Reverbose Daisy device indexes only as lead sources and resolve all relative dates to primary artifacts
+    - recheck hpwxf/Alambic only after 2027-01-07 unless its explicit material-delta blocker resolves
+    - require a dedicated build mapping and physical validation before treating Alambic architecture as Daisy Field compatible
+    - keep Pollen on HOLD until a complete audio firmware or image exists and the noncommercial boundary changes reuse value
+    - keep DaisyVizz and DaisyMultichannel on HOLD despite the 2026-12-07 compiler kernel and feedback-delay work until explicit licensing and target validation appear
+    - use Reverbose only for discovery and resolve every weekly summary to the underlying release or commit date
+    - recheck 8-track-looper bad_tape and Rodeo only after 2027-01-06 unless their explicit material-delta blockers resolve
+    - for Daisy Field timing separate callback duration from DMA or SAI underruns long-run soak I/O polarity and audible transient validation
+    - keep RedPedals DaisyVizz DaisyMultichannel and Pollen on HOLD until licensing or redistribution boundaries and target evidence resolve
+    - recheck DaisyFX only after 2027-01-14 unless the v1.1.0 material-delta blocker resolves; preserve stereo-author-measurement versus independent-measurement distinction
+    - recheck OpenRig only after 2027-01-14 unless a new firmware release independent target measurement direct Daisy or Teensy port or major delay freeze DSP recovery or real-time delta appears
+    - keep open-stomp effect SDK on HOLD until a tagged release or physical pedal validation lands; do not backfill the 2026-12-12 merge as a new event
+    - recheck Rodeo only after its existing material-delta blocker resolves
+    - preserve distinct Daisy forum, PJRC forum, GitHub and alternative-host discovery lanes; require primary artifact dates
+    - promote DaisyVizz only after explicit licensing and target validation; do not infer reuse rights from new source
+    - revisit Daisy Seed3 QSPI and SDRAM findings only after licensing and independent or upstream confirmation
+    - require Daisy Field build/source or physical evidence before claiming compatibility
+    - recheck ampactor-labs/sonido only after 2026-12-27 unless a tagged firmware asset new DSP or hardware target Field build independent validation or major recovery memory or real-time architecture delta appears
+    - recheck tone-3000/t3k-diy-pedal only after 2026-12-25 unless a Field target new release independent analyzer measurement hardware revision or major DSP convolution provisioning or audio-I/O delta appears
+    - keep GhettoRack on HOLD until an explicit license and release binary include the IRQ priority fix and the full-overload lockup is resolved
+    - recheck Nemesis only after 2026-12-21 unless a tagged release hardware revision independent measurement Field target or another major DSP architecture delta appears
+    - recheck eurorack_electronics only after 2026-12-21 unless Boy Rev A is directly remeasured at 24/32 bits or a new hardware or independent measurement delta appears
+    - recheck BluemchenFX TouchBends CHOMPI Multi-Firmware and LILLA only after 2026-12-20 unless their explicit material-delta blockers resolve
+    - keep Weasel MIDI revision on HOLD until assembled or release evidence confirms the new 6N138 input stage
+    - keep stm32-dsp-delay-effect on HOLD until licensing and physical Seed audio validation appear
+    - keep teensy-nam-pedal on HOLD until NAM inference and the full audio chain are implemented and verified
+    - recheck CHOMPI launcher when a tagged 1.8.2-or-newer card image or binary is published
+    - recheck HothouseExamples only after 2026-12-18 unless a Field target new release measured result or major routing DSP or memory delta appears
+    - keep customFWVersioNE9in1 on HOLD until an explicit repository licence and hardware validation appear
+    - recheck DaisyPodUsbAudio Andamento TWEACMAN and ds-ide only after 2026-12-17 unless their explicit material-delta blockers resolve
+    - keep HotPTgz/Limoncello on HOLD until a physical board or full instrument validates the audio UI and control path
+    - recheck spamatica/DaisySeedProjects only after 2026-12-15 unless a tagged release binary Field target independent measurement new hardware target or major DSP architecture delta appears
+    - keep TSynth V3.01 on HOLD until an explicit repository license appears; the HEX and DSP delta do not establish reuse permission
+    - keep pocket-groove on HOLD until an explicit license and hardware validation appear; preserve its simulator and persistence architecture as a lead only
+    - recheck Athanor PZD and Tessera only after 2026-12-14 unless their explicit material-delta blockers resolve
+    - keep volfovich/teensy41 on HOLD until an explicit repository license appears; preserve its NAM and full-chain CPU measurements as a lead only
+    - recheck Eight4aWish Secret only after 2026-12-13 unless release audio-input new target or independent measurement lands
+    - recheck sscheidl/Daisy-Seed only after 2026-12-13 unless release hardware Field or another major DSP storage or real-time delta resolves the blocker
+    - keep daisy-tone-trixter on HOLD until an explicit license appears; do not treat its hardware measurements as reuse permission
+    - recheck StepDaddy and StepMother only after 2026-12-08 unless a new release hardware revision analog I/O or independent measurement lands
+    - recheck GLOOP only after 2026-12-08 unless SD loading tagged binary Field target independent callback measurement or major architecture delta lands
+    - keep rt1176-evkb adjacent and blocked until 2026-12-08 absent physical Nosh audio proof release or direct Teensy target
+    - recheck sscheidl/Daisy-Seed only after 2026-12-07 unless release hardware Field or another material DSP storage or real-time delta resolves the blocker
+    - recheck darrenji/hmsl-daisy only after a canonical post-2026-11-05 commit or release; ignore relative GitLab page dates
+    - resolve canonical PJRC voice-changer and auto-BPM-looper thread URLs and require linked source or reproducible firmware
+    - treat Daisy forum support replies as non-events unless linked to source release commit or hardware artifacts
+    - recheck MicroDexed-touch only on a post-2026-11-03 material release and against prior publication history
+    - recheck Athanor Rodeo and ichosynth only after 2026-12-06 unless their explicit blockers resolve
+    - continue narrow GitLab SourceHut Codeberg personal-site and dated-artifact searches
+    - treat Eight4aWish TEENSY_MOVE documentation-only bench updates as non-events unless code firmware or release evidence changes
+    - recheck Athanor GLOOP Rodeo and ichosynth only after 2026-12-06 unless their explicit blockers resolve
+    - keep seed-patcher on hold until it declares a license and establishes a sustained project history
+    - treat Daisy SITL/HITL reply activity as resurfacing until a primary simulator release or commit lands
+    - recheck Amenity only after 2026-12-02 unless a new target DSP architecture measurement or rights-resolution delta appears
+    - resolve the canonical PJRC contactless-keyboard and UAC2 thread URLs and require linked repositories or reproducible source
+    - recheck PZD only after 2026-12-05 unless its canonical feed shows a Field target independent measurement or another release-level DSP storage audio-graph or real-time architecture delta
+    - recheck Mirth only after 2026-11-30 unless its canonical feed shows another release-level material delta
+    - recheck Bigorna only after 2026-12-01 unless a new engine measurement target or major architecture delta appears
+    - treat T-DSP forum activity as a stale resurfacing unless its repositories show a post-July material event
+    - record the 2026-11-05 PJRC editorial SD-player resurfacing as non-event unless its linked source gains a current release or target
+    - keep curiosa/sereia stale until Codeberg shows a post-overlap event; latest verified commit remains 2026-06-16
+    - treat oikoaudio/oikoaudio as cross-stream published on 2026-11-04 and do not repeat without a material delta
+  note: forum aggregator index and relative activity remain discovery-only; fork and continuation lineages share anti-repeat scope; partial UI updates qualify only with build memory budget audio invariants and explicit hardware caveats; verify canonical event date source build licence release hardware and Field target evidence on primary pages
+
+  last_run_review_2026_12_26:
+    searches: Daisy forum Projects/Examples; PJRC Audio Projects and related threads; GitHub releases/commits; Altstrument recent/device index; primary project pages
+    discoveries: MusicBrain fw 0.5.123/.124/.125; SeedBench v0.1.0-alpha.1; Corpsesoniq hardware repo rechecked and held
+    ranked: 2
+    lanes: MusicBrain STRONG_PASS; SeedBench REF_PASS
+    hardware_builds: not_run
+    emulator_builds: not_run
+    PJRC_status: thread-specific Exa retrieval available; no new Teensy audio source/release verified beyond MusicBrain
+    blockers: SeedBench timing model uncalibrated; Corpsesoniq firmware source/build absent
+    anti_repeat: MusicBrain repeat authorized by material firmware delta; SeedBench new resource
+    next_run: recheck SeedBench only after new release or hardware-calibrated timing; Corpsesoniq after firmware/build publication
+
+
+  last_run_review_2026_12_27:
+    searches: 4 Exa query families across Daisy forum, PJRC, GitHub/releases and low-SEO index
+    ranked: 2
+    evidence: BluemchenCsound v1.0.0 source/build/license; Legio target commit and host-test source
+    held: Secret v1.3.0 release date 2026-12-17; STR500 last commit 2026-12-11; Corpsesoniq firmware absent; PJRC recent threads lack firmware delta
+    build_and_hardware: not_run_by_monitor
+    feedback: no explicit answers; no durable rule changes
+  selected_this_run:
+    - project: TetsuyaMiwa/bluemchen-csound
+      lane: PASS
+      reason: v1_0_0_public_release_2026_12_26_Csound7_Daisy_BSP_audio_CV_MIDI_OLED_SD_build_DFU
+      repeat_block_until: 2027-01-26
+    - project: Eight4aWish/eurorack_daisy_patch_init
+      lane: REF_PASS
+      reason: commit_a28419e_2026_12_26_adds_Legio_target_shared_chaos_core_and_compiler_flag_split
+      repeat_block_until: 2027-01-26
+  recheck_queue:
+    - project: TetsuyaMiwa/bluemchen-csound
+      status: published_watch
+      blocker: wait until 2027-01-26 unless a new release adds reproducible Linux/Windows build, measured callback jitter/underrun/latency, SD/OLED stress results or another hardware target
+    - project: Eight4aWish/eurorack_daisy_patch_init
+      status: published_watch
+      blocker: wait until 2027-01-26 unless Legio is physically tested, a release binary appears, load/timing measurements are published or a new target/DSP feature lands
+
+weekly_analog:
+  active_focus: open_source_analog_and_mixed_signal_audio_hardware
+  latest_digest_date: 2026-12-14
+  source_review_completed: 2026-12-14
+  last_successful_scan: 2026-12-14
+  explicit_questionnaire_answers: {}
+  selected_this_run:
+    - project: cpldcpu/TouchSynth
+      lane: STRONG_PASS
+      current_revision_evidence: measured_build
+      repeat_block_until: 2027-01-13
+    - project: xdylanm/vca-module
+      lane: PASS
+      current_revision_evidence: measured_build
+      repeat_block_until: 2027-01-13
+    - project: loudest_warning_modules/func
+      lane: PASS
+      current_revision_evidence: functional_build
+      repeat_block_until: 2027-01-13
+  preserve_scope:
+    - eurorack_allowed
+    - standalone_allowed
+    - reusable_subassemblies_allowed
+    - manufacturer_reference_designs_allowed_as_foundation_updates
+  recheck_queue:
+    - project: cpldcpu/TouchSynth
+      status: published_selected
+      blocker: wait until 2027-01-13 unless calibration persistence another board MIDI or touch-scan validation a hardware revision independent replication or substantial noise thermal or PWM-coupling measurements appear
+    - project: xdylanm/vca-module
+      status: published_selected
+      blocker: wait until 2027-01-13 unless a Gerber release hardware revision independent build or measured noise THD feedthrough bandwidth headroom channel-matching temperature or protection result appears
+    - project: loudest_warning_modules/func
+      status: published_selected
+      blocker: wait until 2027-01-13 unless a hardware revision independent build modern EDA release or measured transfer carrier-rejection feedthrough noise THD bandwidth or thermal-null result appears
+    - project: kgiorgi/synthy
+      status: hold
+      blocker: require unambiguous current-revision populated-board evidence and basic measured clock pitch output current noise and thermal behavior before promotion
+    - project: zetapersei/modular-sound-synthesizer
+      status: hold
+      blocker: require a verified build or at least fabricated current revision plus power rail calibration and module-level validation
+    - project: Circle-Circuits/motherboard
+      status: hold
+      blocker: measure gain response noise current draw clipping/bypass behavior and demonstrate adaptation value beyond a configurable Big Muff platform
+    - project: dilshan/6ch-af-preamplifier
+      status: published_selected
+      blocker: wait until 2026-12-30 unless a current hardware revision PT2258 lifecycle resolution independent build or measured response noise THD crosstalk headroom or switching-transient result appears
+    - project: mohoyt/output_mixer
+      status: published_selected
+      blocker: wait until 2026-12-30 unless a hardware revision independent build or measured pan law output impedance load stability noise THD crosstalk thermal or current result appears
+    - project: JordanAceto/Dual_2164_VCA
+      status: published_selected
+      blocker: wait until 2026-12-30 unless a hardware revision or measured gain law offset noise THD feedthrough headroom channel matching or temperature result appears
+    - project: JordanAceto/SSM2164-SVF
+      status: published_selected
+      blocker: wait until 2026-12-30 unless a hardware revision or measured Bode tracking quadrature amplitude noise THD feedthrough or temperature result appears
+    - project: lonesoulsurfer/7_Channel_Mixer
+      status: hold
+      blocker: change the nominal rail to a device-compliant supply or op amp and correct or justify the input coupling capacitor polarity and README schematic mismatch before promotion
+    - project: trope-oshw/anthracite
+      status: published_selected
+      blocker: wait until 2026-12-23 unless a hardware revision independent measurement environmental leakage result or major analog or switching architecture delta appears
+    - project: HAGIWO/SSI2190-6Band-VC-Filter-Bank
+      status: published_selected
+      blocker: wait until 2026-12-23 unless editable EDA public production files a hardware revision or quantitative band-response noise THD feedthrough headroom or CV-law measurements appear
+    - project: dfourer/eHandPan
+      status: published_selected
+      blocker: wait until 2026-12-23 unless editable PCB and BOM a hardware revision independent build or quantitative latency crosstalk noise or reliability measurements appear
+    - project: supersynthesis/eurorack
+      status: published_reference
+      blocker: wait until 2026-12-23 unless current production EDA and fabrication correspondence quantitative measurements or a material circuit revision appears
+    - project: caroleq/Compressor
+      status: hold
+      blocker: require an explicit reusable hardware license before promotion; then verify calibration transfer curve noise and attack or release measurements
+    - project: dmsd-lab/AMP8611
+      status: published_material_revision
+      blocker: wait until 2026-11-25 unless a complete v2.x build protection and fault test or analyzer-grade THD+N IMD noise crosstalk or thermal result appears
+    - project: rsholmes/ringer
+      status: published
+      blocker: wait until 2026-11-25 unless a material hardware revision or quantitative carrier-rejection feedthrough noise gain or drift measurement appears
+    - project: rsholmes/audiomixer
+      status: published
+      blocker: wait until 2026-11-25 unless a material hardware revision or quantitative noise headroom clipping crosstalk response or load-stability measurement appears
+    - project: heolfief/minimood
+      status: published_reference
+      blocker: wait until 2026-11-25 unless a completed build native fabrication release calibration procedure or integrated audio measurement appears
+    - project: afhinestrosa/ewi-analog-synth
+      status: hold
+      blocker: wait for assembled-build calibration and quantitative audio or control evidence
+    - project: rsholmes/pmf
+      status: hold
+      blocker: resolve current-revision build evidence and upstream Electric Druid circuit-rights scope
+    - project: rsholmes/arpenvfol
+      status: hold
+      blocker: resolve reuse permissions across the cited ARP CGS and preamp sources
+    - project: hankdraco/sidapticus
+      status: ref_pass
+      blocker: wait for a released PCB layout and fabrication package; verify 6581 direct drive and full audio thermal and fault measurements
+    - project: Dogone23/FV1-Audio-Module
+      status: hold
+      blocker: reconcile the README CERN-OHL-P claim with the repository MIT license and add BOM fabrication and measurement evidence
+    - project: F113X/2399-Digital-Delay-Line
+      status: hold
+      blocker: verify an explicit hardware license and complete fabrication package
+    - project: b:ond digitally assisted analog VCO
+      status: hold
+      blocker: locate a canonical complete hardware repository explicit license digital-control source PCB fabrication files and measured calibration data
+    - project: crowselectromusic/HEAR
+      status: hold
+      blocker: wait for tested Gerbers and bench evidence
+    - project: ThomHPL/Open80017a
+      status: ref_pass
+      blocker: verify a built v0.2 release Gerbers PMOS lifecycle substitution and quantitative A/B results
+    - project: barnabywalters/Schraeg
+      status: pass_with_erratum
+      blocker: locate or validate an attenuverter-range fix and measured resonance-CV and FM behavior
+    - project: rabid.audio Bass Chorus
+      status: hold
+      blocker: wait for breadboard confirmation final schematic editable PCB fabrication files build evidence and measured BBD clock noise and bandwidth
+    - project: bosco-drg/Analog-Compressor-Pedal
+      status: hold
+      blocker: verify an explicit hardware/source license and add BOM calibration procedure measured transfer curves noise and attack/release results
+    - project: rockola/triton-delay
+      status: hold
+      blocker: verify upstream forum lineage completed-build evidence BOM calibration and quantitative PT2399 noise bandwidth and modulation behavior
+    - project: gtfields13/PSX011_SSI2100_Demo_Board
+      status: hold
+      blocker: verify an explicit reusable hardware license completed build and measured compressor and expander transfer behavior
+    - project: Randomwaves/Drumboy-Pro
+      status: hold
+      blocker: resolve SGTL5000 lifecycle and add quantitative analog input output noise THD headroom and clock coupling measurements
+    - project: minisystem/SIP-Modules
+      status: hold
+      blocker: establish explicit hardware licensing and identify the exact current source revision for each module
+    - project: PhysicsDptAngers/polyUAnalog
+      status: published_evidence_completion
+      blocker: wait until 2026-12-16 unless a hardware revision independent replication or measured PWM-sideband crosstalk rail-loading thermal or VCF-slope result appears
+    - project: benjiaomodular/HackableDelay
+      status: published
+      blocker: wait until 2026-12-16 unless a hardware revision CV-control addition or measured noise bandwidth headroom delay-range overload or piezo-input result appears
+    - project: MarkWestbroek/MusicBrain VCF8-kern
+      status: published_reference
+      blocker: wait until 2026-12-16 unless the current board is fabricated and bus channel matching calibration Bode noise crosstalk or switching-transient evidence appears
+    - project: apaleslimghost/synths Dolphins
+      status: published_reference
+      blocker: wait until 2026-12-16 unless a versioned Gerber release verified build guide current physical proof calibration or quantitative delay-chain measurements appear
+  note: daily standalone gates do not narrow the weekly analog mine
+  next_run_rule_change:
+    date: 2026-11-16
+    stream: weekly_analog
+    status: implemented_in_tracker_evidence
+    change: add current_revision_evidence with measured_build functional_build fabricated_unassembled source_only and unknown values beside physical measurement and licence-scope evidence
+    regression_test: retain exceptional source-only architectures as REF_PASS while preventing physical proof from an obsolete revision from upgrading an unbuilt current revision
+    keep_or_remove_decision: keep; the field separated Anthracite and eHandPan measured builds from HAGIWO and Super Synthesis functional-build evidence without excluding the reference lane
+
+feedback:
+  last_answers: {}
+  pending_rule_changes: []
+  next_run_search_debt:
+    - "weekly analog: recheck TouchSynth only after flash calibration persistence another board MIDI or scan validation a hardware revision independent replication or substantial new noise thermal or PWM-coupling measurements"
+    - "weekly analog: seek an independent LM13700 VCA replication with gain feedthrough noise THD bandwidth headroom channel matching and multi-temperature data"
+    - "weekly analog: find a current licensed analog multiplier ring-modulator or panner with editable EDA fabrication files and measured carrier rejection feedthrough noise and distortion"
+    - "weekly analog: continue current compressors and SSI2100 plus SSI2162 BBD or compandor systems; require build proof and analyzer-grade transfer noise clock-leakage and overload recovery evidence"
+    - "weekly analog: prioritize self-hosted university and alternative-forge digitally calibrated VCO or VCF hardware with persistent DAC trims multi-unit temperature data and fabrication releases"
+    - "daily: verify recheck queue against current primary artifacts and both publication streams"
+    - "daily: expand Codeberg/GitLab/SourceHut/Hackaday/forum lanes before ranking"
+    - "weekly analog: continue hidden-gems registry revalidation under weekly_deep and distinguish simulated bench-electrical acoustic listening-only and absent measurements"
+    - "weekly analog: find a fabricated licensed SSI2100 plus SSI2162 compandor or BBD effect with editable EDA and measured tracking clock leakage SNR and overload recovery"
+    - "weekly analog: find a licensed SSI2190 or SSI2164 panner mixer with editable EDA DAC recall and measured noise crosstalk pan law headroom and control feedthrough"
+    - "weekly analog: revisit Rabid Audio Bass Chorus after breadboard proof and PCB release; resolve Basari through primary Codeberg access"
+    - "weekly analog: find a current licensed analog compressor with build evidence attack release calibration and measured transfer curves; recheck bosco-drg only if licensing appears"
+    - "weekly analog: search university pages GitLab self-hosted Git and personal sites for digitally assisted analog VCO VCF calibration and preset routing"
+    - "weekly analog: resolve Hands of Svarog J3RK lineage qualify a current headphone driver and verify Keep v4 production source Gerber correspondence"
+    - "weekly analog: add physical_evidence_class beside measurement_class so production assembled bare-PCB breadboard simulation-only and absent evidence cannot collapse into built"
+    - "weekly analog: recheck the SSI2100 demo board only after licensing build proof and compressor expander measurements appear"
+    - "weekly analog: resolve Drumboy Pro SGTL5000 lifecycle and SIP-Modules licence/revision state before reconsideration"
+    - "weekly analog: recheck AMP8611 only after a full v2.x build protection and fault tests or analyzer-grade noise THD+N IMD crosstalk and thermal evidence"
+    - "weekly analog: resolve rsholmes PMF and ARP envelope-follower upstream circuit rights before promotion"
+    - "weekly analog: find current open hardware using digitally measured or DAC-trimmed analog VCO or VCF calibration with temperature and tracking data"
+    - "weekly analog: recheck MusicBrain VCF8 only after fabricated current hardware bus validation calibration and quantitative channel-matching Bode noise crosstalk or switching-transient evidence"
+    - "weekly analog: recheck Dolphins only after a versioned fabrication release current physical proof build guide and clock-noise bandwidth feedback and overload measurements"
+    - "weekly analog: independently reproduce PolyUAnalog PWM sidebands VCF slope inter-voice crosstalk rail loading and multi-temperature calibration"
+    - "weekly analog: recover or replace the dead Rabid Audio chorus primary source; do not promote from cached schematics alone"
+    - "weekly analog: find a fully public editable SSI2190 implementation with BOM Gerbers and measured noise THD control feedthrough headroom and CV law; HAGIWO remains blocked until those artifacts or measurements appear"
+    - "weekly analog: find a licensed current compressor with public editable EDA and measured threshold ratio knee attack release noise and headroom; keep Karolina Gontarek and christosthp on HOLD until hardware licensing is explicit"
+    - "weekly analog: search university labs and self-hosted repositories for digitally calibrated analog VCO or VCF hardware with DAC trim firmware multi-temperature tracking data and fabrication files"
+    - "weekly analog: test whether the Super Synthesis PDF circuits exactly match current Puget Audio production and reconcile conflicting TVCA current-draw figures before elevating beyond REF_PASS"
+    - "weekly analog: seek an independently replicated eHandPan build and quantify mux settling adjacent-pad crosstalk end-to-end latency ESD behavior and radio or LED supply coupling"
+    - "weekly analog: recheck lonesoulsurfer 7_Channel_Mixer only after the NE5532 supply minimum input capacitor polarity and documentation-to-schematic mismatch are corrected or explicitly justified"
+    - "weekly analog: qualify the PT2258 lifecycle or find a current six-channel analog volume replacement with mute-safe preset transitions and measured multichannel performance"
+    - "weekly analog: measure mohoyt output_mixer pan law headphone output impedance load stability noise THD crosstalk current and BD139 or BD140 thermal spread"
+    - "weekly analog: add DAC recall and automated gain feedthrough Bode tracking quadrature and temperature tests to the selected SSI2164 VCA and SVF reference paths"
+
+
+weekly_analog:
+  latest_digest_date: 2026-12-21
+  source_review_completed: 2026-12-21
+  explicit_questionnaire_answers: {}
+  last_run_review_2026_12_21:
+    profile: weekly_deep
+    candidates_inspected: 20
+    domains_searched: 23
+    domains_outside_github: 22
+    source_classes: 8
+    query_families: 5
+    post_shortlist_lanes_completed: 2
+    ranked: 0
+    outcome: no_promotion
+    primary_gates: public_circuit_source_and_explicit_hardware_license
+    reasons: >
+      Best near-misses had schematic or KiCad evidence but no explicit hardware licence,
+      or project-page schematics without editable fabrication sources and licence evidence.
+      No filler was promoted.
+    build_and_hardware: not_run
+    registry_additions:
+      - hardlabs.io/boards
+      - thatcorp.com/design-support
+      - hackaday.io/project/203016-signal-modular-synthesizer
+      - hackaday.io/project/206761-diy-modular-analog-synthesizer
+      - spinsemi.com/Products/appnotes/spn1001/AN-0001.pdf
+    recheck_queue:
+      - project: DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA
+        status: hold
+        blocker: explicit hardware licence, BOM, fab-ready KiCad/gerbers and measured board performance
+      - project: gehel/synth
+        status: hold
+        blocker: inspect individual VCO/LFO/VCA schematics, calibration and explicit hardware licence
+      - project: jypma/modsynth
+        status: hold
+        blocker: resolve root and upstream hardware licences; audit generated exports and PT2399 delay revision
+      - project: ConDarth/modulin
+        status: hold
+        blocker: explicit hardware licence and editable source/fabrication package; characterize thermal tuning drift
+      - project: nickajeglin/Eurorack-pcbs
+        status: hold
+        blocker: explicit licence and derivative provenance; inspect VCO V2.0 and VCA native source
+      - project: SiGNAL Modular Synthesizer
+        status: hold
+        blocker: explicit hardware licence, native KiCad, BOM/Gerbers and build measurements
+      - project: MAD 1.1 Modular Audio Devices
+        status: hold
+        blocker: source release, licence and current revision/build verification
+      - project: brer-rabbit/zoxnoxious
+        status: repeat_blocked
+        blocker: wait until 2026-12-31 unless material hardware/source delta; also verify hardware licence scope
+  next_run_search_debt:
+    - revalidate Mod Wiggler, SourceHut and electro-music direct access
+    - search licensed AS2164/SSI2164 quad VCA source packages with fabrication files and measurements
+    - inspect gehel/synth individual board schematics and licence metadata
+    - resolve jypma/modsynth licence and third-party circuit lineage
+    - recheck SiGNAL only after native EDA/BOM/licence appears
+    - follow the 2026-09 Hackaday student synth only after original circuit source is published
+    - extend SSI2140/SSI2190 filter discovery through non-GitHub project hubs and manufacturer evaluation-board derivatives
+  note: >
+    Zero ranked items is intentional; no publication tracker rows or selected-project rows were added. No hardware build, simulation, or electrical measurements were performed.
+
+ 
+daisy_teensy_watch:
   latest_digest_date: 2026-12-30
   explicit_questionnaire_answers: {}
   last_run_review:
@@ -174,6 +771,8 @@ daisy_teensy_watch:
       - pjrc.com
       - reverbose.com
       - thefirmwarehub.com
+      - hackaday.io
+      - eight4awish.com
     source_classes:
       - code_repository_and_release_hosts
       - specialist_forums
@@ -194,7 +793,7 @@ daisy_teensy_watch:
       plausible_candidates_reviewed: 15
       additional_lanes_after_shortlist: 3
       reusable_source_pages_added_or_updated: 22
-      stop_rule: "Three additional independent search lanes after the first shortlist; remaining PJRC direct retrieval remains degraded and no further qualifying Teensy artifact emerged."
+      stop_rule: "Three additional independent search lanes after the first shortlist; remaining PJRC direct retrieval remains degraded and no further qualifying Teensy firmware release emerged."
     candidate_pool_reviewed:
       - Eight4aWish/eurorack_daisy_patch_init
       - Peteranthony1st/PZD-Daisy-Pod-Groovebox
@@ -215,14 +814,14 @@ daisy_teensy_watch:
       - Eight4aWish/eurorack_daisy_patch_init: "Material repeat: Joy on Legio v1.0.0, 48 Braids models, 96 kHz/24 samples, released 2026-12-28."
       - Peteranthony1st/PZD-Daisy-Pod-Groovebox: "Material repeat: v4.3.4/v4.3.5; VoiceGuard/NoteQueue overload management, chord mode, wet/dry print, sampler voices."
       - code-alt/DaisyBench: "Material repeat: source v0.1.7 adds sensors, displays, GPIO expanders and LCD/LED tests."
+      - palmerr23/control_TLV320AIC3104: "Material repeat against Codex-weekly hard record: Dec28 ADC/DAC power gating APIs and 8x8 example; license/version conflicts."
     watch:
       - StubeMusic/OndaKit
     no_new_pjrc_audio_firmware_release: true
-    pjrc_teensyduino_1_63_beta_watch: "Forum announcement surfaced 2026-12-29; official download page still 1.62, announcement body/package unavailable, no audio-specific change verified."
     foundation_updates:
-      - "Teensyduino 1.63 Beta #1 announcement only; no official package/changelog or audio-specific delta verified, keep watch-only."
+      - "Teensyduino 1.63 Beta #1 announcement surfaced 2026-12-29; official download page still lists 1.62 and announcement body/package could not be retrieved; no audio-specific delta verified."
     findings:
-      - "Joy on Legio v1.0.0: tag joy_legio-v1.0.0; commit a8f0782 (2026-12-28 12:23 UTC); 48 Braids models at 96 kHz/24-sample blocks; README 122020 vs commit 122024 B (4-byte mismatch); release BIN SHA b3ab2aca560c3188964662e550fbffbeed8496cc3218288f83c677eb17ca02ba; MIT; make/test-host/DFU path; no independent physical validation."
+      - "Joy on Legio v1.0.0: tag joy_legio-v1.0.0; commit a8f0782bc64ae769e43d1f29112b35aedfcd96ee (2026-12-28 12:23 UTC); 48 Braids models at 96 kHz/24-sample blocks; README says 122020 B, commit message 122024 B (4-byte discrepancy); release BIN SHA b3ab2aca560c3188964662e550fbffbeed8496cc3218288f83c677eb17ca02ba; MIT; make/test-host/DFU path; no independent physical validation."
       - "PZD v4.3.5: commit 53f8982 (2026-12-28 17:24 UTC); v4.3.4 preceded on 2026-12-27. VoiceGuard/NoteQueue, chord mode, wet/dry sequencer print, 16 sampler voices; PolyForm Noncommercial 1.0.0."
       - "DaisyBench v0.1.7: commit e023aff (2026-12-29 06:24 UTC); Cargo.toml/release notes version 0.1.7; sensor/display/expander models and LCD/LED tests; MIT; no matching release asset verified."
       - "palmerr23/control_TLV320AIC3104: commit 1e494392 (2026-12-28 01:00 UTC) adds default/per-channel/per-codec ADCpower/DACpower and 8x8 example; author reports 40 mA DAC and ~15 mA ADC saving per board. Root GPL-3.0 conflicts with MIT source comments; README V1.5/header V1.6 Jan2027/library.properties 1.2.0; no tag."
@@ -237,6 +836,8 @@ daisy_teensy_watch:
       - "Teensy 8x8/16x16 thread: canonical thread starts 2024 and latest-listing activity alone is not a delta; the separate Dec28 TLV320AIC3104 driver commit is promoted as its own source update."
       - "OndaKit: public app not yet available; remain watch-only."
       - "Teensyduino 1.60: PJRC release dated 2026-02-18, not a fresh run event. Teensyduino 1.63 Beta #1 was newly listed, but no official package/changelog or audio-specific change verified; FOUNDATION_UPDATE watch only."
+      - "Teensy Flexible USB: first public release dated 2026-11-12, before cutoff and prior successful scan; no new material source delta verified."
+      - "Audio System Design Tool++: current PJRC reply resurfaces an old thread; latest GitHub source commit 2026-11-20, before the previous successful scan."
     persistence:
       branch: watch/daisy-teensy-2026-12-30
       status: PR_pending
@@ -247,6 +848,7 @@ daisy_teensy_watch:
       - "For real-time overload managers, inspect thresholds, callback/control-thread priority, note scheduling and recovery policy rather than repeating the release headline."
       - "Keep the exact licence text beside GitHub metadata; PZD is PolyForm Noncommercial despite misleading repository search metadata."
       - "Keep the Legio/Seed2 DFM target separate from Daisy Field; no pin, clock, memory or audio-I/O compatibility inferred."
+      - "Keep codec power-control features distinct from firmware releases; check current draw, mute sequencing and register timing on real hardware."
       - "Non-interactive run: questionnaire omitted and no feedback inferred; explicit questionnaire answers remain empty."
     next_run_search_debt:
       - "Recheck OndaKit after public app opens in January; inspect generated C++ source, app licence, build and hardware tests."
