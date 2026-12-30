@@ -54,7 +54,7 @@
 - v4.3.5: Chord mode dell'arpeggiatore; Print delle tracce MIDI in modalità dry o wet (delay/reverb inclusi); sampler configurabile fino a 16 voci; protezione dal sovraccarico.
 
 **Architettura real-time da studiare**
-- VoiceGuard misura il costo per engine nel callback audio. Le soglie dichiarate nel sorgente sono 76% per il carico sostenuto e 85% per il breve periodo; l'obiettivo dopo lo shedding è circa 74%.
+- VoiceGuard misura il costo per engine nel callback audio. Le soglie dichiarate nel sorgente sono 76% per il carico sostenuto e 85% per il breve periodo; l'obiettivo dopo lo shedding è circa 74%; i grains vengono ripristinati solo quando il carico smoothed scende sotto 68%.
 - Se il carico resta alto, il motore che consuma più CPU cede voci: prima note rilasciate, poi le più vecchie; mantiene le note più recenti e la nota più bassa tenuta. I drum vengono trattati per ultimi.
 - Due blocchi consecutivi oltre il 100% provocano uno shedding più rapido. I grains vengono ridotti a gruppi di quattro e ripristinati gradualmente quando il margine torna disponibile.
 - NoteQueue ritarda le nuove note quando il costo previsto supererebbe l'80%; le distribuisce nel tempo fino a 20 ms. Il sorgente dice esplicitamente che non le scarta. È VoiceGuard a rilasciare voci già attive se il carico continua a superare i limiti.
@@ -152,7 +152,7 @@ Il forum PJRC ha elencato il thread Teensyduino 1.63 Beta #1 il 29 dicembre (vis
 - Famiglie di query: Daisy Projects/Examples; PJRC Audio Projects; GitHub releases/commits; indici indipendenti/alternative host; verifica esatta di commit, licenza, build e asset.
 - Candidate pool: 15 progetti plausibili.
 - Dopo la prima shortlist: tre ulteriori corsie indipendenti (Legio/Braids, PZD release/source e Teensy codec power-driver).
-- Fonti riutilizzabili aggiunte/aggiornate nel registry: 22.
+- Fonti riutilizzabili aggiunte/aggiornate nel registry: 23.
 - Stop rule: due corsie aggiuntive non hanno prodotto ulteriori candidati Teensy qualificati; PJRC direct retrieval rimane degradata.
 
 ## Prompt improvement for next run
