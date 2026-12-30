@@ -823,7 +823,7 @@ daisy_teensy_watch:
     findings:
       - "Joy on Legio v1.0.0: tag joy_legio-v1.0.0; commit a8f0782bc64ae769e43d1f29112b35aedfcd96ee (2026-12-28 12:23 UTC); 48 Braids models at 96 kHz/24-sample blocks; README says 122020 B, commit message 122024 B (4-byte discrepancy); release BIN SHA b3ab2aca560c3188964662e550fbffbeed8496cc3218288f83c677eb17ca02ba; MIT; make/test-host/DFU path; no independent physical validation."
       - "PZD v4.3.5: commit 53f8982 (2026-12-28 17:24 UTC); v4.3.4 preceded on 2026-12-27. VoiceGuard/NoteQueue, chord mode, wet/dry sequencer print, 16 sampler voices; PolyForm Noncommercial 1.0.0."
-      - "DaisyBench v0.1.7: commit e023aff (2026-12-29 06:24 UTC); Cargo.toml/release notes version 0.1.7; sensor/display/expander models and LCD/LED tests; MIT; no matching release asset verified."
+      - "DaisyBench v0.1.7: commit e023aff (2026-12-29 06:24 UTC); Cargo.toml/release notes version 0.1.7; sensor/display/expander models and LCD/LED tests; MIT; GitHub release v0.1.7 and 143.5 MB Windows ZIP asset verified; no SHA-256 listed."
       - "palmerr23/control_TLV320AIC3104: commit 1e494392 (2026-12-28 01:00 UTC) adds default/per-channel/per-codec ADCpower/DACpower and 8x8 example; author reports 40 mA DAC and ~15 mA ADC saving per board. Root GPL-3.0 conflicts with MIT source comments; README V1.5/header V1.6 Jan2027/library.properties 1.2.0; no tag. TI Rev G datasheet register map confirms R19-D2/R22-D2 ADC and R37-D7/D6 DAC power bits."
     rejected_or_held:
       - "STR500-stringSampler: latest primary commit is 2026-12-11 Update _str500_maincode.pd; no qualifying delta after that commit."
