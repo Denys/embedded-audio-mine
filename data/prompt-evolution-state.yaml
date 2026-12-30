@@ -840,7 +840,9 @@ daisy_teensy_watch:
       - "Audio System Design Tool++: current PJRC reply resurfaces an old thread; latest GitHub source commit 2026-11-20, before the previous successful scan."
     persistence:
       branch: watch/daisy-teensy-2026-12-30
-      status: PR_pending
+      status: PR_open
+      pr_number: 91
+      pr_url: https://github.com/Denys/embedded-audio-mine/pull/91
       self_review: pending
       ci_checks: none_configured
     prompt_improvement:
