@@ -25,7 +25,7 @@
 - L'FM è letta una volta per blocco, quindi aggiornata a 4 kHz.
 - engine.cpp separa il motore Braids dalla mappatura del pannello Legio.
 - Due insiemi di flag: board/open-legio con -ffast-math; Braids/engine con -O2, IEEE float e -fshort-enums. La separazione evita che il fast-math del BSP alteri le guardie numeriche del motore.
-- Immagine dichiarata: **122.020 / 131.072 byte**, circa **8,8 KiB liberi**. SHA-256 pubblicato: b3ab2aca560c3188964662e550fbffbeed8496cc3218288f83c677eb17ca02ba.
+- Immagine dichiarata: il README riporta **122.020 / 131.072 byte**, mentre il commit di release riporta **122.024 / 131.072 byte**: discrepanza di 4 byte da risolvere misurando il BIN scaricato. Entrambi implicano circa **8,8 KiB liberi**. SHA-256 pubblicato: b3ab2aca560c3188964662e550fbffbeed8496cc3218288f83c677eb17ca02ba.
 - Build: make setup, make; test host: make test-host; flash: Daisy Web Programmer o make flash/dfu-util in DFU ROM.
 
 **Hardware/elettronica**
