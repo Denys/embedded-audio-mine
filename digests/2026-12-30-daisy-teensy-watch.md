@@ -37,7 +37,7 @@
 
 **Adattamento al Custom Pedals Multi-Delay / Daisy Field:** studiare la separazione engine.cpp/board layer, il test host e la policy dei flag; non riutilizzare direttamente il BSP Legio. Per Field servono porting e verifica separati di clock, callback, pinout, memoria e I/O. Nessuna compatibilità Field è dimostrata.
 
-**Caveat:** release BIN e SHA sono documentati; il monitor non ha eseguito build o flash e non ha trovato una misura indipendente di CPU/latency né una prova fisica Legio verificata.
+**Caveat:** release BIN e SHA sono documentati; il monitor non ha eseguito build o flash e non ha trovato una misura indipendente di CPU/latency né una prova fisica Legio verificata. Il feed commit mostra anche commit successivi per rinominare la cartella, azzerare il default FM e completare il fetch di stmlib; non sono nel default branch verificato (che continua a elencare legio_braids), quindi non li conto come modifiche rilasciate.
 
 ## 2. PZD Daisy Pod Groovebox v4.3.4 / v4.3.5 — gestione del sovraccarico audio
 
@@ -147,7 +147,7 @@ Il forum PJRC ha elencato il thread Teensyduino 1.63 Beta #1 il 29 dicembre (vis
 ## Search audit
 
 - Profilo: daily_broad.
-- Domini: 11; 10 non-GitHub.
+- Domini: 10; 9 non-GitHub.
 - Classi: repository/release host, forum specialistici, pagine di progetto/build, indici firmware, pagine vendor/community.
 - Famiglie di query: Daisy Projects/Examples; PJRC Audio Projects; GitHub releases/commits; indici indipendenti/alternative host; verifica esatta di commit, licenza, build e asset.
 - Candidate pool: 15 progetti plausibili.
