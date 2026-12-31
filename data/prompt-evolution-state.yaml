@@ -803,7 +803,10 @@ daisy_teensy_watch:
       - Check Teensyduino 1.63 Beta #2 and any Audio Library-specific change.
       - Monitor new Daisy Garden projects but suppress legacy rehosts and listing-only activity.
     persistence:
-      branch: watch/daisy-teensy-2026-12-31
-      pr: pending
-      merge: pending
-      post_merge_verification: pending
+      content_branch: watch/daisy-teensy-2026-12-31
+      content_pr: 93
+      content_merge: 6599a70a6ff5e9954b542f54b5f7408c8b475237
+      content_post_merge_verification: completed
+      verified_main_sha_after_content_merge: 6599a70a6ff5e9954b542f54b5f7408c8b475237
+      status_update_branch: watch/daisy-teensy-2026-12-31-postmerge
+      status_update_pr: pending
