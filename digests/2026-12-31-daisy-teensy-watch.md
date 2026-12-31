@@ -162,6 +162,12 @@ Il corpo dell'annuncio e il pacchetto beta sono ora recuperabili. Novità verifi
 - Oltre 30 lead/candidati triagiati. Le date dei listing Garden sono state separate dalle date dei tag/commit; i changelog v0.2.0/v2.0.0 non sono stati presentati come release perché mancano tag e BIN corrispondenti.
 - Anti-repeat: nessun nuovo alert per Eight4aWish; i record del 22 e 30 dicembre restano invariati. Il release Alchemy v1.3.0 era già disponibile prima del precedente alert e viene quindi soppresso.
 
+## Persistenza GitHub
+
+- PR #93 merged via squash; merge commit: `6599a70a6ff5e9954b542f54b5f7408c8b475237`.
+- Main sincronizzato e verificato sullo stesso SHA dopo il merge; digest, publication log, selected projects, anti-repeat index, source registry e prompt state riletti.
+- Self-review completata. Nessun CI/check run configurato; Copilot review non disponibile per quota. Nessun build, flash o test hardware eseguito dal monitor.
+
 ## TL;DR
 
 - **Flowerbox / Perennial / Lotus:** aggiornamento condiviso del 30 dicembre; FSW1 effetto/bypass, FSW2 tap tempo, test hardware documentati e bench AD2. È il riferimento più utile per architettura e validazione del Custom Pedals Multi-Delay. I nuovi tag/BIN v2.0.0 non sono ancora pubblicati.
@@ -169,4 +175,4 @@ Il corpo dell'annuncio e il pacchetto beta sono ora recuperabili. Novità verifi
 - **ProgPedals / EARTHLING:** sorgenti e patch utili per reverse/variable-speed delay, grain, cross-feedback e reverb; licenze e benchmark non uniformi.
 - **Ethereal Delay:** riferimento per pitch-shifted feedback (+5 semitoni per repeat), con Bell patch e BIN; Bell è ancora beta.
 - **Teensy:** O_C-Phazerville v2.1-beta offre pipeline float32 e scheduling audio-priority, ma licenza non verificata. Teensyduino 1.63 Beta #1 aggiunge debugger e supporto PSRAM, senza delta Audio Library verificato.
-- **Persistenza GitHub:** PR e verifica post-merge da completare; nessun merge o test hardware viene dichiarato in anticipo.
+- **GitHub:** PR #93 merged; main verificato al commit `6599a70a6ff5e9954b542f54b5f7408c8b475237`. Self-review completata, nessun CI configurato; nessun test hardware eseguito.
