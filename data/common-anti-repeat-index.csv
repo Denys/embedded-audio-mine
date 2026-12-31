@@ -637,3 +637,4 @@ https://bell.daisy.audio/garden/69w7ms,webgpt_daily,data/published-repo-log.csv,
 motekulo/progpedal_patches,webgpt_daily,data/selected-projects.csv,selected_reference,2026-12-31,,,soft,selected,Pure Data/Heavy delay and reverb patch source; Garden lists MIT but repo LICENSE absent.
 djphazer/O_C-Phazerville,webgpt_daily,data/selected-projects.csv,selected_reference,2026-12-31,,,soft,selected,Teensy 4.1 float32 audio pipeline and audio-priority scheduling; licence unresolved.
 https://bell.daisy.audio/garden,webgpt_daily,data/selected-projects.csv,related_infrastructure,2026-12-31,,,soft,selected,Daisy community project hub with guided browser flashing and new firmware listings.
+daisyaudio/Seed3-DevKit-Desktop,webgpt_daily,data/selected-projects.csv,related_infrastructure,2026-12-31,,,soft,selected,Seed3 Desktop Dev Kit open hardware platform; hardware repo README/LICENSE.txt specifies CERN-OHL-P-2.0; not a Daisy Field target.
