@@ -149,7 +149,7 @@ Il corpo dell'annuncio e il pacchetto beta sono ora recuperabili. Novità verifi
 | Eight4aWish / Secret on Alchemy Lab v1.3.0 | Soppressa: release del 17 dicembre già esistente prima dell'alert sullo stesso repository del 22 dicembre; non è un delta successivo all'ultimo alert. |
 | Eight4aWish / Wish v1.1.0 | Soppressa: già pubblicata il 22 dicembre. |
 | Secret on Legio v1.1.0 | Soppressa: cambia soltanto la mappatura LED, senza delta audio significativo. |
-| Atolla / Qu-Bit Nautilus | HOLD: firmware binario e manuale, ma nessun sorgente o licenza verificabile; interessante resonator a otto delay line, non riutilizzabile come codice. |
+| Atolla / Qu-Bit Nautilus | HOLD: v1.0 pubblicato il 18 dicembre; ZIP da 261.065 byte con BIN, manuale e third-party notices. Installazione via USB drive del Nautilus, non DFU. Nessun sorgente o LICENSE del progetto: interessante resonator a otto delay line, ma non riutilizzabile come codice. [Release](https://github.com/dantedrives/Atolla_Nautilus/releases/tag/v1.0). |
 | DaisyCloudSeed / DaisyBouquet | HOLD: tag del 29 dicembre, ma GitHub content fetch restituisce 404; sorgente/licenza/build non verificabili. |
 | PJRC 8x8/16x16 | HOLD: nuovo Q&A su stack di sette board e carico delle pull-up I²C; nessuna nuova revisione PCB o prova di lunga durata. |
 | Slicer Bomber / Super 16 Phaser | Soppressi: progetti storici ripubblicati nel Garden, senza delta firmware verificato. |
