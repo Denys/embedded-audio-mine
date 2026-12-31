@@ -1,6 +1,6 @@
 # Daisy / Teensy Watch — 31 dicembre 2026
 
-**Run:** 31/12/2026, Europe/Zurich. **Cutoff anti-repeat:** 01/12/2026. **Main di partenza:** `feef4b6f32eeb4595ecfe6aa9283a239005cbff` (SHA verificato prima del branch; il valore canonico completo è registrato nel commit base).
+**Run:** 31/12/2026, Europe/Zurich. **Cutoff anti-repeat:** 01/12/2026. **Main di partenza:** `feef4b6f32ad2284c12e329fc4e5e709f1c824ff`.
 
 ## Executive summary
 
@@ -8,15 +8,15 @@ Questa scansione ha trovato aggiornamenti sostanziali su entrambi gli ecosistemi
 
 1. **Flowerbox + Perennial/Lotus:** aggiornamento condiviso del framework e dei controlli fisici, con prove su Seed3 Pedal DevKit; i changelog v0.2.0/v2.0.0 sono presenti su main, ma non esistono ancora tag o BIN per queste versioni.
 2. **Bonecrusher Rev2.1:** nuovo pacchetto di produzione per un pedale 125B con PCB, BOM, Gerber, STEP, drill template e firmware.
-3. **Secret on Alchemy Lab v1.3.0:** nuovo target hardware e nuova release, ripetizione autorizzata del repository già pubblicato per Joy/Wish/Legio.
-4. **ProgPedals / EARTHLING:** nuove risorse DSP per Daisy con sorgente effettivo e firmware distribuibile; utili come riferimenti, con alcune riserve di licenza.
-5. **Teensy:** O_C-Phazerville v2.1-beta è una nuova release community con pipeline audio float32; Teensyduino 1.63 Beta #1 ha finalmente un changelog e un pacchetto verificabili.
+3. **ProgPedals / EARTHLING:** nuove risorse DSP per Daisy con sorgente effettivo e firmware distribuibile; utili come riferimenti, con alcune riserve di licenza.
+4. **Ethereal Delay:** patch Bell con pitch-shift nel feedback, un riferimento concreto per un nuovo modo del Multi-Delay.
+5. **Teensy:** O_C-Phazerville v2.1-beta è una nuova release community con pipeline audio float32; Teensyduino 1.63 Beta #1 ha changelog e pacchetto verificabili.
 
 Daisy Forum Projects & Examples non ha mostrato un nuovo topic qualificato dopo il 26 dicembre. La nuova superficie di discovery è **Daisy Community Garden**, con pagine di progetto, file binari e flashing guidato da browser: https://bell.daisy.audio/garden
 
 ## 1. Flowerbox v0.2.0 + pedal family
 
-<badge>STRONG_PASS · aggiornamento materiale del 30 dicembre</badge>
+**STRONG_PASS · aggiornamento materiale del 30 dicembre**
 
 - Framework: https://github.com/benjaminjnoack/flowerbox
 - Perennial: https://github.com/benjaminjnoack/perennial
@@ -54,13 +54,13 @@ Il core Flowerbox e i quattro firmware sono stati aggiornati il 30 dicembre. Il 
 
 ## 2. Bonecrusher Rev2.1 — hardware e firmware
 
-<badge>STRONG_PASS · aggiornamento hardware</badge>
+**PASS · aggiornamento hardware**
 
 - Progetto: https://bell.daisy.audio/garden/xbbcxd
 - Hardware base: Seed3 Pedal Dev Kit.
 - Pacchetto di produzione Rev2.1 datato **11 dicembre 2026**.
 
-Il progetto ora espone un set consistente di artefatti: PCB KiCad, BOM, centroid, Gerber, STEP, JLC production ZIP, drill template e artwork per enclosure 125B. Sono presenti un BIN da circa 171 kB e sette file Bell, inclusi il patch principale e il wrapper.
+Il progetto espone un set consistente di artefatti: PCB KiCad, BOM, centroid, Gerber, STEP, JLC production ZIP, drill template e artwork per enclosure 125B. Sono presenti un BIN da circa 171 kB e sette file Bell, inclusi il patch principale e il wrapper.
 
 **Funzioni:** distorsione, pitch shift a quinta/ottava, EQ low/mid/high, noise gate e modulazione smooth/stepped. Due footswitch e due toggle separano bypass, pitch/mod e parametri secondari.
 
@@ -70,27 +70,9 @@ Il progetto ora espone un set consistente di artefatti: PCB KiCad, BOM, centroid
 
 **Caveat hardware:** Garden dichiara MIT a livello di progetto. Il file schematico top-level è di soli 2 kB, mentre sono inclusi separatamente gli schematici Seed3 Pedal DevKit Rev1.x. Prima di ordinare PCB, verificare la gerarchia dei fogli e che il MIT copra esplicitamente anche i file hardware. Non sono pubblicate misure EMC, termiche o audio indipendenti.
 
-## 3. Secret on Alchemy Lab v1.3.0
+## 3. ProgPedals — Warp and weft / Blooming Sparkles
 
-<badge>REF_PASS · material repeat autorizzato</badge>
-
-- Repository già pubblicato: https://github.com/Eight4aWish/eurorack_daisy_patch_init
-- Release: https://github.com/Eight4aWish/eurorack_daisy_patch_init/releases/tag/secret-v1.3.0
-- Target: Hermetic Modular Alchemy Lab V2, con Daisy Seed2 DFM.
-
-La release v1.3.0 del **17 dicembre** introduce un target hardware distinto da Legio e Patch.Init. Il BIN è circa 284,6 kB; il sorgente è nel subproject `daisy_chaos`, con Makefile e Alchemy SDK. Il flashing usa il bootloader Alchemy, non il normale percorso Daisy DFU.
-
-**Delta:** 24 chaotic attractors, controllo TAME basato su delayed feedback per stabilizzare alcuni modelli, V/oct, X/Y CV e fine tune di ±2 semitoni intorno a C3. La release aggiunge anche una gestione LED più esplicita per i modelli che non possono essere “tamed”.
-
-**Perché conta:** è un esempio concreto di controllo numerico di sistemi caotici e di porting di un core DSP verso un target Daisy-based non standard.
-
-**Adattamento:** studiare TAME come sorgente di modulazione lenta/nonlineare per delay time o feedback, con limiti e test di stabilità separati.
-
-**Anti-repeat:** il repository era già stato pubblicato per Wish e Joy/Legio. La ripetizione è autorizzata esclusivamente per il nuovo target Alchemy Lab V2 e la nuova release v1.3.0. Wish v1.1.0 era già nel log del 22 dicembre e non viene ripubblicato. Secret on Legio v1.1.0 cambia soltanto la mappatura LED, senza delta audio sufficiente.
-
-## 4. ProgPedals — Warp and weft / Blooming Sparkles
-
-<badge>REF_PASS · nuove distribuzioni Daisy Garden</badge>
+**REF_PASS · nuove distribuzioni Daisy Garden**
 
 - Warp and weft: https://bell.daisy.audio/garden/m58wmn
 - Blooming Sparkles: https://bell.daisy.audio/garden/fdszrm
@@ -107,9 +89,9 @@ Entrambi sono stati pubblicati nel Garden circa 15 giorni prima della scansione,
 
 **Caveat:** le pagine Garden dichiarano MIT, ma il repository GitHub non espone un file LICENSE. Trattare il sorgente Pd come riferimento finché la licenza del repository non è chiarita. Non sono pubblicate misure CPU o test hardware riproducibili.
 
-## 5. EARTHLING / CompletedFX — libreria di effetti DaisyDuino
+## 4. EARTHLING / CompletedFX — libreria di effetti DaisyDuino
 
-<badge>REF_PASS · nuovo progetto community</badge>
+**REF_PASS · nuovo progetto community**
 
 - Garden: https://bell.daisy.audio/garden/jhjjkq
 - Repository: https://github.com/VeePedalDude/CompletedFX
@@ -124,9 +106,9 @@ Due esempi particolarmente rilevanti:
 
 **Caveat:** nessun hardware design nel repository, nessun CI o benchmark CPU verificato; build manuale via Arduino IDE/DaisyDuino. Il target Terrarium è una piattaforma hardware commerciale.
 
-## 6. Ethereal Delay — Bell / Seed3 Desktop Dev Kit
+## 5. Ethereal Delay — Bell / Seed3 Desktop Dev Kit
 
-<badge>REF_PASS · nuovo esempio community</badge>
+**REF_PASS · nuovo esempio community**
 
 - Garden: https://bell.daisy.audio/garden/69w7ms
 - Hardware: https://github.com/daisyaudio/Seed3-DevKit-Desktop
@@ -136,9 +118,9 @@ La pagina Garden, pubblicata circa nove giorni prima della scansione, contiene u
 
 **Adattamento:** prototipo di una modalità pitch-shifted feedback nel Multi-Delay. Va verificato il guadagno di loop e la crescita spettrale prima di aumentare il numero di repeat.
 
-**Hardware:** Desktop Dev Kit con controlli fisici, stereo I/O, MIDI, SD, headphone e CV/gate. Il repository hardware documenta schematico, KiCad e BOM sotto CERN-OHL-P-2.0; il README del repository è la fonte di licenza da seguire. Bell è ancora una piattaforma in evoluzione; non sono disponibili benchmark C++ o misure real-time indipendenti.
+**Hardware:** Desktop Dev Kit con controlli fisici, stereo I/O, MIDI, SD, headphone e CV/gate. Il repository hardware documenta schematico, KiCad e BOM sotto CERN-OHL-P-2.0. Bell è ancora una piattaforma in evoluzione; non sono disponibili benchmark C++ o misure real-time indipendenti.
 
-## 7. Teensy
+## 6. Teensy
 
 ### O_C-Phazerville v2.1-beta
 
@@ -160,16 +142,17 @@ Build documentata con PlatformIO, ambiente T41_audio e upload Teensy. Release HE
 
 Il corpo dell'annuncio e il pacchetto beta sono ora recuperabili. Novità verificate: debugger sperimentale per Teensy 4.1, supporto fino a 24 MB PSRAM e correzione del bus stall con doppia PSRAM su FlexSPI2. Non è emersa una modifica specifica alla Audio Library. Beta, non baseline di produzione.
 
-## 8. Non promossi / anti-repeat
+## 7. Non promossi / anti-repeat
 
 | Lead | Decisione |
 |---|---|
+| Eight4aWish / Secret on Alchemy Lab v1.3.0 | Soppressa: release del 17 dicembre già esistente prima dell'alert sullo stesso repository del 22 dicembre; non è un delta successivo all'ultimo alert. |
+| Eight4aWish / Wish v1.1.0 | Soppressa: già pubblicata il 22 dicembre. |
+| Secret on Legio v1.1.0 | Soppressa: cambia soltanto la mappatura LED, senza delta audio significativo. |
 | Atolla / Qu-Bit Nautilus | HOLD: firmware binario e manuale, ma nessun sorgente o licenza verificabile; interessante resonator a otto delay line, non riutilizzabile come codice. |
-| DaisyCloudSeed / DaisyBouquet | HOLD: tag del 29 dicembre, ma licenza root non trovata e nessun asset firmware/build verificato. |
+| DaisyCloudSeed / DaisyBouquet | HOLD: tag del 29 dicembre, ma GitHub content fetch restituisce 404; sorgente/licenza/build non verificabili. |
 | PJRC 8x8/16x16 | HOLD: nuovo Q&A su stack di sette board e carico delle pull-up I²C; nessuna nuova revisione PCB o prova di lunga durata. |
 | Slicer Bomber / Super 16 Phaser | Soppressi: progetti storici ripubblicati nel Garden, senza delta firmware verificato. |
-| Wish v1.1.0 | Soppressa: già pubblicata il 22 dicembre. |
-| Secret on Legio v1.1.0 | Soppressa: delta soltanto LED/UI, nessuna modifica audio significativa. |
 | Nebulae Granular Looper | Soppressa: ultimo commit verificato 23 settembre, fuori finestra e senza delta recente. |
 
 ## Audit della ricerca
@@ -177,13 +160,13 @@ Il corpo dell'annuncio e il pacchetto beta sono ora recuperabili. Novità verifi
 - Daisy forum Projects & Examples, Daisy Garden, PJRC Audio Projects, forum PJRC generale, GitHub release/commit e pagine hardware ufficiali controllati separatamente.
 - Exa Search e Fetch hanno funzionato; non è stata trovata una skill Exa dedicata nell'elenco delle skill installate.
 - Oltre 30 lead/candidati triagiati. Le date dei listing Garden sono state separate dalle date dei tag/commit; i changelog v0.2.0/v2.0.0 non sono stati presentati come release perché mancano tag e BIN corrispondenti.
-- Anti-repeat: il solo repository ripetuto in modo esplicito è Eight4aWish, per il nuovo target Alchemy Lab V2 e la release v1.3.0. Wish v1.1.0 e le modifiche LED-only sono state soppresse.
+- Anti-repeat: nessun nuovo alert per Eight4aWish; i record del 22 e 30 dicembre restano invariati. Il release Alchemy v1.3.0 era già disponibile prima del precedente alert e viene quindi soppresso.
 
 ## TL;DR
 
 - **Flowerbox / Perennial / Lotus:** aggiornamento condiviso del 30 dicembre; FSW1 effetto/bypass, FSW2 tap tempo, test hardware documentati e bench AD2. È il riferimento più utile per architettura e validazione del Custom Pedals Multi-Delay. I nuovi tag/BIN v2.0.0 non sono ancora pubblicati.
 - **Bonecrusher Rev2.1:** pacchetto 125B con PCB, BOM, Gerber, STEP, produzione JLC e Bell firmware; progetto MIT, ma verificare gerarchia dello schematico e ambito della licenza hardware.
-- **Secret Alchemy Lab v1.3.0:** nuovo target Daisy Seed2 DFM e firmware con 24 attrattori/TAME; ripetizione autorizzata per nuovo hardware target e release.
-- **ProgPedals, EARTHLING ed Ethereal Delay:** sorgenti/patch utili per reverse/variable-speed delay, granular/cross-feedback e pitch-shifted feedback; licenze e benchmark non uniformi.
-- **Teensy:** O_C-Phazerville v2.1-beta offre una pipeline float32 e scheduling audio-priority, ma licenza non verificata. Teensyduino 1.63 Beta #1 aggiunge debugger e supporto PSRAM, senza delta Audio Library verificato.
+- **ProgPedals / EARTHLING:** sorgenti e patch utili per reverse/variable-speed delay, grain, cross-feedback e reverb; licenze e benchmark non uniformi.
+- **Ethereal Delay:** riferimento per pitch-shifted feedback (+5 semitoni per repeat), con Bell patch e BIN; Bell è ancora beta.
+- **Teensy:** O_C-Phazerville v2.1-beta offre pipeline float32 e scheduling audio-priority, ma licenza non verificata. Teensyduino 1.63 Beta #1 aggiunge debugger e supporto PSRAM, senza delta Audio Library verificato.
 - **Persistenza GitHub:** PR e verifica post-merge da completare; nessun merge o test hardware viene dichiarato in anticipo.
