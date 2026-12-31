@@ -774,7 +774,6 @@ daisy_teensy_watch:
     promoted:
       - flowerbox_v0.2.0_and_perennial_lotus_source_updates
       - bonecrusher_rev2_1_hardware_production_package
-      - secret_alchemy_lab_v1_3_0_material_repeat
       - progpedals_warp_and_weft
       - progpedals_blooming_sparkles
       - earthling_completedfx
@@ -784,22 +783,19 @@ daisy_teensy_watch:
     held:
       - oc_phazerville_v2_1_beta_license_unresolved
       - atolla_binary_only_no_source_license
-      - daisycloudseed_no_root_license_or_release_asset
+      - daisycloudseed_github_content_404
       - pjrc_8x8_16x16_thread_activity_without_new_artifact
     anti_repeat:
-      material_repeat:
-        - repo: Eight4aWish/eurorack_daisy_patch_init
-          prior_alerts: 2026-12-22_and_2026-12-30
-          delta: Secret on Alchemy Lab v1.3.0; new Alchemy Lab V2 target and 284552-byte firmware asset
       suppressed:
-        - Wish Patch.Init v1.1.0 already logged 2026-12-22
-        - Secret Legio v1.1.0 LED-only change without audio delta
-        - Slicer Bomber and Super 16 Phaser are legacy rehosts without material changes
+        - Eight4aWish Secret on Alchemy Lab v1.3.0 released 2026-12-17, before the 2026-12-22 alert on the same repository; hard 30-day anti-repeat applies.
+        - Eight4aWish Wish Patch.Init v1.1.0 already logged 2026-12-22.
+        - Secret on Legio v1.1.0 is LED-only and has no material audio delta.
+        - Slicer Bomber and Super 16 Phaser are legacy rehosts without material changes.
     prompt_improvement_delta:
       - Add Daisy Community Garden as a high-value source and distinguish Garden listing dates from actual release/commit dates.
       - Treat changelog-only Flowerbox v0.2.0 and pedal v2.0.0 as source updates, not released binaries until tags/assets exist.
       - Require explicit hardware licence scope and inspect schematic hierarchy before promoting Garden hardware packages.
-      - Keep same-repository repeats only for new hardware targets or materially new firmware assets/features; preserve prior Wish/Joy records.
+      - Preserve hard same-repository anti-repeat even when a previously available subproject was missed; only post-alert material deltas qualify.
     next_run_focus:
       - Verify Flowerbox v0.2.0 and pedal v2.0.0/v1.1.0 tags and firmware assets.
       - Recheck Bonecrusher Rev2.1 schematic hierarchy and hardware licence scope before manufacturing.
