@@ -809,4 +809,5 @@ daisy_teensy_watch:
       content_post_merge_verification: completed
       verified_main_sha_after_content_merge: 6599a70a6ff5e9954b542f54b5f7408c8b475237
       status_update_branch: watch/daisy-teensy-2026-12-31-postmerge
-      status_update_pr: pending
+      status_update_pr: 94
+      status_update_merge: pending
