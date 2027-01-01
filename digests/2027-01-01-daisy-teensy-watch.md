@@ -46,7 +46,7 @@ Un aggiornamento qualificato: **MusicBrain firmware v0.5.134–v0.5.136**, tre r
 
 - Target: Teensy 4.1 con PSRAM.
 - [PlatformIO configuration](https://github.com/MarkWestbroek/MusicBrain/blob/b4350d7dab2a6579d7febe8f2735c49831ad603c/firmware/app-modular-brain/platformio.ini): `board=teensy41`, `platform=teensy@5.1.0`, framework Arduino.
-- Le tre release pubblicano HEX da circa 5,5 MB; flash con PJRC Teensy Loader oppure dall'editor MusicBrain → Teensy → Firmware.
+- Le tre release pubblicano asset HEX; flash con PJRC Teensy Loader oppure dall'editor MusicBrain → Teensy → Firmware.
 - Il progetto usa USB audio; non è documentata un'uscita analogica standalone. I sample bank richiedono microSD e PSRAM.
 
 ### Licenze e caveat
