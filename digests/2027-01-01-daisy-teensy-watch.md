@@ -8,6 +8,10 @@ Un aggiornamento qualificato: **MusicBrain firmware v0.5.134–v0.5.136**, tre r
 
 È una ripetizione autorizzata: MusicBrain era già stato pubblicato il 30 dicembre per v0.5.130–.132; le tre release successive aggiungono funzionalità DSP e musicali indipendenti. Nessun altro candidato ha superato il gate di novità e artefatti.
 
+## Previous questionnaire feedback applied
+
+Nessuna risposta esplicita registrata; nessuna preferenza è stata inferita. Questionario non allegato in questa esecuzione schedulata non-interattiva.
+
 ## 1. MusicBrain v0.5.134–v0.5.136 — sampler, Karplus–Strong e STRUM
 
 **Lane: PASS · repeat materiale autorizzato**
@@ -39,19 +43,19 @@ Un aggiornamento qualificato: **MusicBrain firmware v0.5.134–v0.5.136**, tre r
 - Nuovo `tp_mmb_strum`, otto celle, tra MIDI-IN e una sorgente polifonica.
 - Un accordo ricevuto insieme viene serializzato in una pennata: ordine basso→alto, alto→basso o alternato; Spread regola il tempo tra note. Le note entro 6 ms sono raggruppate e la pennata inizia dopo 6 ms.
 - Bank 37: funkgitaar campionata, con dead/staccato/sustain selezionati per velocity. Bank 38: basso a cinque corde con dead/pluck layers.
-- Il sorgente firmware è in [StrumModule.h](https://github.com/MarkWestbroek/MusicBrain/blob/b4350d7dab2a6579d7febe8f2735c49831ad603c/firmware/app-modular-brain/src/StrumModule.h); il simulatore usa la stessa classe tramite [strum_wasm.cc](https://github.com/MarkWestbroek/MusicBrain/blob/b4350d7dab2a6579d7febe8f2735c49831ad603c/tools/mmb-wasm/strum_wasm.cc).
-- Conversione bank riproducibile con [guitar-to-mmbs.mjs](https://github.com/MarkWestbroek/MusicBrain/blob/b4350d7dab2a6579d7febe8f2735c49831ad603c/tools/mmb-wasm/guitar-to-mmbs.mjs). Test `wasmStrum` e `guitarBanks`; il bounce conferma la sequenza down/up e 6 ms per corda. Non è stato ascoltato né misurato sul Teensy.
+- Il sorgente firmware è in [StrumModule.h](https://github.com/MarkWestbroek/MusicBrain/blob/fw-0.5.136/firmware/app-modular-brain/src/StrumModule.h); il simulatore usa la stessa classe tramite [strum_wasm.cc](https://github.com/MarkWestbroek/MusicBrain/blob/fw-0.5.136/tools/mmb-wasm/strum_wasm.cc).
+- Conversione bank riproducibile con [guitar-to-mmbs.mjs](https://github.com/MarkWestbroek/MusicBrain/blob/fw-0.5.136/tools/mmb-wasm/guitar-to-mmbs.mjs). Test `wasmStrum` e `guitarBanks`; il bounce conferma la sequenza down/up e 6 ms per corda. Non è stato ascoltato né misurato sul Teensy.
 
 ### Build, flash e hardware
 
 - Target: Teensy 4.1 con PSRAM.
-- [PlatformIO configuration](https://github.com/MarkWestbroek/MusicBrain/blob/b4350d7dab2a6579d7febe8f2735c49831ad603c/firmware/app-modular-brain/platformio.ini): `board=teensy41`, `platform=teensy@5.1.0`, framework Arduino.
+- [PlatformIO configuration](https://github.com/MarkWestbroek/MusicBrain/blob/fw-0.5.136/firmware/app-modular-brain/platformio.ini): `board=teensy41`, `platform=teensy@5.1.0`, framework Arduino.
 - Le tre release pubblicano asset HEX; flash con PJRC Teensy Loader oppure dall'editor MusicBrain → Teensy → Firmware.
 - Il progetto usa USB audio; non è documentata un'uscita analogica standalone. I sample bank richiedono microSD e PSRAM.
 
 ### Licenze e caveat
 
-- **Discrepanza da non ignorare:** il file radice [LICENSE](https://github.com/MarkWestbroek/MusicBrain/blob/b4350d7dab2a6579d7febe8f2735c49831ad603c/LICENSE) contiene EUPL v1.2, mentre i metadati GitHub e il README dichiarano MIT. Fino a chiarimento dell'autore, trattare il codice come EUPL e non importarlo in un prodotto proprietario assumendo MIT.
+- **Discrepanza da non ignorare:** il file radice [LICENSE](https://github.com/MarkWestbroek/MusicBrain/blob/fw-0.5.136/LICENSE) contiene EUPL v1.2, mentre i metadati GitHub e il README dichiarano MIT. Fino a chiarimento dell'autore, trattare il codice come EUPL e non importarlo in un prodotto proprietario assumendo MIT.
 - Le sample bank Karoryfer per chitarra/basso sono CC0; il MuldjordKit è CC BY 4.0 e richiede attribuzione per la redistribuzione del bank derivato.
 - Le note di release non dichiarano test audio/flash su Teensy. Non sono pubblicati benchmark CPU o misure di latenza end-to-end. Il cache di circa 12 MB del drum bank non è ancora confermato sul dispositivo.
 
@@ -87,9 +91,11 @@ Il delta più riutilizzabile non è un effetto pronto da copiare, ma tre pattern
 - Classi: forum specialistici, repository/release host, project release hub, vendor/project pages, alternative firmware index.
 - Famiglie query: Daisy forum Projects/Examples; PJRC Audio Projects; GitHub release/commit e ricerca source-level; cross-check dei progetti già pubblicati e dei relativi delta.
 - Candidate pool: 10 lead plausibili; un solo repository promosso per tre release materialmente nuove.
+- Registry: 3 nuove righe per i tag .134/.135/.136; 8 righe dinamiche preesistenti revalidate (MusicBrain, Daisy Projects/Examples e PJRC Audio Projects). Nessun nuovo URL hub generalista necessario.
 - Fonti aggiornate: MusicBrain repository/release index e tre release tag; Daisy Projects & Examples e PJRC Audio Projects revalidati.
 - Skill Exa dedicata: non presente nell'elenco skill; Exa Search e Fetch hanno funzionato.
-- Stop rule: una corsia indipendente aggiuntiva su Daisy forum/PJRC e una su progetti PedalPCB non hanno prodotto un secondo candidato con delta successivo al 31 dicembre.
+- Pagine bloccate/mosse/morte nuove: nessuna. La pagina forum PJRC restituisce listing e attività recente, ma il corpo dei thread resta parzialmente recuperabile; nessun alert è basato sul solo timestamp del listing.
+- Stop rule: una corsia indipendente aggiuntiva su Daisy forum/PJRC e una su progetti PedalPCB non hanno prodotto un secondo candidato con delta successivo alla scansione del 31 dicembre.
 
 ## Prompt improvement for next run
 
