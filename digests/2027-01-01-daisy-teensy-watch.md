@@ -22,6 +22,8 @@ Nessuna risposta esplicita registrata; nessuna preferenza è stata inferita. Que
 - [v0.5.135 — string fino a 20 Hz](https://github.com/MarkWestbroek/MusicBrain/releases/tag/fw-0.5.135) · commit `1f84304` · pubblicata 31 dicembre 2026, 19:06 UTC.
 - [v0.5.136 — STRUM e sample bank chitarra/basso](https://github.com/MarkWestbroek/MusicBrain/releases/tag/fw-0.5.136) · commit `8360e3f` · pubblicata 31 dicembre 2026, 19:29 UTC.
 
+**Nota sulla distribuzione:** al momento della verifica, `musicbrain.nl/releases` elenca .134 ma non ancora .135/.136. I due tag GitHub sono però release pubblicate, con timestamp e asset HEX propri; non ho dedotto la release dalla sola data d'indicizzazione.
+
 ### Delta verificato
 
 **v0.5.134 — round-robin e choke groups nel sampler**
@@ -50,7 +52,7 @@ Nessuna risposta esplicita registrata; nessuna preferenza è stata inferita. Que
 
 - Target: Teensy 4.1 con PSRAM.
 - [PlatformIO configuration](https://github.com/MarkWestbroek/MusicBrain/blob/fw-0.5.136/firmware/app-modular-brain/platformio.ini): `board=teensy41`, `platform=teensy@5.1.0`, framework Arduino.
-- Le tre release pubblicano asset HEX; flash con PJRC Teensy Loader oppure dall'editor MusicBrain → Teensy → Firmware.
+- Ogni release pubblica un HEX da 5,5 MB; .134 include inoltre l'asset separato `banks` da circa 40 MB. Flash con PJRC Teensy Loader oppure dall'editor MusicBrain → Teensy → Firmware.
 - Il progetto usa USB audio; non è documentata un'uscita analogica standalone. I sample bank richiedono microSD e PSRAM.
 
 ### Licenze e caveat
