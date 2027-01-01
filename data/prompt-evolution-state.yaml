@@ -752,7 +752,7 @@ weekly_analog:
 
  
 daisy_teensy_watch:
-  latest_digest_date: 2026-12-31
+  latest_digest_date: 2027-01-01
   explicit_questionnaire_answers: {}
   last_run_review:
     run_date: 2026-12-31
@@ -813,3 +813,46 @@ daisy_teensy_watch:
       status_update_merge: merged
       status_update_merge_sha: 15c87eb47a2aa5528a0d56b39fc8cb1345452f52
       verified_main_sha_after_status_update: 15c87eb47a2aa5528a0d56b39fc8cb1345452f52
+
+  run_2027_01_01:
+    cutoff_date_europe_zurich: 2026-12-02
+    previous_successful_scan: 2026-12-31
+    main_before_branch: e8fd13003bbe5436d8e84a202c585de91e50cb98
+    source_coverage:
+      exa_search_fetch: available_and_used
+      daisy_forum_projects_examples: rechecked
+      pjrc_audio_projects: rechecked
+      github_releases_commits_and_source: checked
+      primary_release_index: musicbrain.nl/releases
+    candidate_pool_size: 10
+    promoted:
+      - MusicBrain_fw_0.5.134_sampler_round_robin_choke_groups
+      - MusicBrain_fw_0.5.135_karplus_string_20Hz
+      - MusicBrain_fw_0.5.136_strum_and_guitar_bass_banks
+    material_repeat:
+      repository: MarkWestbroek/MusicBrain
+      previous_alert: 2026-12-30_fw_0.5.130_to_0.5.132
+      new_event_dates: [2026-12-30, 2026-12-31]
+      rationale: three new stable firmware tags with new sampler semantics, string DSP and STRUM event module
+    licence_review:
+      finding: root LICENSE EUPL-1.2 conflicts with README and GitHub metadata MIT
+      action: treat as EUPL pending author clarification; do not recommend direct proprietary reuse
+      sample_assets: Karoryfer guitar/bass CC0; MuldjordKit CC-BY-4.0
+    suppressed:
+      - Daisy PCA9685/plugdata topic is support-only without a new artifact
+      - PJRC 8x8/16x16 and multichannel USB thread activity without new source or hardware revision
+      - Bad Tape v5.0.0 predates the previous successful scan
+      - Corpsesoniq has no post-2026-12-17 material update
+      - Teensyduino 1.63 Beta #1 already tracked; no new Audio Library delta
+    prompt_improvement_delta:
+      - Verify root LICENSE before trusting GitHub metadata or README licence claims
+      - Keep WASM/bounce results separate from Teensy flash, listening and CPU measurements
+      - Require new release/target/hardware evidence before another MusicBrain repeat
+    next_run_focus:
+      - MusicBrain only on a new release, target, measured hardware result or licence clarification
+      - Keep Daisy forum and PJRC Audio Projects as separate discovery lanes
+    persistence:
+      content_branch: watch/2027-01-01-musicbrain-releases
+      content_pr: pending
+      content_merge: pending
+      post_merge_verification: pending
