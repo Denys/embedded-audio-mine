@@ -105,7 +105,7 @@ Il delta più riutilizzabile non è un effetto pronto da copiare, ma tre pattern
 
 ## GitHub persistence
 
-Persistenza eseguita tramite branch e PR; stato finale da verificare dopo merge. Nessun build, flash o test hardware è stato eseguito dal monitor.
+PR [#96](https://github.com/Denys/embedded-audio-mine/pull/96) merged con squash; merge commit `e596773576eb4fba082b798f176c48a0a7a9f960`. Main è stato sincronizzato e verificato allo stesso SHA; i sei file modificati sono stati riletti e i CSV hanno superato il controllo di conteggio colonne. Nessun CI configurato. Nessun build, flash o test hardware è stato eseguito dal monitor.
 
 ## TL;DR
 
