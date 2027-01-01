@@ -853,6 +853,7 @@ daisy_teensy_watch:
       - Keep Daisy forum and PJRC Audio Projects as separate discovery lanes
     persistence:
       content_branch: watch/2027-01-01-musicbrain-releases
-      content_pr: pending
-      content_merge: pending
-      post_merge_verification: pending
+      content_pr: 96
+      content_merge: e596773576eb4fba082b798f176c48a0a7a9f960
+      post_merge_verification: completed
+      verified_main_sha: e596773576eb4fba082b798f176c48a0a7a9f960
