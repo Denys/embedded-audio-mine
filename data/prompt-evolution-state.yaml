@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: 2026-12-30
+last_updated: 2027-01-02
 
 shared:
   anti_repeat_window_days: 30
@@ -192,7 +192,7 @@ daisy_teensy_watch:
       blocker: wait until 2027-01-14 unless a release after v1.5.11 or firmware after v1.3.68 adds independent measurement new hardware target direct Daisy or Teensy port or another major delay freeze DSP recovery or real-time architecture delta
     - project: Peteranthony1st/PZD-Daisy-Pod-Groovebox
       status: published_material_repeat
-      blocker: wait until 2027-01-13 unless a release after v4.3.1 adds independent MIDI or USB timing measurements Field build hardware revision or another major DSP storage editor test or transport delta
+      blocker: wait until 2027-02-01 unless a release after v4.3.6 adds a new hardware target, independent on-device transport/CPU/memory measurements, a Daisy Field build, or another major DSP/looper/transport architecture delta
     - project: SandroGrassia/Lilla_Audio_Sampler
       status: published_material_repeat
       blocker: wait until 2027-01-12 unless a new release measured CPU underrun SD throughput or latency result new hardware target independent listening or Field build appears
@@ -752,7 +752,11 @@ weekly_analog:
 
  
 daisy_teensy_watch:
-  latest_digest_date: 2027-01-01
+  latest_digest_date: 2027-01-02
+  last_successful_scan: 2027-01-02
+  overlap_start: 2027-01-01
+  anti_repeat_cutoff: 2026-12-03
+  last_main_sha: d0cbde57ac163d2b67dccb0e5c9c57652ed77b56
   explicit_questionnaire_answers: {}
   last_run_review:
     run_date: 2026-12-31
@@ -857,3 +861,45 @@ daisy_teensy_watch:
       content_merge: e596773576eb4fba082b798f176c48a0a7a9f960
       post_merge_verification: completed
       verified_main_sha: e596773576eb4fba082b798f176c48a0a7a9f960
+
+  run_2027_01_02:
+    cutoff_date_europe_zurich: 2026-12-03
+    previous_successful_scan: 2027-01-01
+    main_before_branch: d0cbde57ac163d2b67dccb0e5c9c57652ed77b56
+    search_window: 2027-01-01_to_2027-01-02_with_overlap_since_2026-12-31
+    profile: daily_broad
+    source_coverage:
+      exa_search_fetch: available_and_used
+      daisy_forum_projects_examples: checked
+      pjrc_audio_projects: checked_via_search; direct_fetch_http_403
+      github_releases_commits_source: checked
+      alternative_project_indexes: altstrument_recent_and_reverbose_checked
+    candidate_pool_size: 13
+    promoted:
+      - Peteranthony1st/PZD-Daisy-Pod-Groovebox_v4.3.6_tape_transport_38.4s_loops
+    material_repeat:
+      repository: Peteranthony1st/PZD-Daisy-Pod-Groovebox
+      previous_alert: 2026-12-30_v4.3.5
+      new_event: 2026-12-31_v4.3.6_commit_f854edc
+      rationale: new whole-song tape vari-speed and scrub/hold/rewind/fast-forward transport, 38.4s 16-bit SDRAM loops, double-precision playhead and v18 performance format; release was not included in the 2027-01-01 digest and is recovered here from primary release and source evidence
+    suppressed:
+      - Corrode: altstrument recent lists f44bc17 on 2027-01-01 but project page lists master 71077a4 from 2026-02-06; canonical commit identity not reconciled
+      - Daisy Seed 3 USB Audio Toy: already published 2026-12-23; no post-publication material delta
+      - MusicBrain: no release after v0.5.136 verified
+      - Daisy Projects/Examples: no new first-post after OndaKit on 2026-12-26
+      - PJRC Audio Projects: no new source/firmware/PCB artifact found; direct section fetch returned HTTP 403
+      - Teensyduino 1.63 Beta #1: already tracked; no new Audio Library-specific change
+      - DaisyFX, DaisyBench, Flowerbox, Bonecrusher and ProgPedals: no new qualifying post-alert delta
+    prompt_improvement_delta:
+      - Recheck release histories for recently published repositories directly, not only broad ecosystem search results; this recovered PZD v4.3.6 missed in the 2027-01-01 digest.
+      - Treat alternative-index short commit hashes as leads only; reconcile against the canonical repository before accepting a dated update.
+      - Keep tape transport/loop memory claims tied to source files and separate author release claims from independent hardware validation.
+    next_run_focus:
+      - PZD only after v4.3.6 for a new release, target, independent on-device measurement or Field port
+      - Recheck Flowerbox for a tagged v0.2.0 release/BIN and DaisyFX for new post-v1.11.0 firmware
+      - Recheck Teensy forum announcement only when the teased feature has a public beta artifact and technical details
+    persistence:
+      content_branch: watch/2027-01-02-pzd-v4-3-6
+      content_pr: pending
+      content_merge: pending
+      post_merge_verification: pending
