@@ -145,7 +145,7 @@ Il valore è soprattutto nella separazione tra DSP Open303, wrapper hardware Pat
 
 ## GitHub persistence
 
-PR #99 è stato squash-merged nel main con commit `c5ad46afb5e8e7c9116b42be295126c5a8fd4c07`. Dopo il merge, main è stato sincronizzato e il digest, i due tracker, l'anti-repeat index, il source registry e il prompt state sono stati riletti dal branch principale. La verifica post-merge del contenuto è completata. Nessun CI era configurato.
+PR #99 e PR #101 sono stati squash-merged nel main. PR #101 ha prodotto `b15b7da1778fbbd948585c6acb2cdb3f58752902`; dopo il merge, main è stato sincronizzato e digest, publication log, selected projects, anti-repeat index, source registry e prompt state sono stati riletti dal branch principale. La verifica post-merge è completata. Nessun CI era configurato.
 
 ## TL;DR
 
@@ -154,4 +154,4 @@ PR #99 è stato squash-merged nel main con commit `c5ad46afb5e8e7c9116b42be29512
 - **Loop:** 38,4 s stereo a 48 kHz con buffer SDRAM 16 bit e playhead double; riferimento utile per tape delay e memoria, non una prova di compatibilità Field.
 - **Riuso migliore:** studiare `TapeReel` e la gestione del trasporto block-rate per un feedback delay a velocità variabile.
 - **Limiti:** release in active testing, nessuna replica hardware indipendente; PolyForm Noncommercial vieta il riuso commerciale del codice senza permesso.
-- **GitHub:** PR #99 merged per PZD; questo aggiornamento Corrode è in PR separata, merge/verifica pending.
+- **GitHub:** [PR #99](https://github.com/Denys/embedded-audio-mine/pull/99) e [PR #101](https://github.com/Denys/embedded-audio-mine/pull/101) merged; main sincronizzato e verificato a `b15b7da1`.

@@ -905,6 +905,7 @@ daisy_teensy_watch:
       content_merge: c5ad46afb5e8e7c9116b42be295126c5a8fd4c07
       post_merge_verification: completed
       verified_main_sha: c5ad46afb5e8e7c9116b42be295126c5a8fd4c07
-      corrode_content_pr: pending
-      corrode_content_merge: pending
-      corrode_post_merge_verification: pending
+      corrode_content_pr: 101
+      corrode_content_merge: b15b7da1778fbbd948585c6acb2cdb3f58752902
+      corrode_post_merge_verification: completed
+      corrode_verified_main_sha: b15b7da1778fbbd948585c6acb2cdb3f58752902
