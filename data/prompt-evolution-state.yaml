@@ -900,6 +900,7 @@ daisy_teensy_watch:
       - Recheck Teensy forum announcement only when the teased feature has a public beta artifact and technical details
     persistence:
       content_branch: watch/2027-01-02-pzd-v4-3-6
-      content_pr: pending
-      content_merge: pending
-      post_merge_verification: pending
+      content_pr: 99
+      content_merge: c5ad46afb5e8e7c9116b42be295126c5a8fd4c07
+      post_merge_verification: completed
+      verified_main_sha: c5ad46afb5e8e7c9116b42be295126c5a8fd4c07
