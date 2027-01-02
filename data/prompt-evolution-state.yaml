@@ -884,7 +884,6 @@ daisy_teensy_watch:
       new_event: 2026-12-31_v4.3.6_commit_f854edc
       rationale: new whole-song tape vari-speed and scrub/hold/rewind/fast-forward transport, 38.4s 16-bit SDRAM loops, double-precision playhead and v18 performance format; release was not included in the 2027-01-01 digest and is recovered here from primary release and source evidence
     suppressed:
-      - Corrode: promoted after resolving Altstrument stale detail against canonical butteranvil/corrode full commit f44bc17f; no firmware release or custom PCB
       - Daisy Seed 3 USB Audio Toy: already published 2026-12-23; no post-publication material delta
       - MusicBrain: no release after v0.5.136 verified
       - Daisy Projects/Examples: no new first-post after OndaKit on 2026-12-26
