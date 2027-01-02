@@ -877,13 +877,13 @@ daisy_teensy_watch:
     candidate_pool_size: 13
     promoted:
       - Peteranthony1st/PZD-Daisy-Pod-Groovebox_v4.3.6_tape_transport_38.4s_loops
+      - butteranvil/corrode_firmware_MIT_hardware_CERN-OHL-S_license_split
     material_repeat:
       repository: Peteranthony1st/PZD-Daisy-Pod-Groovebox
       previous_alert: 2026-12-30_v4.3.5
       new_event: 2026-12-31_v4.3.6_commit_f854edc
       rationale: new whole-song tape vari-speed and scrub/hold/rewind/fast-forward transport, 38.4s 16-bit SDRAM loops, double-precision playhead and v18 performance format; release was not included in the 2027-01-01 digest and is recovered here from primary release and source evidence
     suppressed:
-      - Corrode: altstrument recent lists f44bc17 on 2027-01-01 but project page lists master 71077a4 from 2026-02-06; canonical commit identity not reconciled
       - Daisy Seed 3 USB Audio Toy: already published 2026-12-23; no post-publication material delta
       - MusicBrain: no release after v0.5.136 verified
       - Daisy Projects/Examples: no new first-post after OndaKit on 2026-12-26
@@ -896,6 +896,7 @@ daisy_teensy_watch:
       - Keep tape transport/loop memory claims tied to source files and separate author release claims from independent hardware validation.
     next_run_focus:
       - PZD only after v4.3.6 for a new release, target, independent on-device measurement or Field port
+      - Corrode only after a firmware release, real external-audio routing fix, anti-aliasing implementation or actual custom PCB/faceplate design; no repeat for cosmetic docs
       - Recheck Flowerbox for a tagged v0.2.0 release/BIN and DaisyFX for new post-v1.11.0 firmware
       - Recheck Teensy forum announcement only when the teased feature has a public beta artifact and technical details
     persistence:
@@ -904,3 +905,6 @@ daisy_teensy_watch:
       content_merge: c5ad46afb5e8e7c9116b42be295126c5a8fd4c07
       post_merge_verification: completed
       verified_main_sha: c5ad46afb5e8e7c9116b42be295126c5a8fd4c07
+      corrode_content_pr: pending
+      corrode_content_merge: pending
+      corrode_post_merge_verification: pending
