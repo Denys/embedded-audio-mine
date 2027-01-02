@@ -92,7 +92,7 @@ Il valore più alto per il nostro Custom Pedals Multi-Delay non è copiare il fi
 
 ## GitHub persistence
 
-Il contenuto è stato preparato sul branch `watch/2027-01-02-pzd-v4-3-6`; PR e merge sono ancora in attesa al momento della creazione di questo digest. Lo stato finale verrà registrato dopo la review e la verifica post-merge.
+PR #99 è stato squash-merged nel main con commit `c5ad46afb5e8e7c9116b42be295126c5a8fd4c07`. Dopo il merge, main è stato sincronizzato e il digest, i due tracker, l'anti-repeat index, il source registry e il prompt state sono stati riletti dal branch principale. La verifica post-merge del contenuto è completata. Nessun CI era configurato.
 
 ## TL;DR
 
@@ -100,4 +100,4 @@ Il contenuto è stato preparato sul branch `watch/2027-01-02-pzd-v4-3-6`; PR e m
 - **Loop:** 38,4 s stereo a 48 kHz con buffer SDRAM 16 bit e playhead double; riferimento utile per tape delay e memoria, non una prova di compatibilità Field.
 - **Riuso migliore:** studiare `TapeReel` e la gestione del trasporto block-rate per un feedback delay a velocità variabile.
 - **Limiti:** release in active testing, nessuna replica hardware indipendente; PolyForm Noncommercial vieta il riuso commerciale del codice senza permesso.
-- **GitHub:** branch contenuto preparato; PR, merge e verifica main ancora pending.
+- **GitHub:** [PR #99](https://github.com/Denys/embedded-audio-mine/pull/99) merged; main sincronizzato e verificato a `c5ad46af`.
